@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T14:45:12.127Z",
+  "date": "2026-11-29T14:46:05.851Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -20,45 +20,6 @@
     "inclure_reserves": false
   },
   "chatons": [
-    {
-      "id": "laspa:265905",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265905",
-      "uid": "adopter-trouver-mon-animal-maggie-pab29209",
-      "nom": "MAGGIE PAB29209",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/maggie-pab29209/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265905/maggie-pab29209-265905-6b0aa0942a713.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Maggie est une adorable chatonne, pleine de douceur et de joie de vivre, qui attend maintenant de rencontrer sa famille pour la vie !\nTrès proche de l'humain, Maggie adore la compagnie, les caresses et les moments de tendresse. Curieuse et joueuse, elle aime également s'amuser et découvrir tout ce qui l'entoure.\nDe petit gabarit, cette petite puce est parfaitement propre, mange très bien et a tou…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    },
     {
       "id": "laspa:265708",
       "source": "laspa",
@@ -278,7 +239,7 @@
       "description": "Pomme nous revient de famille relais, c'est un chaton extrêmement craintif qui ne se laisse pas du tout toucher.\nElle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nPomme pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": null,
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:265448",
@@ -421,7 +382,7 @@
       "uid": "adopter-trouver-mon-animal-tauriel-c",
       "nom": "TAURIEL C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/tauriel-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0adcefcbe3b.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0aeed1b3db9.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -447,7 +408,7 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": null,
+      "description": "Tauriel est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très craintif à la recherche d'un foyer calme et patient pour continuer sa sociabilisation. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Tauriel ne pourra pas vivre au contact d'enfants. Un autre chat bien…",
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
@@ -468,7 +429,7 @@
       "uid": "adopter-trouver-mon-animal-arwen-c",
       "nom": "ARWEN C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/arwen-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0adb6707cdb.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0aeefceb809.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -494,7 +455,7 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": null,
+      "description": "Arwen est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très timide à la recherche d'un foyer calme et patient. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Arwen pourra vivre au contact d'enfants très calmes uniquement. Un autre chat bien dans ses pattes et déjà…",
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
@@ -608,45 +569,6 @@
   ],
   "nouveaux_arrivants": [
     {
-      "id": "laspa:265905",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265905",
-      "uid": "adopter-trouver-mon-animal-maggie-pab29209",
-      "nom": "MAGGIE PAB29209",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/maggie-pab29209/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265905/maggie-pab29209-265905-6b0aa0942a713.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Maggie est une adorable chatonne, pleine de douceur et de joie de vivre, qui attend maintenant de rencontrer sa famille pour la vie !\nTrès proche de l'humain, Maggie adore la compagnie, les caresses et les moments de tendresse. Curieuse et joueuse, elle aime également s'amuser et découvrir tout ce qui l'entoure.\nDe petit gabarit, cette petite puce est parfaitement propre, mange très bien et a tou…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    },
-    {
       "id": "laspa:266002",
       "source": "laspa",
       "source_label": "La SPA",
@@ -654,7 +576,7 @@
       "uid": "adopter-trouver-mon-animal-tauriel-c",
       "nom": "TAURIEL C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/tauriel-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0adcefcbe3b.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0aeed1b3db9.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -680,7 +602,7 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": null,
+      "description": "Tauriel est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très craintif à la recherche d'un foyer calme et patient pour continuer sa sociabilisation. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Tauriel ne pourra pas vivre au contact d'enfants. Un autre chat bien…",
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
@@ -701,7 +623,7 @@
       "uid": "adopter-trouver-mon-animal-arwen-c",
       "nom": "ARWEN C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/arwen-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0adb6707cdb.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0aeefceb809.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -727,7 +649,7 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": null,
+      "description": "Arwen est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très timide à la recherche d'un foyer calme et patient. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Arwen pourra vivre au contact d'enfants très calmes uniquement. Un autre chat bien dans ses pattes et déjà…",
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
@@ -1015,45 +937,6 @@
         ]
       },
       "nouveau": true
-    },
-    {
-      "id": "laspa:263892",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "263892",
-      "uid": "adopter-trouver-mon-animal-pomme-cha",
-      "nom": "POMME CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/pomme-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/263892/pomme-cha-263892-6b01eb3b87872.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-21",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Pomme nous revient de famille relais, c'est un chaton extrêmement craintif qui ne se laisse pas du tout toucher.\nElle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nPomme pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
     }
   ],
   "stats": {
@@ -1061,7 +944,7 @@
       "laspa": {
         "pages": 1,
         "total_site": 146,
-        "dans_zone": 98,
+        "dans_zone": 91,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1079,8 +962,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 10.3,
-    "annonces_zone": 98
+    "duree_s": 8.2,
+    "annonces_zone": 91
   },
   "erreurs": []
 }
