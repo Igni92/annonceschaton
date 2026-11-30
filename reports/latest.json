@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T14:46:05.851Z",
+  "date": "2026-11-30T17:48:22.642Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -20,141 +20,6 @@
     "inclure_reserves": false
   },
   "chatons": [
-    {
-      "id": "laspa:265708",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265708",
-      "uid": "adopter-trouver-mon-animal-cornicello-pab30228",
-      "nom": "CORNICELLO PAB30228",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cornicello-pab30228/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265708/cornicello-pab30228-265708-6b09a4fc06056.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-27",
-      "reserve": false,
-      "sos": true,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Cornicello est un pauvre petit chat atteint de quelques troubles neurologique qui le font trembler/avoir du mal a rester debout sur ces pattes.\nEn général ça ne progresse pas et ça ne fait que s'améliorer au fil des temps en ce musclant.\nCornicello est un peu timide au début mais une fois avec ceux qu'il aime, c'est un moteur à ronron incapable de s'arrêter.\nIl pourra vivre en appartement avec ou…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265097",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265097",
-      "uid": "adopter-trouver-mon-animal-jingga-cha",
-      "nom": "JINGGA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/jingga-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265097/jingga-cha-265097-6b0725d94bccd.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-25",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Kirina et Jingga sont timides mais prennent vite confiance. Elles pourront vivre en appartement ou en maison. Nous ne connaissons pas leur entente avec les chiens. Elles devront êtres adoptés ensemble.\nkirina (la blanche) présente un souffle cardiaque de 1à2/6 un contrôle sera fait lors de son rappel de vaccin",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265098",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265098",
-      "uid": "adopter-trouver-mon-animal-kirina-cha",
-      "nom": "KIRINA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kirina-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265098/kirina-cha-265098-6b07261af0e54.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-25",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Kirina et Jingga sont timides mais prennent vite confiance. Elles pourront vivre en appartement ou en maison. Nous ne connaissons pas leur entente avec les chiens. Elles devront êtres adoptés ensemble.\nkirina (la blanche) présente un souffle cardiaque de 1à2/6 un contrôle sera fait lors de son rappel de vaccin",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": true
-    },
     {
       "id": "laspa:265450",
       "source": "laspa",
@@ -192,7 +57,7 @@
       "description": "Bissap nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -278,7 +143,7 @@
       "description": "Quénette nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -364,103 +229,9 @@
       "description": "Chadek nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:266002",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "266002",
-      "uid": "adopter-trouver-mon-animal-tauriel-c",
-      "nom": "TAURIEL C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/tauriel-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0aeed1b3db9.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Tauriel est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très craintif à la recherche d'un foyer calme et patient pour continuer sa sociabilisation. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Tauriel ne pourra pas vivre au contact d'enfants. Un autre chat bien…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265997",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265997",
-      "uid": "adopter-trouver-mon-animal-arwen-c",
-      "nom": "ARWEN C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/arwen-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0aeefceb809.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Arwen est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très timide à la recherche d'un foyer calme et patient. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Arwen pourra vivre au contact d'enfants très calmes uniquement. Un autre chat bien dans ses pattes et déjà…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -471,7 +242,7 @@
   ],
   "portees": [
     {
-      "id": "portee-2",
+      "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -502,205 +273,9 @@
       "sources": [
         "La SPA"
       ]
-    },
-    {
-      "id": "portee-1",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "ville": "Chamarande",
-        "departement": "91",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "date_naissance": null,
-      "age_mois": 2,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne",
-        "fratrie mentionnée"
-      ],
-      "membres": [
-        "laspa:265097",
-        "laspa:265098"
-      ],
-      "noms": [
-        "JINGGA CHA",
-        "KIRINA CHA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
-    {
-      "id": "portee-3",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:265997",
-        "laspa:266002"
-      ],
-      "noms": [
-        "ARWEN C",
-        "TAURIEL C"
-      ],
-      "sources": [
-        "La SPA"
-      ]
     }
   ],
   "nouveaux_arrivants": [
-    {
-      "id": "laspa:266002",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "266002",
-      "uid": "adopter-trouver-mon-animal-tauriel-c",
-      "nom": "TAURIEL C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/tauriel-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266002/tauriel-c-266002-6b0aeed1b3db9.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Tauriel est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très craintif à la recherche d'un foyer calme et patient pour continuer sa sociabilisation. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Tauriel ne pourra pas vivre au contact d'enfants. Un autre chat bien…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265997",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265997",
-      "uid": "adopter-trouver-mon-animal-arwen-c",
-      "nom": "ARWEN C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/arwen-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265997/arwen-c-265997-6b0aeefceb809.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-28",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Arwen est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton très timide à la recherche d'un foyer calme et patient. Elle pourra vivre en maison ou en appartement, de préférence sans accès à l'extérieur pour le moment. Pour son bien-être, Arwen pourra vivre au contact d'enfants très calmes uniquement. Un autre chat bien dans ses pattes et déjà…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265708",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265708",
-      "uid": "adopter-trouver-mon-animal-cornicello-pab30228",
-      "nom": "CORNICELLO PAB30228",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cornicello-pab30228/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265708/cornicello-pab30228-265708-6b09a4fc06056.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-27",
-      "reserve": false,
-      "sos": true,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Cornicello est un pauvre petit chat atteint de quelques troubles neurologique qui le font trembler/avoir du mal a rester debout sur ces pattes.\nEn général ça ne progresse pas et ça ne fait que s'améliorer au fil des temps en ce musclant.\nCornicello est un peu timide au début mais une fois avec ceux qu'il aime, c'est un moteur à ronron incapable de s'arrêter.\nIl pourra vivre en appartement avec ou…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    },
     {
       "id": "laspa:265450",
       "source": "laspa",
@@ -738,7 +313,7 @@
       "description": "Bissap nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -785,7 +360,7 @@
       "description": "Quénette nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -832,108 +407,12 @@
       "description": "Chadek nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265097",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265097",
-      "uid": "adopter-trouver-mon-animal-jingga-cha",
-      "nom": "JINGGA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/jingga-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265097/jingga-cha-265097-6b0725d94bccd.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-25",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Kirina et Jingga sont timides mais prennent vite confiance. Elles pourront vivre en appartement ou en maison. Nous ne connaissons pas leur entente avec les chiens. Elles devront êtres adoptés ensemble.\nkirina (la blanche) présente un souffle cardiaque de 1à2/6 un contrôle sera fait lors de son rappel de vaccin",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:265098",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265098",
-      "uid": "adopter-trouver-mon-animal-kirina-cha",
-      "nom": "KIRINA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kirina-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265098/kirina-cha-265098-6b07261af0e54.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-25",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Kirina et Jingga sont timides mais prennent vite confiance. Elles pourront vivre en appartement ou en maison. Nous ne connaissons pas leur entente avec les chiens. Elles devront êtres adoptés ensemble.\nkirina (la blanche) présente un souffle cardiaque de 1à2/6 un contrôle sera fait lors de son rappel de vaccin",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
         ]
       },
       "nouveau": true
@@ -943,8 +422,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 146,
-        "dans_zone": 91,
+        "total_site": 137,
+        "dans_zone": 78,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -962,8 +441,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.2,
-    "annonces_zone": 91
+    "duree_s": 7.7,
+    "annonces_zone": 78
   },
   "erreurs": []
 }
