@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30T17:48:22.642Z",
+  "date": "2026-12-02T00:43:29.809Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -238,6 +238,102 @@
         ]
       },
       "nouveau": true
+    },
+    {
+      "id": "laspa:266833",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "266833",
+      "uid": "adopter-trouver-mon-animal-libellule-c",
+      "nom": "LIBELLULE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/libellule-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266833/libellule-c-266833-6b0ec7aa2da0f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-01",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Libellule revient tout juste de famille d'accueil avec sa sœur Cigale.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:266832",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "266832",
+      "uid": "adopter-trouver-mon-animal-cigale-c",
+      "nom": "CIGALE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b0ec77b680a3.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-01",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
     }
   ],
   "portees": [
@@ -273,9 +369,137 @@
       "sources": [
         "La SPA"
       ]
+    },
+    {
+      "id": "portee-2",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "ville": "Vaux-Le-Pénil",
+        "departement": "77",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne",
+        "fratrie mentionnée"
+      ],
+      "membres": [
+        "laspa:266832",
+        "laspa:266833"
+      ],
+      "noms": [
+        "CIGALE C",
+        "LIBELLULE C"
+      ],
+      "sources": [
+        "La SPA"
+      ]
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:266833",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "266833",
+      "uid": "adopter-trouver-mon-animal-libellule-c",
+      "nom": "LIBELLULE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/libellule-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266833/libellule-c-266833-6b0ec7aa2da0f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-01",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Libellule revient tout juste de famille d'accueil avec sa sœur Cigale.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:266832",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "266832",
+      "uid": "adopter-trouver-mon-animal-cigale-c",
+      "nom": "CIGALE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b0ec77b680a3.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-01",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:265450",
       "source": "laspa",
@@ -441,7 +665,7 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 7.7,
+    "duree_s": 8.8,
     "annonces_zone": 78
   },
   "erreurs": []
