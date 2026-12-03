@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02T00:43:29.809Z",
+  "date": "2026-12-03T05:54:53.186Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -66,45 +66,6 @@
         ]
       },
       "nouveau": true
-    },
-    {
-      "id": "laspa:263892",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "263892",
-      "uid": "adopter-trouver-mon-animal-pomme-cha",
-      "nom": "POMME CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/pomme-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/263892/pomme-cha-263892-6b01eb3b87872.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-21",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Pomme nous revient de famille relais, c'est un chaton extrêmement craintif qui ne se laisse pas du tout toucher.\nElle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nPomme pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": false
     },
     {
       "id": "laspa:265448",
@@ -240,24 +201,24 @@
       "nouveau": true
     },
     {
-      "id": "laspa:266833",
+      "id": "laspa:267157",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "266833",
-      "uid": "adopter-trouver-mon-animal-libellule-c",
-      "nom": "LIBELLULE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/libellule-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266833/libellule-c-266833-6b0ec7aa2da0f.jpg",
+      "source_id": "267157",
+      "uid": "adopter-trouver-mon-animal-egon-c",
+      "nom": "EGON C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1026d3e1e5a.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "femelle",
+      "sexe": "male",
       "age_categorie": "junior",
       "age_texte": "3 mois",
       "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-02",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -273,16 +234,62 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": "Libellule revient tout juste de famille d'accueil avec sa sœur Cigale.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
+        "taille": 3,
+        "disponibles": 3,
         "confiance": "probable",
         "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:267158",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267158",
+      "uid": "adopter-trouver-mon-animal-kane-c",
+      "nom": "KANE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kane-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267158/kane-c-267158-6b1026b534ac9.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-02",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": true
@@ -295,7 +302,7 @@
       "uid": "adopter-trouver-mon-animal-cigale-c",
       "nom": "CIGALE C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b0ec77b680a3.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b1034884a761.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -323,14 +330,52 @@
       },
       "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
       "fiche_lue": false,
+      "portee": null,
+      "nouveau": true
+    },
+    {
+      "id": "laspa:267159",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267159",
+      "uid": "adopter-trouver-mon-animal-twitty-c",
+      "nom": "TWITTY C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/twitty-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267159/twitty-c-267159-6b1026966a6ad.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-02",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "fiche_lue": false,
       "portee": {
         "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
+        "taille": 3,
+        "disponibles": 3,
         "confiance": "probable",
         "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": true
@@ -382,21 +427,22 @@
       },
       "date_naissance": null,
       "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
+      "taille": 3,
+      "annonces": 3,
+      "disponibles": 3,
       "confiance": "probable",
       "indices": [
-        "même âge et même date de mise en ligne",
-        "fratrie mentionnée"
+        "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:266832",
-        "laspa:266833"
+        "laspa:267157",
+        "laspa:267158",
+        "laspa:267159"
       ],
       "noms": [
-        "CIGALE C",
-        "LIBELLULE C"
+        "EGON C",
+        "KANE C",
+        "TWITTY C"
       ],
       "sources": [
         "La SPA"
@@ -405,24 +451,24 @@
   ],
   "nouveaux_arrivants": [
     {
-      "id": "laspa:266833",
+      "id": "laspa:267157",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "266833",
-      "uid": "adopter-trouver-mon-animal-libellule-c",
-      "nom": "LIBELLULE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/libellule-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266833/libellule-c-266833-6b0ec7aa2da0f.jpg",
+      "source_id": "267157",
+      "uid": "adopter-trouver-mon-animal-egon-c",
+      "nom": "EGON C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1026d3e1e5a.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "femelle",
+      "sexe": "male",
       "age_categorie": "junior",
       "age_texte": "3 mois",
       "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-02",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -438,16 +484,109 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": "Libellule revient tout juste de famille d'accueil avec sa sœur Cigale.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
+        "taille": 3,
+        "disponibles": 3,
         "confiance": "probable",
         "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:267158",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267158",
+      "uid": "adopter-trouver-mon-animal-kane-c",
+      "nom": "KANE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kane-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267158/kane-c-267158-6b1026b534ac9.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-02",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:267159",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267159",
+      "uid": "adopter-trouver-mon-animal-twitty-c",
+      "nom": "TWITTY C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/twitty-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267159/twitty-c-267159-6b1026966a6ad.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-02",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": true
@@ -460,7 +599,7 @@
       "uid": "adopter-trouver-mon-animal-cigale-c",
       "nom": "CIGALE C",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b0ec77b680a3.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b1034884a761.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -488,16 +627,7 @@
       },
       "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -646,8 +776,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 137,
-        "dans_zone": 78,
+        "total_site": 141,
+        "dans_zone": 80,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -665,8 +795,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.8,
-    "annonces_zone": 78
+    "duree_s": 8.2,
+    "annonces_zone": 80
   },
   "erreurs": []
 }
