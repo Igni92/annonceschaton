@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T06:35:13.154Z",
+  "date": "2026-12-05T14:54:49.590Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -58,99 +58,13 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 3,
-        "disponibles": 3,
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
         ]
       },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:265448",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265448",
-      "uid": "adopter-trouver-mon-animal-quenette-cha",
-      "nom": "QUENETTE CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/quenette-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265448/quenette-cha-265448-6b08a0e5bb9d9.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-26",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Quénette nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 3,
-        "disponibles": 3,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:257624",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "257624",
-      "uid": "adopter-trouver-mon-animal-bambou-cha",
-      "nom": "BAMBOU CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/bambou-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/257624/bambou-cha-257624-6af831763508a.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Lala et sa fille Bambou cherchent leur famille . Sorties d'un appartement insalubre, elles sont inséparables et ne vivent pas l'une sans l'autre, elles seront donc à adopter obligatoirement ensemble.\nLala, la maman, a besoin de calme, de douceur et d'un temps d'adaptation pour accorder sa confiance et montrer son côté très câlin.\nBambou, sa fille, est une minette sociable, qui adore jouer.\nElles…",
-      "fiche_lue": false,
-      "portee": null,
       "nouveau": false
     },
     {
@@ -191,8 +105,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 3,
-        "disponibles": 3,
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -236,62 +150,7 @@
       },
       "description": "Grelot est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton encore timide et réservé. Un travail de sociabilisation sera à poursuivre au foyer. Grelot recherche un foyer calme et patient, sans enfants. Il pourra vivre en maison ou en appartement, sans accès à l'extérieur pour le moment. Un autre chat bien dans ses pattes et déjà présent au foy…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:267412",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267412",
-      "uid": "adopter-trouver-mon-animal-boreal-c",
-      "nom": "BORÉAL C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/boreal-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267412/boreal-c-267412-6b115240df788.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-03",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Boréal est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton encore timide et réservé. Un travail de sociabilisation sera à poursuivre au foyer. Boréal recherche un foyer calme et patient, sans enfants. Il pourra vivre en maison ou en appartement, sans accès à l'extérieur pour le moment. Un autre chat bien dans ses pattes et déjà présent au foy…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -331,7 +190,7 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -378,7 +237,7 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -389,24 +248,24 @@
       "nouveau": true
     },
     {
-      "id": "laspa:266832",
+      "id": "laspa:268108",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "266832",
-      "uid": "adopter-trouver-mon-animal-cigale-c",
-      "nom": "CIGALE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b1034884a761.jpg",
+      "source_id": "268108",
+      "uid": "adopter-trouver-mon-animal-elidibus-c",
+      "nom": "ELIDIBUS C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/elidibus-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/268108/elidibus-c-268108-6b13d32201bab.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "femelle",
+      "sexe": "male",
       "age_categorie": "junior",
       "age_texte": "3 mois",
       "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-05",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -422,7 +281,7 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
+      "description": null,
       "fiche_lue": false,
       "portee": null,
       "nouveau": true
@@ -464,7 +323,7 @@
       "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -477,40 +336,7 @@
   ],
   "portees": [
     {
-      "id": "portee-1",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "ville": "Chamarande",
-        "departement": "91",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 3,
-      "annonces": 3,
-      "disponibles": 3,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:265448",
-        "laspa:265449",
-        "laspa:265450"
-      ],
-      "noms": [
-        "BISSAP CHA",
-        "CHADEK CHA",
-        "QUENETTE CHA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
-    {
-      "id": "portee-3",
+      "id": "portee-2",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -543,14 +369,14 @@
       ]
     },
     {
-      "id": "portee-2",
+      "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+        "nom": "La SPA - Refuge de Chamarande",
+        "ville": "Chamarande",
+        "departement": "91",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
       "date_naissance": null,
       "age_mois": 3,
@@ -562,12 +388,12 @@
         "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:267411",
-        "laspa:267412"
+        "laspa:265449",
+        "laspa:265450"
       ],
       "noms": [
-        "BORÉAL C",
-        "GRELOT C"
+        "BISSAP CHA",
+        "CHADEK CHA"
       ],
       "sources": [
         "La SPA"
@@ -575,6 +401,45 @@
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:268108",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "268108",
+      "uid": "adopter-trouver-mon-animal-elidibus-c",
+      "nom": "ELIDIBUS C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/elidibus-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/268108/elidibus-c-268108-6b13d32201bab.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-05",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": null,
+      "nouveau": true
+    },
     {
       "id": "laspa:267411",
       "source": "laspa",
@@ -611,62 +476,7 @@
       },
       "description": "Grelot est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton encore timide et réservé. Un travail de sociabilisation sera à poursuivre au foyer. Grelot recherche un foyer calme et patient, sans enfants. Il pourra vivre en maison ou en appartement, sans accès à l'extérieur pour le moment. Un autre chat bien dans ses pattes et déjà présent au foy…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:267412",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267412",
-      "uid": "adopter-trouver-mon-animal-boreal-c",
-      "nom": "BORÉAL C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/boreal-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267412/boreal-c-267412-6b115240df788.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-03",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Boréal est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton encore timide et réservé. Un travail de sociabilisation sera à poursuivre au foyer. Boréal recherche un foyer calme et patient, sans enfants. Il pourra vivre en maison ou en appartement, sans accès à l'extérieur pour le moment. Un autre chat bien dans ses pattes et déjà présent au foy…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -706,7 +516,7 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -753,7 +563,7 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -800,7 +610,7 @@
       "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 3,
         "disponibles": 3,
         "confiance": "probable",
@@ -809,53 +619,14 @@
         ]
       },
       "nouveau": true
-    },
-    {
-      "id": "laspa:266832",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "266832",
-      "uid": "adopter-trouver-mon-animal-cigale-c",
-      "nom": "CIGALE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cigale-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/266832/cigale-c-266832-6b1034884a761.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-01",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Cigale revient tout juste de famille d'accueil avec sa sœur Libellule.\nC'est un chaton un brin timide aux premiers abords mais qui, une fois en confiance, se montrera douce et affectueuse. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
     }
   ],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 155,
-        "dans_zone": 95,
+        "total_site": 148,
+        "dans_zone": 91,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -873,8 +644,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 9.3,
-    "annonces_zone": 95
+    "duree_s": 8.8,
+    "annonces_zone": 91
   },
   "erreurs": []
 }
