@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05T14:54:49.590Z",
+  "date": "2026-12-06T14:53:39.948Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -20,100 +20,6 @@
     "inclure_reserves": false
   },
   "chatons": [
-    {
-      "id": "laspa:265450",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265450",
-      "uid": "adopter-trouver-mon-animal-bissap-cha",
-      "nom": "BISSAP CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/bissap-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265450/bissap-cha-265450-6b08a15f01cbd.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-26",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Bissap nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:265449",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "265449",
-      "uid": "adopter-trouver-mon-animal-chadek-cha",
-      "nom": "CHADEK CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/chadek-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/265449/chadek-cha-265449-6b08a12483a76.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-11-26",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Chadek nous arrive de Martinique, nous la connaissons encore peu mais elle semble plutôt sociable et avenante.\nLes animaux qui arrivent des DOM-TOM peuvent parfois être porteurs de la teigne, un isolement sera nécessaire les premiers temps.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
     {
       "id": "laspa:267411",
       "source": "laspa",
@@ -190,9 +96,9 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -237,9 +143,9 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -285,98 +191,18 @@
       "fiche_lue": false,
       "portee": null,
       "nouveau": true
-    },
-    {
-      "id": "laspa:267159",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267159",
-      "uid": "adopter-trouver-mon-animal-twitty-c",
-      "nom": "TWITTY C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/twitty-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267159/twitty-c-267159-6b1026966a6ad.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
     }
   ],
   "portees": [
-    {
-      "id": "portee-2",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 3,
-      "annonces": 3,
-      "disponibles": 3,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:267157",
-        "laspa:267158",
-        "laspa:267159"
-      ],
-      "noms": [
-        "EGON C",
-        "KANE C",
-        "TWITTY C"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
     {
       "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "ville": "Chamarande",
-        "departement": "91",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "ville": "Vaux-Le-Pénil",
+        "departement": "77",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
       "date_naissance": null,
       "age_mois": 3,
@@ -388,12 +214,12 @@
         "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:265449",
-        "laspa:265450"
+        "laspa:267157",
+        "laspa:267158"
       ],
       "noms": [
-        "BISSAP CHA",
-        "CHADEK CHA"
+        "EGON C",
+        "KANE C"
       ],
       "sources": [
         "La SPA"
@@ -516,9 +342,9 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -563,56 +389,9 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:267159",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267159",
-      "uid": "adopter-trouver-mon-animal-twitty-c",
-      "nom": "TWITTY C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/twitty-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267159/twitty-c-267159-6b1026966a6ad.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Twitty à été testé positive au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -625,8 +404,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 148,
-        "dans_zone": 91,
+        "total_site": 142,
+        "dans_zone": 85,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -644,8 +423,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.8,
-    "annonces_zone": 91
+    "duree_s": 7,
+    "annonces_zone": 85
   },
   "erreurs": []
 }
