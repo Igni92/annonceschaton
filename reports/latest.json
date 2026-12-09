@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08T17:27:25.062Z",
+  "date": "2026-12-09T19:41:52.561Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -314,7 +314,7 @@
       "uid": "adopter-trouver-mon-animal-vis",
       "nom": "VIS",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/vis/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b180e6f06953.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b192655bd92c.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -550,6 +550,100 @@
       "nouveau": true
     },
     {
+      "id": "laspa:269441",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269441",
+      "uid": "adopter-trouver-mon-animal-malice-a17702",
+      "nom": "MALICE A17702",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/malice-a17702/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269441/malice-a17702-269441-6b193470f1b3f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-09",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge d'Orgeval",
+        "slug": "refuge-spa-dorgeval",
+        "ville": "Orgeval",
+        "code_postal": "78630",
+        "departement": "78",
+        "latitude": 48.904123,
+        "longitude": 1.937452,
+        "precision": "exacte",
+        "distance_km": 32.86079500913231,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-3",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:269440",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269440",
+      "uid": "adopter-trouver-mon-animal-mercredi-a17716",
+      "nom": "MERCREDI A17716",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269440/mercredi-a17716-269440-6b1934491b39e.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-09",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge d'Orgeval",
+        "slug": "refuge-spa-dorgeval",
+        "ville": "Orgeval",
+        "code_postal": "78630",
+        "departement": "78",
+        "latitude": 48.904123,
+        "longitude": 1.937452,
+        "precision": "exacte",
+        "distance_km": 32.86079500913231,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-3",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
       "id": "laspa:267157",
       "source": "laspa",
       "source_label": "La SPA",
@@ -586,7 +680,7 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-4",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -633,7 +727,7 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-4",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -728,6 +822,37 @@
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
+        "nom": "La SPA - Refuge d'Orgeval",
+        "ville": "Orgeval",
+        "departement": "78",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:269440",
+        "laspa:269441"
+      ],
+      "noms": [
+        "MALICE A17702",
+        "MERCREDI A17716"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
+      "id": "portee-4",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
         "nom": "La SPA - Refuge de Vaux-Le-Penil",
         "ville": "Vaux-Le-Pénil",
         "departement": "77",
@@ -756,6 +881,100 @@
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:269441",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269441",
+      "uid": "adopter-trouver-mon-animal-malice-a17702",
+      "nom": "MALICE A17702",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/malice-a17702/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269441/malice-a17702-269441-6b193470f1b3f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-09",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge d'Orgeval",
+        "slug": "refuge-spa-dorgeval",
+        "ville": "Orgeval",
+        "code_postal": "78630",
+        "departement": "78",
+        "latitude": 48.904123,
+        "longitude": 1.937452,
+        "precision": "exacte",
+        "distance_km": 32.86079500913231,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-3",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:269440",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269440",
+      "uid": "adopter-trouver-mon-animal-mercredi-a17716",
+      "nom": "MERCREDI A17716",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269440/mercredi-a17716-269440-6b1934491b39e.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-09",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge d'Orgeval",
+        "slug": "refuge-spa-dorgeval",
+        "ville": "Orgeval",
+        "code_postal": "78630",
+        "departement": "78",
+        "latitude": 48.904123,
+        "longitude": 1.937452,
+        "precision": "exacte",
+        "distance_km": 32.86079500913231,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-3",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:269215",
       "source": "laspa",
@@ -1050,7 +1269,7 @@
       "uid": "adopter-trouver-mon-animal-vis",
       "nom": "VIS",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/vis/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b180e6f06953.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b192655bd92c.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -1322,7 +1541,7 @@
       "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-4",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -1369,7 +1588,7 @@
       "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-4",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -1384,8 +1603,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 168,
-        "dans_zone": 112,
+        "total_site": 183,
+        "dans_zone": 123,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1403,8 +1622,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.5,
-    "annonces_zone": 112
+    "duree_s": 7.5,
+    "annonces_zone": 123
   },
   "erreurs": []
 }

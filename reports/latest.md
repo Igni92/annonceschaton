@@ -1,6 +1,6 @@
-# Annonces chatons — mardi 8 décembre 2026
+# Annonces chatons — mercredi 9 décembre 2026
 
-## 🐾 Chatons de moins de 4 mois (13)
+## 🐾 Chatons de moins de 4 mois (15)
 
 ### 👨‍👩‍👧‍👦 Portée de 5 chatons · La SPA - Refuge de Gennevilliers – Grammont · 2 mois · portée probable
 - 🆕 **[OLAF](https://www.la-spa.fr/adopter/trouver-mon-animal/olaf-5/)** — 2 mois · ♂ mâle · Europeen
@@ -36,6 +36,14 @@
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 08/12/2026 · La SPA
 
+### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge d'Orgeval · 3 mois · portée probable
+- 🆕 **[MERCREDI A17716](https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/)** — 3 mois · ♀ femelle · Europeen
+  📍 La SPA - Refuge d'Orgeval · 33 km
+  🗓 mis en ligne le 09/12/2026 · La SPA
+- 🆕 **[MALICE A17702](https://www.la-spa.fr/adopter/trouver-mon-animal/malice-a17702/)** — 3 mois · ♀ femelle · Europeen
+  📍 La SPA - Refuge d'Orgeval · 33 km
+  🗓 mis en ligne le 09/12/2026 · La SPA
+
 ### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Vaux-Le-Penil · 3 mois · portée probable
 - 🆕 **[EGON C](https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/)** — 3 mois · ♂ mâle · Europeen
   📍 La SPA - Refuge de Vaux-Le-Penil · Vaux-Le-Pénil (77) · 45 km
@@ -50,7 +58,7 @@
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 07/12/2026 · La SPA
 
-_🆕 = 13 nouveaux chatons (mis en ligne depuis 7 jours ou jamais vus)._
+_🆕 = 15 nouveaux chatons (mis en ligne depuis 7 jours ou jamais vus)._
 
 ---
 _Zone : 50 km autour de Paris 11e Arrondissement · Sources : La SPA + Seconde Chance · 12 requêtes HTTP_
