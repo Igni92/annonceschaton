@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09T19:41:52.561Z",
+  "date": "2026-12-10T21:38:04.908Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -644,40 +644,40 @@
       "nouveau": true
     },
     {
-      "id": "laspa:267157",
+      "id": "laspa:269767",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "267157",
-      "uid": "adopter-trouver-mon-animal-egon-c",
-      "nom": "EGON C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1026d3e1e5a.jpg",
+      "source_id": "269767",
+      "uid": "adopter-trouver-mon-animal-marova-cha",
+      "nom": "MAROVA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marova-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269767/marova-cha-269767-6b1a8eab97427.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "male",
+      "sexe": "femelle",
       "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
+      "age_texte": "2 mois",
+      "age_mois": 2,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-02",
+      "date_publication": "2026-12-10",
       "reserve": false,
       "sos": false,
       "fad": false,
       "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
         "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
-      "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
       "fiche_lue": false,
       "portee": {
         "id": "portee-4",
@@ -691,14 +691,61 @@
       "nouveau": true
     },
     {
-      "id": "laspa:267158",
+      "id": "laspa:269766",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "267158",
-      "uid": "adopter-trouver-mon-animal-kane-c",
-      "nom": "KANE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kane-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267158/kane-c-267158-6b1026b534ac9.jpg",
+      "source_id": "269766",
+      "uid": "adopter-trouver-mon-animal-apolima-cha",
+      "nom": "APOLIMA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/apolima-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269766/apolima-cha-269766-6b1a8e5d3daaf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-10",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:267157",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267157",
+      "uid": "adopter-trouver-mon-animal-egon-c",
+      "nom": "EGON C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1a6a0762ca7.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "male",
@@ -724,18 +771,67 @@
         "distance_km": 45.142564706391916,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
       },
-      "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
+      "description": "Egon et son frère Kane viennent de fourrière puis ont passé 2 mois en famille d'accueil avec leur soeur Twitty. Ils sont propres, très joueurs, et très affectueux. Ils s'installent durablement sur ou près de leurs humains! Ils aiment les câlins, les genoux, les bisous et les co-dodo. Des boules d'amour!\nIls ont appris le contact respectueux avec deux chats bien plus gros qu'eux lorsqu'ils étaient…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-4",
+        "id": "portee-5",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
         "indices": [
-          "même âge et même date de mise en ligne"
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
         ]
       },
-      "nouveau": true
+      "nouveau": false
+    },
+    {
+      "id": "laspa:267158",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "267158",
+      "uid": "adopter-trouver-mon-animal-kane-c",
+      "nom": "KANE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kane-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/267158/kane-c-267158-6b1a6a3596046.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-02",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Kane et son frère Egon viennent de fourrière puis ont passé 2 mois en famille d'accueil avec leur soeur Twitty. Ils sont propres, très joueurs, et très affectueux. Ils s'installent durablement sur ou près de leurs humains! Ils aiment les câlins, les genoux, les bisous et les co-dodo. Des boules d'amour!\nIls ont appris le contact respectueux avec deux chats bien plus gros qu'eux lorsqu'ils étaient…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": false
     }
   ],
   "portees": [
@@ -818,6 +914,37 @@
       ]
     },
     {
+      "id": "portee-4",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "ville": "Chamarande",
+        "departement": "91",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "date_naissance": null,
+      "age_mois": 2,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:269766",
+        "laspa:269767"
+      ],
+      "noms": [
+        "APOLIMA CHA",
+        "MAROVA CHA"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
       "id": "portee-3",
       "source": "laspa",
       "source_label": "La SPA",
@@ -849,7 +976,7 @@
       ]
     },
     {
-      "id": "portee-4",
+      "id": "portee-5",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -865,7 +992,8 @@
       "disponibles": 2,
       "confiance": "probable",
       "indices": [
-        "même âge et même date de mise en ligne"
+        "même âge et même date de mise en ligne",
+        "fratrie mentionnée"
       ],
       "membres": [
         "laspa:267157",
@@ -881,6 +1009,100 @@
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:269767",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269767",
+      "uid": "adopter-trouver-mon-animal-marova-cha",
+      "nom": "MAROVA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marova-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269767/marova-cha-269767-6b1a8eab97427.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-10",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:269766",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "269766",
+      "uid": "adopter-trouver-mon-animal-apolima-cha",
+      "nom": "APOLIMA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/apolima-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269766/apolima-cha-269766-6b1a8e5d3daaf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-10",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:269441",
       "source": "laspa",
@@ -1503,108 +1725,14 @@
       "fiche_lue": false,
       "portee": null,
       "nouveau": true
-    },
-    {
-      "id": "laspa:267157",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267157",
-      "uid": "adopter-trouver-mon-animal-egon-c",
-      "nom": "EGON C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1026d3e1e5a.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Egon à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:267158",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267158",
-      "uid": "adopter-trouver-mon-animal-kane-c",
-      "nom": "KANE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/kane-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267158/kane-c-267158-6b1026b534ac9.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Kane à été testé positif au FIV (sida du chat) cela sera retesté lors de la stérilisation à ses 6 mois.",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
     }
   ],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 183,
-        "dans_zone": 123,
+        "total_site": 188,
+        "dans_zone": 130,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1622,8 +1750,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 7.5,
-    "annonces_zone": 123
+    "duree_s": 7.7,
+    "annonces_zone": 130
   },
   "erreurs": []
 }
