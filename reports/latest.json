@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10T21:38:04.908Z",
+  "date": "2026-12-11T22:40:07.550Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -644,24 +644,24 @@
       "nouveau": true
     },
     {
-      "id": "laspa:269767",
+      "id": "laspa:270237",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "269767",
-      "uid": "adopter-trouver-mon-animal-marova-cha",
-      "nom": "MAROVA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marova-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269767/marova-cha-269767-6b1a8eab97427.jpg",
+      "source_id": "270237",
+      "uid": "adopter-trouver-mon-animal-flick-cha",
+      "nom": "FLICK CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/flick-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/270237/flick-cha-270237-6b1c44ec4f190.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "femelle",
+      "sexe": "male",
       "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
+      "age_texte": "3 mois",
+      "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-10",
+      "date_publication": "2026-12-11",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -677,7 +677,7 @@
         "distance_km": 38.44465971246643,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
-      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "description": "Flike est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-4",
@@ -691,24 +691,24 @@
       "nouveau": true
     },
     {
-      "id": "laspa:269766",
+      "id": "laspa:270236",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "269766",
-      "uid": "adopter-trouver-mon-animal-apolima-cha",
-      "nom": "APOLIMA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/apolima-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269766/apolima-cha-269766-6b1a8e5d3daaf.jpg",
+      "source_id": "270236",
+      "uid": "adopter-trouver-mon-animal-flake-cha",
+      "nom": "FLAKE CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/flake-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/270236/flake-cha-270236-6b1c440ccc3c9.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
       "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
+      "age_texte": "3 mois",
+      "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-10",
+      "date_publication": "2026-12-11",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -724,7 +724,7 @@
         "distance_km": 38.44465971246643,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
-      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "description": "Flake est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-4",
@@ -914,37 +914,6 @@
       ]
     },
     {
-      "id": "portee-4",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "ville": "Chamarande",
-        "departement": "91",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "date_naissance": null,
-      "age_mois": 2,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:269766",
-        "laspa:269767"
-      ],
-      "noms": [
-        "APOLIMA CHA",
-        "MAROVA CHA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
-    {
       "id": "portee-3",
       "source": "laspa",
       "source_label": "La SPA",
@@ -970,6 +939,37 @@
       "noms": [
         "MALICE A17702",
         "MERCREDI A17716"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
+      "id": "portee-4",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "ville": "Chamarande",
+        "departement": "91",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:270236",
+        "laspa:270237"
+      ],
+      "noms": [
+        "FLAKE CHA",
+        "FLICK CHA"
       ],
       "sources": [
         "La SPA"
@@ -1010,24 +1010,24 @@
   ],
   "nouveaux_arrivants": [
     {
-      "id": "laspa:269767",
+      "id": "laspa:270237",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "269767",
-      "uid": "adopter-trouver-mon-animal-marova-cha",
-      "nom": "MAROVA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marova-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269767/marova-cha-269767-6b1a8eab97427.jpg",
+      "source_id": "270237",
+      "uid": "adopter-trouver-mon-animal-flick-cha",
+      "nom": "FLICK CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/flick-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/270237/flick-cha-270237-6b1c44ec4f190.jpg",
       "espece": "chat",
       "race": "Europeen",
-      "sexe": "femelle",
+      "sexe": "male",
       "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
+      "age_texte": "3 mois",
+      "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-10",
+      "date_publication": "2026-12-11",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -1043,7 +1043,7 @@
         "distance_km": 38.44465971246643,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
-      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "description": "Flike est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-4",
@@ -1057,24 +1057,24 @@
       "nouveau": true
     },
     {
-      "id": "laspa:269766",
+      "id": "laspa:270236",
       "source": "laspa",
       "source_label": "La SPA",
-      "source_id": "269766",
-      "uid": "adopter-trouver-mon-animal-apolima-cha",
-      "nom": "APOLIMA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/apolima-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269766/apolima-cha-269766-6b1a8e5d3daaf.jpg",
+      "source_id": "270236",
+      "uid": "adopter-trouver-mon-animal-flake-cha",
+      "nom": "FLAKE CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/flake-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/270236/flake-cha-270236-6b1c440ccc3c9.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
       "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
+      "age_texte": "3 mois",
+      "age_mois": 3,
       "age_source": "fiche",
       "age_conflit": null,
       "date_naissance": null,
-      "date_publication": "2026-12-10",
+      "date_publication": "2026-12-11",
       "reserve": false,
       "sos": false,
       "fad": false,
@@ -1090,7 +1090,7 @@
         "distance_km": 38.44465971246643,
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
       },
-      "description": "Arrivée avec ses chatons qui n'avaient qu'un jour, Tarawa a été accueillie en famille relais le temps qu'ils grandissent. Elle est un peu timide au début, mais devient câline quand elle a confiance. Ses deux chatons Marova et Apolima auront aussi besoin de temps et de douceur pour s'habituer. Il leur faut un foyer calme, sans jeunes enfants. Ils peuvent vivre en appartement ou en maison. Les deux…",
+      "description": "Flake est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
         "id": "portee-4",
@@ -1731,8 +1731,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 188,
-        "dans_zone": 130,
+        "total_site": 218,
+        "dans_zone": 146,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1750,8 +1750,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 7.7,
-    "annonces_zone": 130
+    "duree_s": 8.7,
+    "annonces_zone": 146
   },
   "erreurs": []
 }

@@ -1,4 +1,4 @@
-# Annonces chatons — jeudi 10 décembre 2026
+# Annonces chatons — vendredi 11 décembre 2026
 
 ## 🐾 Chatons de moins de 4 mois (17)
 
@@ -36,14 +36,6 @@
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 08/12/2026 · La SPA
 
-### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Chamarande · 2 mois · portée probable
-- 🆕 **[APOLIMA CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/apolima-cha/)** — 2 mois · ♀ femelle · Europeen
-  📍 La SPA - Refuge de Chamarande · 38 km
-  🗓 mis en ligne le 10/12/2026 · La SPA
-- 🆕 **[MAROVA CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/marova-cha/)** — 2 mois · ♀ femelle · Europeen
-  📍 La SPA - Refuge de Chamarande · 38 km
-  🗓 mis en ligne le 10/12/2026 · La SPA
-
 ### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge d'Orgeval · 3 mois · portée probable
 - 🆕 **[MERCREDI A17716](https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/)** — 3 mois · ♀ femelle · Europeen
   📍 La SPA - Refuge d'Orgeval · 33 km
@@ -51,6 +43,14 @@
 - 🆕 **[MALICE A17702](https://www.la-spa.fr/adopter/trouver-mon-animal/malice-a17702/)** — 3 mois · ♀ femelle · Europeen
   📍 La SPA - Refuge d'Orgeval · 33 km
   🗓 mis en ligne le 09/12/2026 · La SPA
+
+### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Chamarande · 3 mois · portée probable
+- 🆕 **[FLAKE CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/flake-cha/)** — 3 mois · ♀ femelle · Europeen
+  📍 La SPA - Refuge de Chamarande · 38 km
+  🗓 mis en ligne le 11/12/2026 · La SPA
+- 🆕 **[FLICK CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/flick-cha/)** — 3 mois · ♂ mâle · Europeen
+  📍 La SPA - Refuge de Chamarande · 38 km
+  🗓 mis en ligne le 11/12/2026 · La SPA
 
 ### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Vaux-Le-Penil · 3 mois · portée probable
 - **[EGON C](https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/)** — 3 mois · ♂ mâle · Europeen
