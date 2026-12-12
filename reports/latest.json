@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11T22:40:07.550Z",
+  "date": "2026-12-12T21:16:43.436Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -58,8 +58,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -105,8 +105,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -152,55 +152,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269212",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269212",
-      "uid": "adopter-trouver-mon-animal-olaf-5",
-      "nom": "OLAF",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/olaf-5/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269212/olaf-269212-6b1821986fd70.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -246,8 +199,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -585,62 +538,7 @@
       },
       "description": null,
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269440",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269440",
-      "uid": "adopter-trouver-mon-animal-mercredi-a17716",
-      "nom": "MERCREDI A17716",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269440/mercredi-a17716-269440-6b1934491b39e.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-09",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge d'Orgeval",
-        "slug": "refuge-spa-dorgeval",
-        "ville": "Orgeval",
-        "code_postal": "78630",
-        "departement": "78",
-        "latitude": 48.904123,
-        "longitude": 1.937452,
-        "precision": "exacte",
-        "distance_km": 32.86079500913231,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -680,7 +578,7 @@
       "description": "Flike est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-4",
+        "id": "portee-3",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -727,7 +625,7 @@
       "description": "Flake est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-4",
+        "id": "portee-3",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -736,54 +634,6 @@
         ]
       },
       "nouveau": true
-    },
-    {
-      "id": "laspa:267157",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "267157",
-      "uid": "adopter-trouver-mon-animal-egon-c",
-      "nom": "EGON C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/egon-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/267157/egon-c-267157-6b1a6a0762ca7.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-02",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Egon et son frère Kane viennent de fourrière puis ont passé 2 mois en famille d'accueil avec leur soeur Twitty. Ils sont propres, très joueurs, et très affectueux. Ils s'installent durablement sur ou près de leurs humains! Ils aiment les câlins, les genoux, les bisous et les co-dodo. Des boules d'amour!\nIls ont appris le contact respectueux avec deux chats bien plus gros qu'eux lorsqu'ils étaient…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": false
     },
     {
       "id": "laspa:267158",
@@ -821,57 +671,11 @@
       },
       "description": "Kane et son frère Egon viennent de fourrière puis ont passé 2 mois en famille d'accueil avec leur soeur Twitty. Ils sont propres, très joueurs, et très affectueux. Ils s'installent durablement sur ou près de leurs humains! Ils aiment les câlins, les genoux, les bisous et les co-dodo. Des boules d'amour!\nIls ont appris le contact respectueux avec deux chats bien plus gros qu'eux lorsqu'ils étaient…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
+      "portee": null,
       "nouveau": false
     }
   ],
   "portees": [
-    {
-      "id": "portee-1",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "ville": "Gennevilliers",
-        "departement": "92",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "date_naissance": null,
-      "age_mois": 2,
-      "taille": 5,
-      "annonces": 5,
-      "disponibles": 5,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:269212",
-        "laspa:269213",
-        "laspa:269214",
-        "laspa:269215",
-        "laspa:269216"
-      ],
-      "noms": [
-        "OHANEL",
-        "OLAF",
-        "OLYANA",
-        "OSIRIS",
-        "OTHELLO"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
     {
       "id": "portee-2",
       "source": "laspa",
@@ -914,38 +718,42 @@
       ]
     },
     {
-      "id": "portee-3",
+      "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
-        "nom": "La SPA - Refuge d'Orgeval",
-        "ville": "Orgeval",
-        "departement": "78",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "ville": "Gennevilliers",
+        "departement": "92",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
       },
       "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
+      "age_mois": 2,
+      "taille": 4,
+      "annonces": 4,
+      "disponibles": 4,
       "confiance": "probable",
       "indices": [
         "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:269440",
-        "laspa:269441"
+        "laspa:269213",
+        "laspa:269214",
+        "laspa:269215",
+        "laspa:269216"
       ],
       "noms": [
-        "MALICE A17702",
-        "MERCREDI A17716"
+        "OHANEL",
+        "OLYANA",
+        "OSIRIS",
+        "OTHELLO"
       ],
       "sources": [
         "La SPA"
       ]
     },
     {
-      "id": "portee-4",
+      "id": "portee-3",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -970,38 +778,6 @@
       "noms": [
         "FLAKE CHA",
         "FLICK CHA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
-    {
-      "id": "portee-5",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne",
-        "fratrie mentionnée"
-      ],
-      "membres": [
-        "laspa:267157",
-        "laspa:267158"
-      ],
-      "noms": [
-        "EGON C",
-        "KANE C"
       ],
       "sources": [
         "La SPA"
@@ -1046,7 +822,7 @@
       "description": "Flike est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-4",
+        "id": "portee-3",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -1093,7 +869,7 @@
       "description": "Flake est une chatonne craintive,\nelle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme.\nElle pourra vivre en appartement ou en maison. Un premier chat bien à l'aise déjà présent au foyer sera préférable pour faciliter sa sociabilisation.",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-4",
+        "id": "portee-3",
         "taille": 2,
         "disponibles": 2,
         "confiance": "probable",
@@ -1139,62 +915,7 @@
       },
       "description": null,
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269440",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269440",
-      "uid": "adopter-trouver-mon-animal-mercredi-a17716",
-      "nom": "MERCREDI A17716",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/mercredi-a17716/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269440/mercredi-a17716-269440-6b1934491b39e.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-09",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge d'Orgeval",
-        "slug": "refuge-spa-dorgeval",
-        "ville": "Orgeval",
-        "code_postal": "78630",
-        "departement": "78",
-        "latitude": 48.904123,
-        "longitude": 1.937452,
-        "precision": "exacte",
-        "distance_km": 32.86079500913231,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -1235,8 +956,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -1282,8 +1003,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -1329,55 +1050,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269212",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269212",
-      "uid": "adopter-trouver-mon-animal-olaf-5",
-      "nom": "OLAF",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/olaf-5/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269212/olaf-269212-6b1821986fd70.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -1423,8 +1097,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
+        "taille": 4,
+        "disponibles": 4,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -1731,8 +1405,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 218,
-        "dans_zone": 146,
+        "total_site": 199,
+        "dans_zone": 131,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1750,8 +1424,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.7,
-    "annonces_zone": 146
+    "duree_s": 8.3,
+    "annonces_zone": 131
   },
   "erreurs": []
 }
