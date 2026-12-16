@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14T23:55:09.364Z",
+  "date": "2026-12-16T01:44:35.146Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -65,7 +65,7 @@
           "même âge et même date de mise en ligne"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:269214",
@@ -112,7 +112,7 @@
           "même âge et même date de mise en ligne"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:269123",
@@ -163,7 +163,7 @@
           "« ASMAR » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:271157",
@@ -263,7 +263,7 @@
           "« ASMAR » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:271175",
@@ -363,7 +363,7 @@
           "« ASMAR » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:271178",
@@ -610,7 +610,7 @@
           "« ASMAR » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:271160",
@@ -847,6 +847,54 @@
           "« ASMAR » cité·e dans la description"
         ]
       },
+      "nouveau": false
+    },
+    {
+      "id": "laspa:271407",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271407",
+      "uid": "adopter-trouver-mon-animal-duke-c",
+      "nom": "DUKE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/duke-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271407/duke-c-271407-6b2135e3a98e0.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-15",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Duke est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est le fils de Sanja et le frère de Petra.\nC'est un chaton sociable et très dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Duke pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec le…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
       "nouveau": true
     },
     {
@@ -926,6 +974,54 @@
       "fiche_lue": false,
       "portee": null,
       "nouveau": false
+    },
+    {
+      "id": "laspa:271408",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271408",
+      "uid": "adopter-trouver-mon-animal-petra-c",
+      "nom": "PETRA C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/petra-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271408/petra-c-271408-6b21361eb2431.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-15",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Petra est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est la fille de Sanja et la sœur de Duke.\nC'est un chaton sociable et très dynamique. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Petra pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente ave…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
     }
   ],
   "portees": [
@@ -1047,9 +1143,137 @@
       "sources": [
         "La SPA"
       ]
+    },
+    {
+      "id": "portee-4",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "ville": "Vaux-Le-Pénil",
+        "departement": "77",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne",
+        "fratrie mentionnée"
+      ],
+      "membres": [
+        "laspa:271407",
+        "laspa:271408"
+      ],
+      "noms": [
+        "DUKE C",
+        "PETRA C"
+      ],
+      "sources": [
+        "La SPA"
+      ]
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:271407",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271407",
+      "uid": "adopter-trouver-mon-animal-duke-c",
+      "nom": "DUKE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/duke-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271407/duke-c-271407-6b2135e3a98e0.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-15",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Duke est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est le fils de Sanja et le frère de Petra.\nC'est un chaton sociable et très dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Duke pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec le…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271408",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271408",
+      "uid": "adopter-trouver-mon-animal-petra-c",
+      "nom": "PETRA C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/petra-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271408/petra-c-271408-6b21361eb2431.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-15",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": "Petra est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est la fille de Sanja et la sœur de Duke.\nC'est un chaton sociable et très dynamique. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Petra pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente ave…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne",
+          "fratrie mentionnée"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:271157",
       "source": "laspa",
@@ -1529,363 +1753,14 @@
       "fiche_lue": false,
       "portee": null,
       "nouveau": true
-    },
-    {
-      "id": "laspa:269215",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269215",
-      "uid": "adopter-trouver-mon-animal-ohanel",
-      "nom": "OHANEL",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/ohanel/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269215/ohanel-269215-6b18225f6013c.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269214",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269214",
-      "uid": "adopter-trouver-mon-animal-olyana",
-      "nom": "OLYANA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/olyana/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269214/olyana-269214-6b182236895f5.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269123",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269123",
-      "uid": "adopter-trouver-mon-animal-asmar-2",
-      "nom": "ASMAR",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/asmar-2/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269123/asmar-269123-6b180c47b8d4b.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269132",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269132",
-      "uid": "adopter-trouver-mon-animal-vis",
-      "nom": "VIS",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/vis/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b192655bd92c.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Vis a été abandonné directement au refuge.\nVis est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nVis devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269124",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269124",
-      "uid": "adopter-trouver-mon-animal-azur-6",
-      "nom": "AZUR",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/azur-6/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269124/azur-269124-6b180c5fa7326.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269131",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269131",
-      "uid": "adopter-trouver-mon-animal-marteau",
-      "nom": "MARTEAU",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marteau/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269131/marteau-269131-6b180e3a1cc15.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Marteau a été abandonné directement au refuge.\nMarteau est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nMarteau devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:269130",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269130",
-      "uid": "adopter-trouver-mon-animal-clou",
-      "nom": "CLOU",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/clou/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269130/clou-269130-6b180e14887c0.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Clou a été abandonné directement au refuge.\nClou est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nClou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
     }
   ],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 194,
-        "dans_zone": 127,
+        "total_site": 218,
+        "dans_zone": 146,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1903,8 +1778,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 6.9,
-    "annonces_zone": 127
+    "duree_s": 8.9,
+    "annonces_zone": 146
   },
   "erreurs": []
 }
