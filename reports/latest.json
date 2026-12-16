@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T01:44:35.146Z",
+  "date": "2026-12-16T16:29:11.774Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -850,54 +850,6 @@
       "nouveau": false
     },
     {
-      "id": "laspa:271407",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271407",
-      "uid": "adopter-trouver-mon-animal-duke-c",
-      "nom": "DUKE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/duke-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271407/duke-c-271407-6b2135e3a98e0.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-15",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Duke est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est le fils de Sanja et le frère de Petra.\nC'est un chaton sociable et très dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Duke pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec le…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": true
-    },
-    {
       "id": "laspa:270772",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1011,16 +963,7 @@
       },
       "description": "Petra est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est la fille de Sanja et la sœur de Duke.\nC'est un chaton sociable et très dynamique. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Petra pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente ave…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     }
   ],
@@ -1143,89 +1086,9 @@
       "sources": [
         "La SPA"
       ]
-    },
-    {
-      "id": "portee-4",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne",
-        "fratrie mentionnée"
-      ],
-      "membres": [
-        "laspa:271407",
-        "laspa:271408"
-      ],
-      "noms": [
-        "DUKE C",
-        "PETRA C"
-      ],
-      "sources": [
-        "La SPA"
-      ]
     }
   ],
   "nouveaux_arrivants": [
-    {
-      "id": "laspa:271407",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271407",
-      "uid": "adopter-trouver-mon-animal-duke-c",
-      "nom": "DUKE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/duke-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271407/duke-c-271407-6b2135e3a98e0.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-15",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Duke est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est le fils de Sanja et le frère de Petra.\nC'est un chaton sociable et très dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Duke pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec le…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
-      "nouveau": true
-    },
     {
       "id": "laspa:271408",
       "source": "laspa",
@@ -1262,16 +1125,7 @@
       },
       "description": "Petra est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est la fille de Sanja et la sœur de Duke.\nC'est un chaton sociable et très dynamique. Elle pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Petra pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente ave…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "fratrie mentionnée"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -1759,8 +1613,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 218,
-        "dans_zone": 146,
+        "total_site": 211,
+        "dans_zone": 140,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1778,8 +1632,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.9,
-    "annonces_zone": 146
+    "duree_s": 10.5,
+    "annonces_zone": 140
   },
   "erreurs": []
 }
