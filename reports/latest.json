@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T16:29:11.774Z",
+  "date": "2026-12-17T12:05:25.675Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -850,6 +850,194 @@
       "nouveau": false
     },
     {
+      "id": "laspa:271940",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271940",
+      "uid": "adopter-trouver-mon-animal-surya-cha",
+      "nom": "SURYA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/surya-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271940/surya-cha-271940-6b22fd6a70f07.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271938",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271938",
+      "uid": "adopter-trouver-mon-animal-manus-cha",
+      "nom": "MANUS CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/manus-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271938/manus-cha-271938-6b22f72d1851a.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Manus est un chaton très câlin et plein de vie, toujours partant pour une partie de jeu. Il pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271942",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271942",
+      "uid": "adopter-trouver-mon-animal-senja-cha",
+      "nom": "SENJA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/senja-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271942/senja-cha-271942-6b22feaf308ee.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Senja est un chaton timide qui aura besoin d'un foyer calme pour prendre confiance.\nIl pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271941",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271941",
+      "uid": "adopter-trouver-mon-animal-wulan-cha",
+      "nom": "WULAN CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/wulan-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271941/wulan-cha-271941-6b22fe047788f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Wulan est un chaton avenant et câlin et joueur.\nIl pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
       "id": "laspa:270772",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1057,6 +1245,41 @@
       ]
     },
     {
+      "id": "portee-4",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "ville": "Chamarande",
+        "departement": "91",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 4,
+      "annonces": 4,
+      "disponibles": 4,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:271938",
+        "laspa:271940",
+        "laspa:271941",
+        "laspa:271942"
+      ],
+      "noms": [
+        "MANUS CHA",
+        "SENJA CHA",
+        "SURYA CHA",
+        "WULAN CHA"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
       "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1089,6 +1312,194 @@
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:271940",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271940",
+      "uid": "adopter-trouver-mon-animal-surya-cha",
+      "nom": "SURYA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/surya-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271940/surya-cha-271940-6b22fd6a70f07.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271938",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271938",
+      "uid": "adopter-trouver-mon-animal-manus-cha",
+      "nom": "MANUS CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/manus-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271938/manus-cha-271938-6b22f72d1851a.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Manus est un chaton très câlin et plein de vie, toujours partant pour une partie de jeu. Il pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271942",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271942",
+      "uid": "adopter-trouver-mon-animal-senja-cha",
+      "nom": "SENJA CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/senja-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271942/senja-cha-271942-6b22feaf308ee.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Senja est un chaton timide qui aura besoin d'un foyer calme pour prendre confiance.\nIl pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:271941",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "271941",
+      "uid": "adopter-trouver-mon-animal-wulan-cha",
+      "nom": "WULAN CHA",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/wulan-cha/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/271941/wulan-cha-271941-6b22fe047788f.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-16",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Chamarande",
+        "slug": "refuge-spa-de-chamarande",
+        "ville": "Chamarande",
+        "code_postal": "91730",
+        "departement": "91",
+        "latitude": 48.533724,
+        "longitude": 2.209265,
+        "precision": "exacte",
+        "distance_km": 38.44465971246643,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
+      },
+      "description": "Wulan est un chaton avenant et câlin et joueur.\nIl pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-4",
+        "taille": 4,
+        "disponibles": 4,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:271408",
       "source": "laspa",
@@ -1614,7 +2025,7 @@
       "laspa": {
         "pages": 1,
         "total_site": 211,
-        "dans_zone": 140,
+        "dans_zone": 144,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1632,8 +2043,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 10.5,
-    "annonces_zone": 140
+    "duree_s": 6.8,
+    "annonces_zone": 144
   },
   "erreurs": []
 }
