@@ -1,4 +1,4 @@
-# Annonces chatons — jeudi 17 décembre 2026
+# Annonces chatons — vendredi 18 décembre 2026
 
 ## 🐾 Chatons de moins de 4 mois (24)
 

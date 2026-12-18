@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17T12:05:25.675Z",
+  "date": "2026-12-18T11:46:18.085Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -28,7 +28,7 @@
       "uid": "adopter-trouver-mon-animal-ohanel",
       "nom": "OHANEL",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/ohanel/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269215/ohanel-269215-6b18225f6013c.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269215/ohanel-269215-6b23fdfe25365.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -75,7 +75,7 @@
       "uid": "adopter-trouver-mon-animal-olyana",
       "nom": "OLYANA",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/olyana/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269214/olyana-269214-6b182236895f5.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269214/olyana-269214-6b23fd12c5b0f.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -2024,8 +2024,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 211,
-        "dans_zone": 144,
+        "total_site": 219,
+        "dans_zone": 149,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -2043,8 +2043,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 6.8,
-    "annonces_zone": 144
+    "duree_s": 8,
+    "annonces_zone": 149
   },
   "erreurs": []
 }
