@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18T11:46:18.085Z",
+  "date": "2026-12-19T11:14:10.018Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -203,8 +203,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -303,8 +303,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -403,57 +403,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271177",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271177",
-      "uid": "adopter-trouver-mon-animal-ceviche",
-      "nom": "CEVICHE",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/ceviche/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271177/ceviche-271177-6b201ae4b388b.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Ceviche a été abandonné directement au refuge.\nCeviche est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nCeviche devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -501,8 +452,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -550,8 +501,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -650,8 +601,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -738,8 +689,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -787,8 +738,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -848,6 +799,45 @@
         ]
       },
       "nouveau": false
+    },
+    {
+      "id": "laspa:272421",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272421",
+      "uid": "adopter-trouver-mon-animal-nyan-pab30286",
+      "nom": "NYAN PAB30286",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/nyan-pab30286/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272421/nyan-pab30286-272421-6b253d62e06cf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "1 mois",
+      "age_mois": 1,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-18",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Plaisir",
+        "slug": "refuge-spa-de-plaisir",
+        "ville": "Plaisir",
+        "code_postal": "78370",
+        "departement": "78",
+        "latitude": 48.799745,
+        "longitude": 1.931481,
+        "precision": "exacte",
+        "distance_km": 33.64370864577482,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
+      },
+      "description": "Chatte encore très timide chez nous, Nyan a fait de gros progrès depuis son arrivée au refuge et semble de plus en plus curieuse avec nous.\nC'est une chatte qui demandera un long temps d'adaptation et qui sait rester très discrète, mieux vaut aller à son rythme.\nPour vie en appartement ou en pavillon.\nNous éviterons les jeunes enfants, mais ok ados.",
+      "fiche_lue": false,
+      "portee": null,
+      "nouveau": true
     },
     {
       "id": "laspa:271940",
@@ -1038,6 +1028,100 @@
       "nouveau": true
     },
     {
+      "id": "laspa:272669",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272669",
+      "uid": "adopter-trouver-mon-animal-larcin-c",
+      "nom": "LARCIN C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/larcin-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272669/larcin-c-272669-6b264c9b93f95.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:272670",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272670",
+      "uid": "adopter-trouver-mon-animal-filouterie-c",
+      "nom": "FILOUTERIE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/filouterie-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272670/filouterie-c-272670-6b264d1f56b33.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
       "id": "laspa:270772",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1116,6 +1200,53 @@
       "nouveau": false
     },
     {
+      "id": "laspa:272668",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272668",
+      "uid": "adopter-trouver-mon-animal-combine-c",
+      "nom": "COMBINE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/combine-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272668/combine-c-272668-6b264c630cbf8.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
       "id": "laspa:271408",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1168,9 +1299,9 @@
       },
       "date_naissance": null,
       "age_mois": 3,
-      "taille": 9,
-      "annonces": 9,
-      "disponibles": 9,
+      "taille": 8,
+      "annonces": 8,
+      "disponibles": 8,
       "confiance": "forte",
       "indices": [
         "même âge et même date de mise en ligne",
@@ -1184,13 +1315,11 @@
         "laspa:271162",
         "laspa:271175",
         "laspa:271176",
-        "laspa:271177",
         "laspa:271178",
         "laspa:271179"
       ],
       "noms": [
         "BRICE",
-        "CEVICHE",
         "EMPANADA",
         "FANFAN",
         "FREUD",
@@ -1280,6 +1409,39 @@
       ]
     },
     {
+      "id": "portee-5",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "ville": "Vaux-Le-Pénil",
+        "departement": "77",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 3,
+      "annonces": 3,
+      "disponibles": 3,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:272668",
+        "laspa:272669",
+        "laspa:272670"
+      ],
+      "noms": [
+        "COMBINE C",
+        "FILOUTERIE C",
+        "LARCIN C"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
       "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1312,6 +1474,186 @@
     }
   ],
   "nouveaux_arrivants": [
+    {
+      "id": "laspa:272669",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272669",
+      "uid": "adopter-trouver-mon-animal-larcin-c",
+      "nom": "LARCIN C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/larcin-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272669/larcin-c-272669-6b264c9b93f95.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:272670",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272670",
+      "uid": "adopter-trouver-mon-animal-filouterie-c",
+      "nom": "FILOUTERIE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/filouterie-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272670/filouterie-c-272670-6b264d1f56b33.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:272668",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272668",
+      "uid": "adopter-trouver-mon-animal-combine-c",
+      "nom": "COMBINE C",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/combine-c/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272668/combine-c-272668-6b264c630cbf8.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "3 mois",
+      "age_mois": 3,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-19",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Vaux-Le-Penil",
+        "slug": "refuge-spa-de-vaux-le-penil",
+        "ville": "Vaux-Le-Pénil",
+        "code_postal": "77000",
+        "departement": "77",
+        "latitude": 48.520575,
+        "longitude": 2.718874,
+        "precision": "exacte",
+        "distance_km": 45.142564706391916,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
+      },
+      "description": null,
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-5",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:272421",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "272421",
+      "uid": "adopter-trouver-mon-animal-nyan-pab30286",
+      "nom": "NYAN PAB30286",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/nyan-pab30286/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/272421/nyan-pab30286-272421-6b253d62e06cf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "1 mois",
+      "age_mois": 1,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-18",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Plaisir",
+        "slug": "refuge-spa-de-plaisir",
+        "ville": "Plaisir",
+        "code_postal": "78370",
+        "departement": "78",
+        "latitude": 48.799745,
+        "longitude": 1.931481,
+        "precision": "exacte",
+        "distance_km": 33.64370864577482,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
+      },
+      "description": "Chatte encore très timide chez nous, Nyan a fait de gros progrès depuis son arrivée au refuge et semble de plus en plus curieuse avec nous.\nC'est une chatte qui demandera un long temps d'adaptation et qui sait rester très discrète, mieux vaut aller à son rythme.\nPour vie en appartement ou en pavillon.\nNous éviterons les jeunes enfants, mais ok ados.",
+      "fiche_lue": false,
+      "portee": null,
+      "nouveau": true
+    },
     {
       "id": "laspa:271940",
       "source": "laspa",
@@ -1577,8 +1919,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1626,8 +1968,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1675,57 +2017,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271177",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271177",
-      "uid": "adopter-trouver-mon-animal-ceviche",
-      "nom": "CEVICHE",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/ceviche/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271177/ceviche-271177-6b201ae4b388b.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Ceviche a été abandonné directement au refuge.\nCeviche est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nCeviche devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1773,8 +2066,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1822,8 +2115,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1871,8 +2164,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1920,8 +2213,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1969,8 +2262,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 9,
-        "disponibles": 9,
+        "taille": 8,
+        "disponibles": 8,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -2024,8 +2317,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 219,
-        "dans_zone": 149,
+        "total_site": 210,
+        "dans_zone": 146,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -2043,8 +2336,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8,
-    "annonces_zone": 149
+    "duree_s": 9.2,
+    "annonces_zone": 146
   },
   "erreurs": []
 }
