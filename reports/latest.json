@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20T11:23:29.713Z",
+  "date": "2026-12-21T13:49:57.458Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -203,8 +203,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -264,55 +264,6 @@
         ]
       },
       "nouveau": false
-    },
-    {
-      "id": "laspa:271175",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271175",
-      "uid": "adopter-trouver-mon-animal-empanada",
-      "nom": "EMPANADA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/empanada/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271175/empanada-271175-6b201a66262fe.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Empanada a été abandonné directement au refuge.\nEmpanada est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nEmpanada devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
     },
     {
       "id": "laspa:269124",
@@ -403,8 +354,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -452,8 +403,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -552,8 +503,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -640,57 +591,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271176",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271176",
-      "uid": "adopter-trouver-mon-animal-pisco",
-      "nom": "PISCO",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/pisco/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271176/pisco-271176-6b201a9b29b73.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Pisco a été abandonné directement au refuge.\nPisco est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nPisco devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1014,62 +916,7 @@
       },
       "description": null,
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:272670",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272670",
-      "uid": "adopter-trouver-mon-animal-filouterie-c",
-      "nom": "FILOUTERIE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/filouterie-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272670/filouterie-c-272670-6b264d1f56b33.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-19",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -1109,53 +956,10 @@
       "description": "Cid est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton sociable, affectueux et dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Il pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nCid est actuellement en traitement pour la teigne. Les soins seront à poursuivre à la maison…",
       "fiche_lue": false,
       "portee": null,
-      "nouveau": true
+      "nouveau": false
     }
   ],
   "portees": [
-    {
-      "id": "portee-3",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "ville": "Gennevilliers",
-        "departement": "92",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 7,
-      "annonces": 7,
-      "disponibles": 7,
-      "confiance": "forte",
-      "indices": [
-        "même âge et même date de mise en ligne",
-        "cité·e dans la description de « YOYO »",
-        "« BRICE » cité·e dans la description"
-      ],
-      "membres": [
-        "laspa:271157",
-        "laspa:271160",
-        "laspa:271162",
-        "laspa:271175",
-        "laspa:271176",
-        "laspa:271178",
-        "laspa:271179"
-      ],
-      "noms": [
-        "BRICE",
-        "EMPANADA",
-        "FANFAN",
-        "FREUD",
-        "PISCO",
-        "TAMBOUILLE",
-        "YOYO"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
     {
       "id": "portee-2",
       "source": "laspa",
@@ -1192,6 +996,45 @@
         "CLOU",
         "MARTEAU",
         "VIS"
+      ],
+      "sources": [
+        "La SPA"
+      ]
+    },
+    {
+      "id": "portee-3",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "ville": "Gennevilliers",
+        "departement": "92",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 5,
+      "annonces": 5,
+      "disponibles": 5,
+      "confiance": "forte",
+      "indices": [
+        "même âge et même date de mise en ligne",
+        "cité·e dans la description de « YOYO »",
+        "« BRICE » cité·e dans la description"
+      ],
+      "membres": [
+        "laspa:271157",
+        "laspa:271160",
+        "laspa:271162",
+        "laspa:271178",
+        "laspa:271179"
+      ],
+      "noms": [
+        "BRICE",
+        "FANFAN",
+        "FREUD",
+        "TAMBOUILLE",
+        "YOYO"
       ],
       "sources": [
         "La SPA"
@@ -1262,37 +1105,6 @@
       "sources": [
         "La SPA"
       ]
-    },
-    {
-      "id": "portee-5",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "ville": "Vaux-Le-Pénil",
-        "departement": "77",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:272669",
-        "laspa:272670"
-      ],
-      "noms": [
-        "FILOUTERIE C",
-        "LARCIN C"
-      ],
-      "sources": [
-        "La SPA"
-      ]
     }
   ],
   "nouveaux_arrivants": [
@@ -1332,62 +1144,7 @@
       },
       "description": null,
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:272670",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272670",
-      "uid": "adopter-trouver-mon-animal-filouterie-c",
-      "nom": "FILOUTERIE C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/filouterie-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272670/filouterie-c-272670-6b264d1f56b33.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-19",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-5",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": true
     },
     {
@@ -1655,57 +1412,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271175",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271175",
-      "uid": "adopter-trouver-mon-animal-empanada",
-      "nom": "EMPANADA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/empanada/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271175/empanada-271175-6b201a66262fe.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Empanada a été abandonné directement au refuge.\nEmpanada est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nEmpanada devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1753,8 +1461,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1802,8 +1510,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1851,8 +1559,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1900,8 +1608,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
+        "taille": 5,
+        "disponibles": 5,
         "confiance": "forte",
         "indices": [
           "même âge et même date de mise en ligne",
@@ -1909,94 +1617,6 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271176",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271176",
-      "uid": "adopter-trouver-mon-animal-pisco",
-      "nom": "PISCO",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/pisco/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271176/pisco-271176-6b201a9b29b73.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Pisco a été abandonné directement au refuge.\nPisco est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nPisco devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 7,
-        "disponibles": 7,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:270772",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "270772",
-      "uid": "adopter-trouver-mon-animal-cid-c",
-      "nom": "CID C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cid-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/270772/cid-c-270772-6b1e6bf69fe38.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-13",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Cid est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton sociable, affectueux et dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Il pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nCid est actuellement en traitement pour la teigne. Les soins seront à poursuivre à la maison…",
-      "fiche_lue": false,
-      "portee": null,
       "nouveau": true
     }
   ],
@@ -2004,8 +1624,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 200,
-        "dans_zone": 139,
+        "total_site": 197,
+        "dans_zone": 130,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -2023,8 +1643,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 7.2,
-    "annonces_zone": 139
+    "duree_s": 11.3,
+    "annonces_zone": 130
   },
   "erreurs": []
 }
