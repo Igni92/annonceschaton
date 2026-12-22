@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21T13:49:57.458Z",
+  "date": "2026-12-22T13:12:23.968Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -212,7 +212,7 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:269132",
@@ -363,7 +363,7 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:271162",
@@ -412,7 +412,7 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:269131",
@@ -512,7 +512,7 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:268862",
@@ -600,7 +600,7 @@
           "« BRICE » cité·e dans la description"
         ]
       },
-      "nouveau": true
+      "nouveau": false
     },
     {
       "id": "laspa:269130",
@@ -652,45 +652,6 @@
         ]
       },
       "nouveau": false
-    },
-    {
-      "id": "laspa:272421",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272421",
-      "uid": "adopter-trouver-mon-animal-nyan-pab30286",
-      "nom": "NYAN PAB30286",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/nyan-pab30286/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272421/nyan-pab30286-272421-6b253d62e06cf.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "1 mois",
-      "age_mois": 1,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-18",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Chatte encore très timide chez nous, Nyan a fait de gros progrès depuis son arrivée au refuge et semble de plus en plus curieuse avec nous.\nC'est une chatte qui demandera un long temps d'adaptation et qui sait rester très discrète, mieux vaut aller à son rythme.\nPour vie en appartement ou en pavillon.\nNous éviterons les jeunes enfants, mais ok ados.",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
     },
     {
       "id": "laspa:271940",
@@ -1148,45 +1109,6 @@
       "nouveau": true
     },
     {
-      "id": "laspa:272421",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272421",
-      "uid": "adopter-trouver-mon-animal-nyan-pab30286",
-      "nom": "NYAN PAB30286",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/nyan-pab30286/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272421/nyan-pab30286-272421-6b253d62e06cf.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "1 mois",
-      "age_mois": 1,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-18",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Plaisir",
-        "slug": "refuge-spa-de-plaisir",
-        "ville": "Plaisir",
-        "code_postal": "78370",
-        "departement": "78",
-        "latitude": 48.799745,
-        "longitude": 1.931481,
-        "precision": "exacte",
-        "distance_km": 33.64370864577482,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/"
-      },
-      "description": "Chatte encore très timide chez nous, Nyan a fait de gros progrès depuis son arrivée au refuge et semble de plus en plus curieuse avec nous.\nC'est une chatte qui demandera un long temps d'adaptation et qui sait rester très discrète, mieux vaut aller à son rythme.\nPour vie en appartement ou en pavillon.\nNous éviterons les jeunes enfants, mais ok ados.",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    },
-    {
       "id": "laspa:271940",
       "source": "laspa",
       "source_label": "La SPA",
@@ -1373,259 +1295,14 @@
         ]
       },
       "nouveau": true
-    },
-    {
-      "id": "laspa:271157",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271157",
-      "uid": "adopter-trouver-mon-animal-tambouille-2",
-      "nom": "TAMBOUILLE",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/tambouille-2/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271157/tambouille-271157-6b2011841c4f1.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Tambouille revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nTambouille est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271178",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271178",
-      "uid": "adopter-trouver-mon-animal-brice",
-      "nom": "BRICE",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/brice/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271178/brice-271178-6b201b2127a1a.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Brice a été abandonné directement au refuge.\nBrice est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nBrice devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement co…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271162",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271162",
-      "uid": "adopter-trouver-mon-animal-freud",
-      "nom": "FREUD",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/freud/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271162/freud-271162-6b20122a567be.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Freud revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFreud est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271160",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271160",
-      "uid": "adopter-trouver-mon-animal-fanfan",
-      "nom": "FANFAN",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/fanfan/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271160/fanfan-271160-6b2011ccd4ff9.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Fanfan revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFanfan est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
-    },
-    {
-      "id": "laspa:271179",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271179",
-      "uid": "adopter-trouver-mon-animal-yoyo-3",
-      "nom": "YOYO",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/yoyo-3/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271179/yoyo-271179-6b201b4bc6f17.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-14",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Yoyo a été abandonné directement au refuge.\nYoyo est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nYoyo devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement contr…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-3",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « YOYO »",
-          "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": true
     }
   ],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 197,
-        "dans_zone": 130,
+        "total_site": 193,
+        "dans_zone": 128,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1643,8 +1320,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 11.3,
-    "annonces_zone": 130
+    "duree_s": 10.2,
+    "annonces_zone": 128
   },
   "erreurs": []
 }
