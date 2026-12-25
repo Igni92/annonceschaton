@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24T12:57:27.110Z",
+  "date": "2026-12-25T12:50:37.450Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -1034,7 +1034,7 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 6.9,
+    "duree_s": 7.9,
     "annonces_zone": 124
   },
   "erreurs": []
