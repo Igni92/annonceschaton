@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25T12:50:37.450Z",
+  "date": "2026-12-26T12:07:57.894Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -654,100 +654,6 @@
       "nouveau": false
     },
     {
-      "id": "laspa:271940",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271940",
-      "uid": "adopter-trouver-mon-animal-surya-cha",
-      "nom": "SURYA CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/surya-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271940/surya-cha-271940-6b2b96f6b5b89.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-16",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:271941",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "271941",
-      "uid": "adopter-trouver-mon-animal-wulan-cha",
-      "nom": "WULAN CHA",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/wulan-cha/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/271941/wulan-cha-271941-6b2b96e8f1c47.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-16",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "slug": "refuge-spa-de-chamarande",
-        "ville": "Chamarande",
-        "code_postal": "91730",
-        "departement": "91",
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "precision": "exacte",
-        "distance_km": 38.44465971246643,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "description": "Wulan est un chaton avenant et câlin et joueur.\nIl pourra vivre en appartement ou en maison.\nACTUELLEMENT EN FAMILLE RELAIS, IL SERA ADOPTABLE ET VISIBLE AU REFUGE À PARTIR DU MERCREDI 23 DÉCEMBRE",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-4",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
-    {
       "id": "laspa:272669",
       "source": "laspa",
       "source_label": "La SPA",
@@ -785,45 +691,6 @@
       "fiche_lue": false,
       "portee": null,
       "nouveau": true
-    },
-    {
-      "id": "laspa:270772",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "270772",
-      "uid": "adopter-trouver-mon-animal-cid-c",
-      "nom": "CID C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/cid-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/270772/cid-c-270772-6b1e6bf69fe38.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-13",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": "Cid est arrivé chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton sociable, affectueux et dynamique. Il pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Il pourra également vivre au contact d'enfants calmes et respectueux de l'animal.\nCid est actuellement en traitement pour la teigne. Les soins seront à poursuivre à la maison…",
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": false
     }
   ],
   "portees": [
@@ -937,37 +804,6 @@
       "sources": [
         "La SPA"
       ]
-    },
-    {
-      "id": "portee-4",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Chamarande",
-        "ville": "Chamarande",
-        "departement": "91",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-chamarande/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:271940",
-        "laspa:271941"
-      ],
-      "noms": [
-        "SURYA CHA",
-        "WULAN CHA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
     }
   ],
   "nouveaux_arrivants": [
@@ -1015,8 +851,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 185,
-        "dans_zone": 124,
+        "total_site": 179,
+        "dans_zone": 119,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -1034,8 +870,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 7.9,
-    "annonces_zone": 124
+    "duree_s": 8.7,
+    "annonces_zone": 119
   },
   "erreurs": []
 }

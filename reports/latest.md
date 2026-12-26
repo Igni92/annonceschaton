@@ -1,6 +1,6 @@
-# Annonces chatons — vendredi 25 décembre 2026
+# Annonces chatons — samedi 26 décembre 2026
 
-## 🐾 Chatons de moins de 4 mois (17)
+## 🐾 Chatons de moins de 4 mois (14)
 
 ### 👨‍👩‍👧‍👦 Portée de 5 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois
 - **[ASMAR](https://www.la-spa.fr/adopter/trouver-mon-animal/asmar-2/)** — 3 mois · ♂ mâle · Europeen
@@ -44,15 +44,7 @@
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 08/12/2026 · La SPA
 
-### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Chamarande · 3 mois · portée probable
-- **[SURYA CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/surya-cha/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Chamarande · 38 km
-  🗓 mis en ligne le 16/12/2026 · La SPA
-- **[WULAN CHA](https://www.la-spa.fr/adopter/trouver-mon-animal/wulan-cha/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Chamarande · 38 km
-  🗓 mis en ligne le 16/12/2026 · La SPA
-
-### Chatons seuls (3)
+### Chatons seuls (2)
 
 - **[CARLYTE](https://www.la-spa.fr/adopter/trouver-mon-animal/carlyte/)** — 3 mois · ♀ femelle · Europeen
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
@@ -60,9 +52,6 @@
 - 🆕 **[LARCIN C](https://www.la-spa.fr/adopter/trouver-mon-animal/larcin-c/)** — 3 mois · ♂ mâle · Europeen
   📍 La SPA - Refuge de Vaux-Le-Penil · Vaux-Le-Pénil (77) · 45 km
   🗓 mis en ligne le 19/12/2026 · La SPA
-- **[CID C](https://www.la-spa.fr/adopter/trouver-mon-animal/cid-c/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Vaux-Le-Penil · Vaux-Le-Pénil (77) · 45 km
-  🗓 mis en ligne le 13/12/2026 · La SPA
 
 _🆕 = 1 nouveau chaton (mis en ligne depuis 7 jours ou jamais vus)._
 

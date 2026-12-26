@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_execution": "2026-12-25T12:50:37.450Z",
+  "derniere_execution": "2026-12-26T12:07:57.894Z",
   "vus": {
     "laspa:239651": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -22,7 +22,7 @@
     },
     "laspa:223043": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LIMBA C"
     },
@@ -40,7 +40,7 @@
     },
     "laspa:221477": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "POIL PILE C"
     },
@@ -76,7 +76,7 @@
     },
     "laspa:202440": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CANNELLE A17342"
     },
@@ -112,13 +112,13 @@
     },
     "laspa:243575": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MERLIN PAB29994"
     },
     "laspa:238314": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CARBONADE"
     },
@@ -148,7 +148,7 @@
     },
     "laspa:197486": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "DRACO PAB28422"
     },
@@ -184,19 +184,19 @@
     },
     "laspa:223046": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LINDT C"
     },
     "laspa:205936": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MALIF"
     },
     "laspa:244161": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "RUSE"
     },
@@ -262,15 +262,9 @@
     },
     "laspa:238133": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "XINTHIA"
-    },
-    "laspa:226546": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "LOR"
     },
     "laspa:244276": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -304,7 +298,7 @@
     },
     "laspa:213459": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SALAMI"
     },
@@ -334,7 +328,7 @@
     },
     "laspa:223032": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "VIDOCQ C"
     },
@@ -352,21 +346,9 @@
     },
     "laspa:244157": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TCHOUKRAVETTE"
-    },
-    "laspa:239930": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "BERENIS (RESERVEE) A17555"
-    },
-    "laspa:237368": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "GUS A17319"
     },
     "laspa:222719": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -452,12 +434,6 @@
       "source": "laspa",
       "nom": "PAB29241 INOOK"
     },
-    "laspa:234399": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "AZALEE"
-    },
     "laspa:238317": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-21T10:50:29.490Z",
@@ -472,15 +448,9 @@
     },
     "laspa:197385": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "JAMES PAB28531"
-    },
-    "laspa:244271": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "ARTEMIS A17437"
     },
     "laspa:223034": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -508,13 +478,13 @@
     },
     "laspa:226526": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BIANCA"
     },
     "laspa:212695": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SNOW PAB28816"
     },
@@ -526,19 +496,13 @@
     },
     "laspa:242902": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TCHOUPIRATE"
     },
-    "laspa:242948": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "PANCAKE"
-    },
     "laspa:223031": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BASTET C"
     },
@@ -568,7 +532,7 @@
     },
     "laspa:213411": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "DLOWNIE"
     },
@@ -1118,12 +1082,6 @@
       "source": "secondechance",
       "nom": "Bigoti"
     },
-    "secondechance:1512436": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Gaston"
-    },
     "secondechance:1511957": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-09-28T12:22:37.533Z",
@@ -1298,30 +1256,6 @@
       "source": "secondechance",
       "nom": "Dundee c"
     },
-    "secondechance:1518963": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Thora c"
-    },
-    "secondechance:1518961": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Athena c"
-    },
-    "secondechance:1518962": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Tyrona c"
-    },
-    "secondechance:1518796": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Bowie"
-    },
     "secondechance:1518794": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -1429,12 +1363,6 @@
       "derniere_vue": "2026-10-02T11:35:30.975Z",
       "source": "secondechance",
       "nom": "Bretzel"
-    },
-    "secondechance:1517579": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Balo"
     },
     "secondechance:1517212": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -1873,12 +1801,6 @@
       "derniere_vue": "2026-10-03T10:49:13.243Z",
       "source": "secondechance",
       "nom": "Brookie"
-    },
-    "secondechance:1519066": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Satine"
     },
     "secondechance:1518713": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -2588,12 +2510,6 @@
       "source": "secondechance",
       "nom": "Blinis"
     },
-    "secondechance:1518570": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Pancake"
-    },
     "secondechance:1518571": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -2641,18 +2557,6 @@
       "derniere_vue": "2026-09-30T11:35:27.960Z",
       "source": "secondechance",
       "nom": "Liya"
-    },
-    "secondechance:1514605": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Chausson"
-    },
-    "secondechance:1514602": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Nala"
     },
     "secondechance:1514559": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -3320,23 +3224,11 @@
       "source": "secondechance",
       "nom": "Tresor"
     },
-    "secondechance:1516844": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Kelya"
-    },
     "secondechance:1516646": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Diva"
-    },
-    "secondechance:1516582": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Aramis"
     },
     "secondechance:1515926": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -3367,12 +3259,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Bucheron"
-    },
-    "secondechance:1514396": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Clara"
     },
     "secondechance:1514337": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -3554,12 +3440,6 @@
       "source": "laspa",
       "nom": "PAB29101 Billy"
     },
-    "laspa:244868": {
-      "premiere_vue": "2026-09-26T10:30:56.801Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "CALYPSO"
-    },
     "laspa:244568": {
       "premiere_vue": "2026-09-26T10:30:56.801Z",
       "derniere_vue": "2026-10-02T11:35:30.975Z",
@@ -3674,12 +3554,6 @@
       "source": "secondechance",
       "nom": "Erell, ildut et ster..."
     },
-    "laspa:239933": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "laspa",
-      "nom": "MARGUERITE A17508"
-    },
     "secondechance:1520398": {
       "premiere_vue": "2026-09-27T11:02:32.694Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -3709,30 +3583,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Salem cab6099"
-    },
-    "secondechance:1520252": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Fergus cab6257"
-    },
-    "secondechance:1520251": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Gordon cab6265"
-    },
-    "secondechance:1520218": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Pucette en accueil c..."
-    },
-    "secondechance:1520214": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Si et am en accueil ..."
     },
     "secondechance:1520201": {
       "premiere_vue": "2026-09-27T11:02:32.694Z",
@@ -3794,12 +3644,6 @@
       "source": "secondechance",
       "nom": "Pacha"
     },
-    "secondechance:1520349": {
-      "premiere_vue": "2026-09-27T11:02:32.694Z",
-      "derniere_vue": "2026-09-27T11:02:32.694Z",
-      "source": "secondechance",
-      "nom": "Calypso"
-    },
     "secondechance:1520242": {
       "premiere_vue": "2026-09-27T11:02:32.694Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -3838,7 +3682,7 @@
     },
     "laspa:245593": {
       "premiere_vue": "2026-09-28T12:22:37.533Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "HILLEL PAB29171"
     },
@@ -4672,7 +4516,7 @@
     },
     "laspa:247170": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GIVRALI PAB30032"
     },
@@ -5296,7 +5140,7 @@
     },
     "laspa:250753": {
       "premiere_vue": "2026-10-13T13:11:17.796Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CELINA PAB30015"
     },
@@ -5590,7 +5434,7 @@
     },
     "laspa:253141": {
       "premiere_vue": "2026-10-21T10:50:29.490Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "DAM"
     },
@@ -5638,7 +5482,7 @@
     },
     "laspa:253159": {
       "premiere_vue": "2026-10-21T10:50:29.490Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TANYA"
     },
@@ -5662,7 +5506,7 @@
     },
     "laspa:253514": {
       "premiere_vue": "2026-10-22T10:51:43.126Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "PANACHE DIT WINNIE PAB30150"
     },
@@ -5980,7 +5824,7 @@
     },
     "laspa:255749": {
       "premiere_vue": "2026-10-28T11:50:38.604Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TACOS C"
     },
@@ -5998,7 +5842,7 @@
     },
     "laspa:255747": {
       "premiere_vue": "2026-10-28T11:50:38.604Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "NIKITA C"
     },
@@ -6016,7 +5860,7 @@
     },
     "laspa:255746": {
       "premiere_vue": "2026-10-28T11:50:38.604Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BISCUIT C"
     },
@@ -6028,7 +5872,7 @@
     },
     "laspa:256250": {
       "premiere_vue": "2026-10-29T11:58:10.387Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "YLONA C"
     },
@@ -6226,7 +6070,7 @@
     },
     "laspa:203948": {
       "premiere_vue": "2026-11-07T12:06:33.933Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ASHCROFT"
     },
@@ -6610,7 +6454,7 @@
     },
     "laspa:262124": {
       "premiere_vue": "2026-11-17T15:11:04.168Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FLIPPER"
     },
@@ -6634,7 +6478,7 @@
     },
     "laspa:262609": {
       "premiere_vue": "2026-11-18T14:48:39.291Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FINN C"
     },
@@ -6658,7 +6502,7 @@
     },
     "laspa:262757": {
       "premiere_vue": "2026-11-19T14:55:13.267Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LUCKY"
     },
@@ -6760,7 +6604,7 @@
     },
     "laspa:263408": {
       "premiere_vue": "2026-11-21T13:54:15.324Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "guilly"
     },
@@ -6892,7 +6736,7 @@
     },
     "laspa:264789": {
       "premiere_vue": "2026-11-24T16:42:58.878Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MANOUCHKA"
     },
@@ -7000,7 +6844,7 @@
     },
     "laspa:265272": {
       "premiere_vue": "2026-11-26T16:01:30.927Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LUTIN HAB17732"
     },
@@ -7042,13 +6886,13 @@
     },
     "laspa:265445": {
       "premiere_vue": "2026-11-27T15:50:32.583Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MIAOUKAT CHA"
     },
     "laspa:265446": {
       "premiere_vue": "2026-11-27T15:50:32.583Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GIA CHA"
     },
@@ -7132,7 +6976,7 @@
     },
     "laspa:266243": {
       "premiere_vue": "2026-11-29T14:46:05.851Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "YSIS C19251"
     },
@@ -7234,7 +7078,7 @@
     },
     "laspa:267423": {
       "premiere_vue": "2026-12-04T06:35:13.154Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "VULCAIN C"
     },
@@ -7300,7 +7144,7 @@
     },
     "laspa:268873": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ROSETTE"
     },
@@ -7312,7 +7156,7 @@
     },
     "laspa:268852": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GUPPY"
     },
@@ -7336,49 +7180,49 @@
     },
     "laspa:268875": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "PIPETTE"
     },
     "laspa:268857": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BARYUM"
     },
     "laspa:268858": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "RHODIUM"
     },
     "laspa:268848": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "JEDD"
     },
     "laspa:268876": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MEOW"
     },
     "laspa:268860": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TERBIUM"
     },
     "laspa:268862": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CARLYTE"
     },
     "laspa:268861": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "UNUN"
     },
@@ -7390,37 +7234,37 @@
     },
     "laspa:268859": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ERBIUM"
     },
     "laspa:268849": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "THISBE"
     },
     "laspa:269208": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "Trotinet"
     },
     "laspa:269215": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "OHANEL"
     },
     "laspa:269123": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ASMAR"
     },
     "laspa:269132": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "VIS"
     },
@@ -7438,19 +7282,19 @@
     },
     "laspa:269124": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "AZUR"
     },
     "laspa:269176": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "NORY"
     },
     "laspa:269131": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MARTEAU"
     },
@@ -7462,13 +7306,13 @@
     },
     "laspa:269065": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "PAB30278 PASTIS"
     },
     "laspa:269214": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "OLYANA"
     },
@@ -7486,13 +7330,13 @@
     },
     "laspa:269217": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ONDÉE"
     },
     "laspa:269130": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CLOU"
     },
@@ -7540,13 +7384,13 @@
     },
     "laspa:269438": {
       "premiere_vue": "2026-12-09T19:41:52.561Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GEDEON A17706"
     },
     "laspa:269445": {
       "premiere_vue": "2026-12-09T19:41:52.561Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GRIBOUILLE A17745"
     },
@@ -7570,7 +7414,7 @@
     },
     "laspa:269442": {
       "premiere_vue": "2026-12-09T19:41:52.561Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MANDRAGORE A17707"
     },
@@ -7618,7 +7462,7 @@
     },
     "laspa:269742": {
       "premiere_vue": "2026-12-10T21:38:04.908Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ALTHEA C"
     },
@@ -7636,25 +7480,25 @@
     },
     "laspa:270189": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GRENADE A17750"
     },
     "laspa:270179": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "NASHI A17755"
     },
     "laspa:269159": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "HADES"
     },
     "laspa:270240": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FIFILLE CHA"
     },
@@ -7678,13 +7522,13 @@
     },
     "laspa:269164": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MIGUEL"
     },
     "laspa:270157": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "KAKI A17758"
     },
@@ -7702,7 +7546,7 @@
     },
     "laspa:269158": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ROCKO"
     },
@@ -7714,19 +7558,19 @@
     },
     "laspa:269167": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BIGGIE"
     },
     "laspa:270324": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "KOSHKI CHA"
     },
     "laspa:270168": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MIRABELLE A17754"
     },
@@ -7750,7 +7594,7 @@
     },
     "laspa:270158": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SUREAU A17752"
     },
@@ -7768,7 +7612,7 @@
     },
     "laspa:270323": {
       "premiere_vue": "2026-12-13T20:37:24.159Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BERLIOZ CHA"
     },
@@ -7780,19 +7624,19 @@
     },
     "laspa:271172": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SAMY"
     },
     "laspa:271163": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TARTINE"
     },
     "laspa:271157": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "TAMBOUILLE"
     },
@@ -7804,7 +7648,7 @@
     },
     "laspa:271081": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ROOKY C"
     },
@@ -7816,7 +7660,7 @@
     },
     "laspa:271178": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BRICE"
     },
@@ -7828,7 +7672,7 @@
     },
     "laspa:271162": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FREUD"
     },
@@ -7840,7 +7684,7 @@
     },
     "laspa:271160": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FANFAN"
     },
@@ -7852,13 +7696,13 @@
     },
     "laspa:271174": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "DAPHNE"
     },
     "laspa:271179": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "YOYO"
     },
@@ -7882,13 +7726,13 @@
     },
     "laspa:271173": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FRED"
     },
     "laspa:271419": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SPARTACUS C"
     },
@@ -7900,7 +7744,7 @@
     },
     "laspa:271410": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "NINA C"
     },
@@ -7936,19 +7780,19 @@
     },
     "laspa:271406": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SANJA C"
     },
     "laspa:271418": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "PARKER C"
     },
     "laspa:271365": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "DAISY"
     },
@@ -8008,7 +7852,7 @@
     },
     "laspa:271742": {
       "premiere_vue": "2026-12-16T16:29:11.774Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "KALOU PAB30268"
     },
@@ -8038,7 +7882,7 @@
     },
     "laspa:272127": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BILOXI C"
     },
@@ -8050,37 +7894,37 @@
     },
     "laspa:272121": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BOSTON C"
     },
     "laspa:272133": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "RUFUS C"
     },
     "laspa:272118": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "KANYE C"
     },
     "laspa:272669": {
       "premiere_vue": "2026-12-19T11:14:10.018Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LARCIN C"
     },
     "laspa:272440": {
       "premiere_vue": "2026-12-19T11:14:10.018Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "AMARYLLIS PAB30000"
     },
     "laspa:272686": {
       "premiere_vue": "2026-12-19T11:14:10.018Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "PLUME PAB30297"
     },
@@ -8104,13 +7948,13 @@
     },
     "laspa:272820": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CASSANDRE A17774"
     },
     "laspa:272815": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "BREE (réservé) A17740"
     },
@@ -8122,19 +7966,19 @@
     },
     "laspa:272823": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "OREO A17777"
     },
     "laspa:272814": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LINETTE A17739"
     },
     "laspa:272824": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MIKY (réservé) A17773"
     },
@@ -8146,25 +7990,25 @@
     },
     "laspa:272813": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "MIKE A17741"
     },
     "laspa:273001": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "EGLANTINE A17566"
     },
     "laspa:272821": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "CAYENNE A17779"
     },
     "laspa:272817": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ELISA A17772"
     },
@@ -8176,49 +8020,49 @@
     },
     "laspa:273393": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GRIBOUILLE PAB30300"
     },
     "laspa:273389": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "FANTOME PAB30209"
     },
     "laspa:273391": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "KUNA PAB30276"
     },
     "laspa:273727": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "SANGOHAN"
     },
     "laspa:273931": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "GASPARD"
     },
     "laspa:238288": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "LILOU"
     },
     "laspa:273736": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "ASTA"
     },
     "laspa:273961": {
       "premiere_vue": "2026-12-24T12:57:27.110Z",
-      "derniere_vue": "2026-12-25T12:50:37.450Z",
+      "derniere_vue": "2026-12-26T12:07:57.894Z",
       "source": "laspa",
       "nom": "POLO"
     }
@@ -8601,19 +8445,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "laspa:234399": {
-      "date_naissance": "2026-02-06",
-      "description": "Azalée arrive de Mayotte. Elle vient tenter sa chance en métropole pour trouver sa famille pour la vie.\nAzalée est une adorable minette qui recherche des adoptants doux et patients.\nAzalée n'a qu'un oeil. Elle devra donc vivre dans un grand appartement, sans sortie extérieure.\nVenez vite la rencontrer !",
-      "description_complete": "Azalée arrive de Mayotte. Elle vient tenter sa chance en métropole pour trouver sa famille pour la vie.\nAzalée est une adorable minette qui recherche des adoptants doux et patients.\nAzalée n'a qu'un oeil. Elle devra donc vivre dans un grand appartement, sans sortie extérieure.\nVenez vite la rencontrer !",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "laspa:238317": {
       "date_naissance": "2026-05-01",
       "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nUn chèque de caution sera demandé lors de l’adoption.\nJasmine est une minette timide qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier…",
@@ -8644,19 +8475,6 @@
       "date_naissance": "2026-04-01",
       "description": "Tchoupirate est arrivé chez nous suite au transfert d'une autre association.\nTchoupirate est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nTchoupirate est en sos car il a un souffle cardiaque.\nTchoupirate devra vivre en appartement, sans sortie extérieure et sans jeunes enfants. La présence d'un premier chat vacciné, identifié…",
       "description_complete": "Tchoupirate est arrivé chez nous suite au transfert d'une autre association.\nTchoupirate est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nTchoupirate est en sos car il a un souffle cardiaque.\nTchoupirate devra vivre en appartement, sans sortie extérieure et sans jeunes enfants. La présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "laspa:242948": {
-      "date_naissance": "2026-06-15",
-      "description": "Pancake est un chaton arrivé au refuge par la fourrière animale. Nous ne connaissons donc rien de sa courte vie.\nPancake est un petit craintif qui recherche des adoptants doux et patients, prêts à lui laisser le temps d’évoluer à son rythme.\nLa présence d’un premier chat au foyer (vacciné, identifié et stérilisé) sera indispensable pour son bon développement.\nIl devra vivre en appartement, sans a…",
-      "description_complete": "Pancake est un chaton arrivé au refuge par la fourrière animale. Nous ne connaissons donc rien de sa courte vie.\nPancake est un petit craintif qui recherche des adoptants doux et patients, prêts à lui laisser le temps d’évoluer à son rythme.\nLa présence d’un premier chat au foyer (vacciné, identifié et stérilisé) sera indispensable pour son bon développement.\nIl devra vivre en appartement, sans accès à l’extérieur et sans jeunes enfants, afin de s’épanouir en toute sérénité.\nVenez vite le rencontrer.",
       "sexe": "male",
       "race": "Europeen",
       "lieu": {
@@ -9925,26 +9743,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1512436": {
-      "date_naissance": null,
-      "date_maj": "2026-09-12",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "",
-      "pelage": "Ras",
-      "taille": "Petit",
-      "description": "Adoptable dans toute la France [A l’adoption Gaston - 2,5mois] Sexe : Mâle &Acirc;ge : Estimée née le 01/06/2026 Race : Commune Poids : 1 kilos 🆗 chiens 🐕 et chats 🐈 🆗 enfants 🧒 Son histoire 📖 : Gaston a été trouvé dans un parc tout seul. La fourrière était en route pour venir le chercher et la famille qui se baladait sur place n'a pas eu le cœur à le laisser à un triste sort a venir... Son carac…",
-      "description_complete": "Adoptable dans toute la France [A l’adoption Gaston - 2,5mois] Sexe : Mâle &Acirc;ge : Estimée née le 01/06/2026 Race : Commune Poids : 1 kilos 🆗 chiens 🐕 et chats 🐈 🆗 enfants 🧒 Son histoire 📖 : Gaston a été trouvé dans un parc tout seul. La fourrière était en route pour venir le chercher et la famille qui se baladait sur place n'a pas eu le cœur à le laisser à un triste sort a venir... Son caractère ☁️ : Gaston est extrêmement câlin! Il se montre des qu'on l'appelle et s'est acclimaté en 3 jours à son nouvel environnement! Il se laisse tout a fait caresser par des enfants en bas âges et ne montre jamais les griffes! Il est également très sociable avec les autres chats et se laisse approcher par les chiens qui savent se montrer doux avec lui! Il a, quoi qu'il en soit, une préférence pour l'humain, les câlins roulé en boule sur le plaid lui plaisent particulièrement et il peut se montrer bavard et plein de ronronnement! Gaston peut paraitre un chat noir très commun mais il a de très beaux reflets marbrés chocolat au soleil qui lui donne fière allure! Le message de la FA 💬 : \"Petit chat qui ne laisse pas indifférent de part sa tendresse et qui saura apporter plein d'amour dans un foyer.\" 📄 A adopter sous contrat associatif en métropole et à la Réunion ☀️ #adoption #protectionanimale #catsofinstagram #share #help",
-      "association": {
-        "nom": "ALIKA PA",
-        "url": "https://www.secondechance.org/refuge/reunion/alika-pa-3258",
-        "code_postal": "97424",
-        "ville": "Piton st leu",
-        "departement": "974"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1512734": {
       "date_naissance": null,
       "date_maj": "2026-09-03",
@@ -10285,46 +10083,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1518963": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Thora est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé. C'est un chaton sociable et affectueux. Thora pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal. Nous ne connaissons pas son entente avec les autres animaux. Retour à la recherche",
-      "description_complete": "Thora est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé. C'est un chaton sociable et affectueux. Thora pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact d'enfants calmes et respectueux de l'animal. Nous ne connaissons pas son entente avec les autres animaux. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA de Vaux le Pénil",
-        "url": "https://www.secondechance.org/refuge/seine-et-marne/refuge-spa-de-vaux-le-penil-45",
-        "code_postal": "77000",
-        "ville": "Vaux le Penil",
-        "departement": "77"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1518796": {
-      "date_naissance": null,
-      "date_maj": "2026-09-22",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Roux et blanc",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Bonjour, Je m'appelle BOWIE et suis née le 10/05/2026. J'ai été trouvée dans un jardin avec maman, et aujourd'hui j'ai 3 mois, donc prête à partir dans ma future famille pour la Vie. Je suis arrivée dans ma Famille d'Accueil avrc BELENOS et BASTET (adoptée). J'étais la plus réservée, mais il ne ma pas fallu longtemps pour prendre possession de mon environnement, et m'y sentir très à l'aise. Je ne…",
-      "description_complete": "Bonjour, Je m'appelle BOWIE et suis née le 10/05/2026. J'ai été trouvée dans un jardin avec maman, et aujourd'hui j'ai 3 mois, donc prête à partir dans ma future famille pour la Vie. Je suis arrivée dans ma Famille d'Accueil avrc BELENOS et BASTET (adoptée). J'étais la plus réservée, mais il ne ma pas fallu longtemps pour prendre possession de mon environnement, et m'y sentir très à l'aise. Je ne me cache plus quand je vois un bipède, et me laisse volontiers prendre dans les bras et caresser, déclenchant aussitôt un flot de ronrons ! D'un tempérament calme et serein, je suis plutôt une contemplative, et lorsque ma F.A. prépare le repas, je m'assoie sur mon petit derrière attendant patiemment la gamelle, alors que les copains s'agitent frénétiquement autour de moi. Par contre, pas question de laisser ma part, on ne plaisante pas avec la nourriture hihi !!! BOWIE est visible à OZOIR-la-FERRIERE. Pour la rencontrer, contactez le 06 89 37 54 33. Retour à la recherche",
-      "association": {
-        "nom": "L'échappée belle",
-        "url": "https://www.secondechance.org/refuge/seine-et-marne/l-echappee-belle-1978",
-        "code_postal": "77330",
-        "ville": "OZOIR LA FERRIERE",
-        "departement": "77"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1518794": {
       "date_naissance": null,
       "date_maj": "2026-09-22",
@@ -10582,26 +10340,6 @@
         "code_postal": "94270",
         "ville": "LE KREMLIN BICETRE",
         "departement": "94"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1517579": {
-      "date_naissance": null,
-      "date_maj": "2026-09-18",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Roux et blanc",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France BALO ATTEND SA FAMILLE POUR LA VIE ! Du haut de ses 4 mois, Balo est un adorable petit chaton plein de vie, de tendresse et de malice. Il adore jouer, recevoir des câlins et partager de jolis moments avec les humains. Balo est identifié par puce électronique et vacciné. Il ne lui manque plus qu’une chose : une famille aimante qui lui ouvrira les portes de son foyer…",
-      "description_complete": "Adoptable dans toute la France BALO ATTEND SA FAMILLE POUR LA VIE ! Du haut de ses 4 mois, Balo est un adorable petit chaton plein de vie, de tendresse et de malice. Il adore jouer, recevoir des câlins et partager de jolis moments avec les humains. Balo est identifié par puce électronique et vacciné. Il ne lui manque plus qu’une chose : une famille aimante qui lui ouvrira les portes de son foyer pour la vie. Si vous souhaitez faire sa connaissance et lui offrir la vie qu’il mérite, contactez-nous ! Association Main dans la Patte Parce que chaque petit cœur mérite sa famille.",
-      "association": {
-        "nom": "Main dans la Patte",
-        "url": "https://www.secondechance.org/refuge/seine-et-marne/main-dans-la-patte-3056",
-        "code_postal": "77310",
-        "ville": "Saint Fargeau Ponthierry",
-        "departement": "77"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
@@ -11702,26 +11440,6 @@
         "code_postal": "78780",
         "ville": "Maurecourt",
         "departement": "78"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1519066": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "3 mois",
-      "race": "CHARTREUX",
-      "sexe": "femelle",
-      "couleur": "Gris",
-      "pelage": "Ras",
-      "taille": "Moyen",
-      "description": "SATINE - A L'ADOPTION (uniquement dans les départements 75,91,92,95,78) Femelle Chartreux Née : 05/06/2026 Poil court bleu Pucée, primo-vaccinée TCL Vermifugée, déparasitée sera stérilisée à 5 mois Propre Actuellement en famille d'accueil dans les dans les Yvelines (78) CONDITIONS D'ADOPTION : Uniquement dans les départements suivants : 75,91,92,95,78 pour un meilleur suivi post-adoption. Nous re…",
-      "description_complete": "SATINE - A L'ADOPTION (uniquement dans les départements 75,91,92,95,78) Femelle Chartreux Née : 05/06/2026 Poil court bleu Pucée, primo-vaccinée TCL Vermifugée, déparasitée sera stérilisée à 5 mois Propre Actuellement en famille d'accueil dans les dans les Yvelines (78) CONDITIONS D'ADOPTION : Uniquement dans les départements suivants : 75,91,92,95,78 pour un meilleur suivi post-adoption. Nous recherchons pour la toute jeune SATINE une famille, avant tout en projet d'adoption réfléchi, responsable, prête à s’investir dans sa sociabilisation. Un chaton fait toujours envie ... Mais c'est un engagement de toute une vie. Sa famille devra être très présente et disponible pour elle. La présence d'un autre chat, très sociable et joueur serait un vrai plus. SATINE est une chatonne très sociable, pas craintive et très câline. SATINE NE SERA ABSOLUMENT PAS DESTINEE A SORTIR. Elle sera donc un chat D'APPARTEMENT , mais la famille devra néanmoins pouvoir répondre à ses besoins de dépenses physiques et mentales, dans un environnement intérieur spacieux. Les fenêtres, balcons, terrasses devront impérativement être sécurisés, avant son arrivée. Premier contact par MP ou par mail à : assolesyeuxdelsa@gmail.com en nous présentant, votre famille, votre cadre de vie, vos occupations professionnelles, votre temps de présence au domicile, votre expérience animale et votre motivation à l'adoption. 07/09/26 : VISITE VETERINAIRE la toute petite SATINE (1,5 kg) a été identifiée et primo-vaccinée Typhus/Coryza/Leucose. Son état général est rassurant. Son transit intestinal est maintenant rétabli. 05/09/26 : PRISE EN CHARGE EN URGENCE DE SATINE ! 2 jours après la prise en charge de sa mère LUNA, nous avons intercepté une annonce de vente de sa chatonne de 2 mois sur un groupe FB ... Après rappel à la loi, nous avons pu la récupérer, sous traitement pour une gastro-intérite. Petite SATINE est également en accueil chez Fotini, mais séparée de sa maman, car celle-ci l'a rejetée à deux reprises lorsqu'elles ont été mises en contact. Heureusement, fotini sait très bien se transformer en maman chat Retour à la recherche",
-      "association": {
-        "nom": "LES YEUX D'ELSA",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/les-yeux-d-elsa-2870",
-        "code_postal": "92240",
-        "ville": "Malakoff",
-        "departement": "92"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
@@ -13245,26 +12963,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1518570": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Pancake est un chaton arrivé au refuge par la fourrière animale. Nous ne connaissons donc rien de sa courte vie. Pancake est un petit craintif qui recherche des adoptants doux et patients, prêts à lui laisser le temps d’évoluer à son rythme. La présence d’un premier chat au foyer (vacciné, identifié et stérilisé) sera indispensable pour son bon développement. Il devra vivre en appartement, sans a…",
-      "description_complete": "Pancake est un chaton arrivé au refuge par la fourrière animale. Nous ne connaissons donc rien de sa courte vie. Pancake est un petit craintif qui recherche des adoptants doux et patients, prêts à lui laisser le temps d’évoluer à son rythme. La présence d’un premier chat au foyer (vacciné, identifié et stérilisé) sera indispensable pour son bon développement. Il devra vivre en appartement, sans accès à l’extérieur et sans jeunes enfants, afin de s’épanouir en toute sérénité. Venez vite le rencontrer. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1518571": {
       "date_naissance": null,
       "date_maj": "2026-09-25",
@@ -14705,26 +14403,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1516844": {
-      "date_naissance": null,
-      "date_maj": "2026-09-16",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tigré",
-      "pelage": "Courts",
-      "taille": "Petit",
-      "description": "Cette adorable petite chatonne est un véritable concentré de douceur. Si elle peut se montre timide au premier abord, elle révèle rapidement son côté très câlin une fois en confiance. Elle adore être prise dans les bras et vous gratifiera alors de nombreux ronrons. 💖 Joueuse et pleine de vie, elle est également très proche de ses congénères, dont la présence la rassure et contribue à son équilibr…",
-      "description_complete": "Cette adorable petite chatonne est un véritable concentré de douceur. Si elle peut se montre timide au premier abord, elle révèle rapidement son côté très câlin une fois en confiance. Elle adore être prise dans les bras et vous gratifiera alors de nombreux ronrons. 💖 Joueuse et pleine de vie, elle est également très proche de ses congénères, dont la présence la rassure et contribue à son équilibre. Pour son épanouissement, nous privilégierons donc une famille ayant déjà un chat sociable et joueur, avec lequel elle pourra partager de belles aventures et de tendres moments. 🐾 ✅ Identifiée par puce électronique, primo-vaccinée, déparasitée. Frais d’adoption 180€. 📍 Visible sur Bezons 95. Retour à la recherche",
-      "association": {
-        "nom": "Les Patounes de Bezons",
-        "url": "https://www.secondechance.org/refuge/val-d-oise/les-patounes-de-bezons-3108",
-        "code_postal": "95870",
-        "ville": "Bezons",
-        "departement": "95"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1516646": {
       "date_naissance": null,
       "date_maj": "2026-09-15",
@@ -14741,26 +14419,6 @@
         "url": "https://www.secondechance.org/refuge/val-d-oise/bel-vie-a-pattes-3932",
         "code_postal": "95400",
         "ville": "Villiers le Bel",
-        "departement": "95"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1516582": {
-      "date_naissance": null,
-      "date_maj": "2026-09-17",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Tigré",
-      "pelage": "Courts",
-      "taille": "Petit",
-      "description": "Curieux, joueur et affectueux, il découvre le monde avec enthousiasme. Entre séances de jeu, explorations et moments de tendresse, il sait déjà faire fondre tous ceux qui le rencontrent. 😺 Issu d’une fratrie de 3. ✅️ Identifié par puce électronique, primo-vacciné, déparasité. Frais d’adoption 180€. ➡️ Stérilisation obligatoire à 6 mois (chèque de caution). ➡️ Visible sur Argenteuil 95. Retour à l…",
-      "description_complete": "Curieux, joueur et affectueux, il découvre le monde avec enthousiasme. Entre séances de jeu, explorations et moments de tendresse, il sait déjà faire fondre tous ceux qui le rencontrent. 😺 Issu d’une fratrie de 3. ✅️ Identifié par puce électronique, primo-vacciné, déparasité. Frais d’adoption 180€. ➡️ Stérilisation obligatoire à 6 mois (chèque de caution). ➡️ Visible sur Argenteuil 95. Retour à la recherche",
-      "association": {
-        "nom": "Les Patounes de Bezons",
-        "url": "https://www.secondechance.org/refuge/val-d-oise/les-patounes-de-bezons-3108",
-        "code_postal": "95870",
-        "ville": "Bezons",
         "departement": "95"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
@@ -14821,26 +14479,6 @@
         "url": "https://www.secondechance.org/refuge/val-d-oise/les-patounes-de-bezons-3108",
         "code_postal": "95870",
         "ville": "Bezons",
-        "departement": "95"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1514396": {
-      "date_naissance": null,
-      "date_maj": "2026-09-08",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Gris et blanc",
-      "pelage": "Ras",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France 🐾 CLARA cherche sa famille pour la vie 🐾 Clara est une adorable chatonne qui a simplement besoin d’un peu de temps pour accorder sa confiance. 💕 Elle n’est pas du genre à se précipiter dans les bras au premier regard : il faudra respecter son rythme, lui laisser le temps d’observer, de découvrir son nouvel environnement et surtout de comprendre qu’elle est en sécuri…",
-      "description_complete": "Adoptable dans toute la France 🐾 CLARA cherche sa famille pour la vie 🐾 Clara est une adorable chatonne qui a simplement besoin d’un peu de temps pour accorder sa confiance. 💕 Elle n’est pas du genre à se précipiter dans les bras au premier regard : il faudra respecter son rythme, lui laisser le temps d’observer, de découvrir son nouvel environnement et surtout de comprendre qu’elle est en sécurité. Une fois en confiance, Clara pourra révéler toute sa personnalité et créer une jolie relation avec sa famille. ❤️ 🏡 Pour elle, nous recherchons : • une famille douce, patiente et prête à respecter son rythme ; • la présence d’un autre chat sociable est indispensable, car Clara a besoin de la compagnie et des codes félins pour évoluer sereinement ; • un environnement sans jeunes enfants, trop brusques ou imprévisibles pour elle. 👉 Clara peut également être accueillie en famille d’accueil en vue d’une adoption, afin de lui permettre de progresser tranquillement dans un environnement adapté. Si vous pensez pouvoir offrir à Clara le cadre dont elle a besoin, n’hésitez pas à nous contacter. 🐱💗 La Petite Tribu Parce que chaque chat mérite une famille qui lui correspond vraiment. En accueil à Montlignon (95) ❌ Pas de covoiturage ✅ Adoption uniquement dans une famille avec un autre chat sociable, on évitera les très jeunes enfants",
-      "association": {
-        "nom": "La Petite Tribu",
-        "url": "https://www.secondechance.org/refuge/val-d-oise/la-petite-tribu-3732",
-        "code_postal": "95680",
-        "ville": "Montlignon",
         "departement": "95"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
@@ -15101,19 +14739,6 @@
         "latitude": 48.799745,
         "longitude": 1.931481,
         "adresse": "Bois de Saint Apolline, 78370 Plaisir"
-      },
-      "mise_en_cache": "2026-09-26T10:30:56.801Z"
-    },
-    "laspa:244868": {
-      "date_naissance": "2026-06-01",
-      "description": "Calypso revient de famille relais.\nCalypso est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat vacciné, identifié et stérilisé est obligatoire pour son bon développement.\nIl devra vivre en appartement sans sortie extérieure et sans jeunes enfants.\nVenez vite le rencontrer!",
-      "description_complete": "Calypso revient de famille relais.\nCalypso est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat vacciné, identifié et stérilisé est obligatoire pour son bon développement.\nIl devra vivre en appartement sans sortie extérieure et sans jeunes enfants.\nVenez vite le rencontrer!",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
       },
       "mise_en_cache": "2026-09-26T10:30:56.801Z"
     },
@@ -15557,86 +15182,6 @@
       },
       "mise_en_cache": "2026-09-27T11:02:32.694Z"
     },
-    "secondechance:1520251": {
-      "date_naissance": null,
-      "date_maj": "2026-09-27",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "GORDON – 5 mois Gordon est un adorable petit matou de 5 mois avec une personnalité déjà bien affirmée ! Gentil et joueur, il aime partager des moments de jeu et profiter de la présence des humains. ❤️ Un petit compagnon plein de vie et attachant, qui attend maintenant de rencontrer sa famille pour la vie et de pouvoir grandir entouré d’amour. Retour à la recherche",
-      "description_complete": "GORDON – 5 mois Gordon est un adorable petit matou de 5 mois avec une personnalité déjà bien affirmée ! Gentil et joueur, il aime partager des moments de jeu et profiter de la présence des humains. ❤️ Un petit compagnon plein de vie et attachant, qui attend maintenant de rencontrer sa famille pour la vie et de pouvoir grandir entouré d’amour. Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-27T11:02:32.694Z"
-    },
-    "secondechance:1520252": {
-      "date_naissance": null,
-      "date_maj": "2026-09-27",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "FERGUS – 5 mois Fergus est un adorable petit minou de 5 mois, gentil et plein de charme. ❤️ Sa petite particularité ? Fergus aime beaucoup parler ! Il n’hésitera probablement pas à vous faire entendre sa jolie voix pour attirer votre attention ou partager un petit moment avec vous. Un jeune matou attachant qui ne demande qu’à trouver une famille avec qui grandir et partager plein de beaux moments…",
-      "description_complete": "FERGUS – 5 mois Fergus est un adorable petit minou de 5 mois, gentil et plein de charme. ❤️ Sa petite particularité ? Fergus aime beaucoup parler ! Il n’hésitera probablement pas à vous faire entendre sa jolie voix pour attirer votre attention ou partager un petit moment avec vous. Un jeune matou attachant qui ne demande qu’à trouver une famille avec qui grandir et partager plein de beaux moments. Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-27T11:02:32.694Z"
-    },
-    "secondechance:1520218": {
-      "date_naissance": null,
-      "date_maj": "2026-09-26",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tigré blanc",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour sa stérilisation obligatoire à 6 mois maxi. Merci. Identifiée, vaccinée. Pucette est une adorable chatonne câline et joueuse. Retour à la recherche",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour sa stérilisation obligatoire à 6 mois maxi. Merci. Identifiée, vaccinée. Pucette est une adorable chatonne câline et joueuse. Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-27T11:02:32.694Z"
-    },
-    "secondechance:1520214": {
-      "date_naissance": null,
-      "date_maj": "2026-09-27",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Crème",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour leurs adoptions, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiés, vermifugés. Si et Am sont frère et soeur, adorables et joueurs. Adoption double de préférence. Retour à la reche…",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour leurs adoptions, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiés, vermifugés. Si et Am sont frère et soeur, adorables et joueurs. Adoption double de préférence. Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-27T11:02:32.694Z"
-    },
     "secondechance:1520201": {
       "date_naissance": null,
       "date_maj": "2026-09-26",
@@ -15834,26 +15379,6 @@
         "code_postal": "91250",
         "ville": "Saint Germain lès Corbeil",
         "departement": "91"
-      },
-      "mise_en_cache": "2026-09-27T11:02:32.694Z"
-    },
-    "secondechance:1520349": {
-      "date_naissance": null,
-      "date_maj": "2026-09-27",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Noir et blanc",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Calypso revient de famille relais. Calypso est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme. La présence d'un premier chat vacciné, identifié et stérilisé est obligatoire pour son bon développement. Il devra vivre en appartement sans sortie extérieure et sans jeunes enfants. Venez vite le rencontrer! Retour à la recherche",
-      "description_complete": "Calypso revient de famille relais. Calypso est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme. La présence d'un premier chat vacciné, identifié et stérilisé est obligatoire pour son bon développement. Il devra vivre en appartement sans sortie extérieure et sans jeunes enfants. Venez vite le rencontrer! Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
       },
       "mise_en_cache": "2026-09-27T11:02:32.694Z"
     },
