@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26T12:07:57.894Z",
+  "date": "2026-12-27T12:22:25.933Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -20,53 +20,6 @@
     "inclure_reserves": false
   },
   "chatons": [
-    {
-      "id": "laspa:269215",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269215",
-      "uid": "adopter-trouver-mon-animal-ohanel",
-      "nom": "OHANEL",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/ohanel/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269215/ohanel-269215-6b23fdfe25365.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "2 mois",
-      "age_mois": 2,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
-    },
     {
       "id": "laspa:269214",
       "source": "laspa",
@@ -103,15 +56,7 @@
       },
       "description": "Adopter un chaton, c'est s'engager pour les 15 prochaines années, voire plus ! Un chat n'est pas un cadeau et une adoption doit être un choix réfléchi, pas une décision prise sur un coup de tête.\nAttention, nos chatons ont actuellement la teigne, une maladie contagieuse qui peut se transmettre aux humains comme aux autres animaux. Ils ne pourront donc pas rejoindre un foyer avec des enfants ou d'…",
       "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
+      "portee": null,
       "nouveau": false
     },
     {
@@ -151,7 +96,7 @@
       "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -202,7 +147,7 @@
       "description": "Tambouille revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nTambouille est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -251,7 +196,7 @@
       "description": "Vis a été abandonné directement au refuge.\nVis est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nVis devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -302,7 +247,7 @@
       "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -353,7 +298,7 @@
       "description": "Brice a été abandonné directement au refuge.\nBrice est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nBrice devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement co…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -402,7 +347,7 @@
       "description": "Freud revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFreud est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -451,7 +396,7 @@
       "description": "Marteau a été abandonné directement au refuge.\nMarteau est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nMarteau devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -502,7 +447,7 @@
       "description": "Fanfan revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFanfan est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -590,7 +535,7 @@
       "description": "Yoyo a été abandonné directement au refuge.\nYoyo est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nYoyo devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement contr…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-3",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -639,7 +584,7 @@
       "description": "Clou a été abandonné directement au refuge.\nClou est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nClou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -652,50 +597,11 @@
         ]
       },
       "nouveau": false
-    },
-    {
-      "id": "laspa:272669",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272669",
-      "uid": "adopter-trouver-mon-animal-larcin-c",
-      "nom": "LARCIN C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/larcin-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272669/larcin-c-272669-6b264c9b93f95.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-19",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
     }
   ],
   "portees": [
     {
-      "id": "portee-2",
+      "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -736,7 +642,7 @@
       ]
     },
     {
-      "id": "portee-3",
+      "id": "portee-2",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -773,86 +679,15 @@
       "sources": [
         "La SPA"
       ]
-    },
-    {
-      "id": "portee-1",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "ville": "Gennevilliers",
-        "departement": "92",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "date_naissance": null,
-      "age_mois": 2,
-      "taille": 2,
-      "annonces": 2,
-      "disponibles": 2,
-      "confiance": "probable",
-      "indices": [
-        "même âge et même date de mise en ligne"
-      ],
-      "membres": [
-        "laspa:269214",
-        "laspa:269215"
-      ],
-      "noms": [
-        "OHANEL",
-        "OLYANA"
-      ],
-      "sources": [
-        "La SPA"
-      ]
     }
   ],
-  "nouveaux_arrivants": [
-    {
-      "id": "laspa:272669",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "272669",
-      "uid": "adopter-trouver-mon-animal-larcin-c",
-      "nom": "LARCIN C",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/larcin-c/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/272669/larcin-c-272669-6b264c9b93f95.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-19",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Vaux-Le-Penil",
-        "slug": "refuge-spa-de-vaux-le-penil",
-        "ville": "Vaux-Le-Pénil",
-        "code_postal": "77000",
-        "departement": "77",
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "precision": "exacte",
-        "distance_km": 45.142564706391916,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/"
-      },
-      "description": null,
-      "fiche_lue": false,
-      "portee": null,
-      "nouveau": true
-    }
-  ],
+  "nouveaux_arrivants": [],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 179,
-        "dans_zone": 119,
+        "total_site": 163,
+        "dans_zone": 106,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -870,8 +705,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8.7,
-    "annonces_zone": 119
+    "duree_s": 10.1,
+    "annonces_zone": 106
   },
   "erreurs": []
 }
