@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27T12:22:25.933Z",
+  "date": "2026-12-28T15:07:41.699Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -686,8 +686,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 163,
-        "dans_zone": 106,
+        "total_site": 160,
+        "dans_zone": 102,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -705,8 +705,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 10.1,
-    "annonces_zone": 106
+    "duree_s": 6.5,
+    "annonces_zone": 102
   },
   "erreurs": []
 }
