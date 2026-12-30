@@ -1,23 +1,6 @@
-# Annonces chatons — mardi 29 décembre 2026
+# Annonces chatons — mercredi 30 décembre 2026
 
-## 🐾 Chatons de moins de 4 mois (12)
-
-### 👨‍👩‍👧‍👦 Portée de 5 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois
-- **[ASMAR](https://www.la-spa.fr/adopter/trouver-mon-animal/asmar-2/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
-- **[AZUR](https://www.la-spa.fr/adopter/trouver-mon-animal/azur-6/)** — 3 mois · ♀ femelle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
-- **[CLOU](https://www.la-spa.fr/adopter/trouver-mon-animal/clou/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
-- **[MARTEAU](https://www.la-spa.fr/adopter/trouver-mon-animal/marteau/)** — 3 mois · ♀ femelle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
-- **[VIS](https://www.la-spa.fr/adopter/trouver-mon-animal/vis/)** — 3 mois · ♀ femelle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
+## 🐾 Chatons de moins de 4 mois (10)
 
 ### 👨‍👩‍👧‍👦 Portée de 5 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois
 - **[TAMBOUILLE](https://www.la-spa.fr/adopter/trouver-mon-animal/tambouille-2/)** — 3 mois · ♀ femelle · Europeen
@@ -35,6 +18,17 @@
 - **[YOYO](https://www.la-spa.fr/adopter/trouver-mon-animal/yoyo-3/)** — 3 mois · ♀ femelle · Europeen
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 14/12/2026 · La SPA
+
+### 👨‍👩‍👧‍👦 Portée de 3 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois · portée probable
+- **[CLOU](https://www.la-spa.fr/adopter/trouver-mon-animal/clou/)** — 3 mois · ♂ mâle · Europeen
+  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
+  🗓 mis en ligne le 08/12/2026 · La SPA
+- **[MARTEAU](https://www.la-spa.fr/adopter/trouver-mon-animal/marteau/)** — 3 mois · ♀ femelle · Europeen
+  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
+  🗓 mis en ligne le 08/12/2026 · La SPA
+- **[VIS](https://www.la-spa.fr/adopter/trouver-mon-animal/vis/)** — 3 mois · ♀ femelle · Europeen
+  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
+  🗓 mis en ligne le 08/12/2026 · La SPA
 
 ### Chatons seuls (2)
 

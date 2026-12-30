@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29T14:14:30.004Z",
+  "date": "2026-12-30T13:24:58.818Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -60,57 +60,6 @@
       "nouveau": false
     },
     {
-      "id": "laspa:269123",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269123",
-      "uid": "adopter-trouver-mon-animal-asmar-2",
-      "nom": "ASMAR",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/asmar-2/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269123/asmar-269123-6b180c47b8d4b.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": false
-    },
-    {
       "id": "laspa:271157",
       "source": "laspa",
       "source_label": "La SPA",
@@ -147,7 +96,7 @@
       "description": "Tambouille revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nTambouille est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -196,67 +145,12 @@
       "description": "Vis a été abandonné directement au refuge.\nVis est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nVis devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
         "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:269124",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269124",
-      "uid": "adopter-trouver-mon-animal-azur-6",
-      "nom": "AZUR",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/azur-6/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269124/azur-269124-6b180c5fa7326.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Asmar et Azur ont été abandonné directement au refuge.\nCe sont deux chatons craintifs qui recherchent des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme.\nIls devront vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour leur bon développement.\nVenez vite les rencontr…",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
-        "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": false
@@ -298,7 +192,7 @@
       "description": "Brice a été abandonné directement au refuge.\nBrice est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nBrice devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement co…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -347,7 +241,7 @@
       "description": "Freud revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFreud est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -396,16 +290,12 @@
       "description": "Marteau a été abandonné directement au refuge.\nMarteau est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nMarteau devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
         "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": false
@@ -447,7 +337,7 @@
       "description": "Fanfan revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFanfan est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -535,7 +425,7 @@
       "description": "Yoyo a été abandonné directement au refuge.\nYoyo est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nYoyo devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement contr…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-2",
+        "id": "portee-1",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -584,16 +474,12 @@
       "description": "Clou a été abandonné directement au refuge.\nClou est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nClou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
-        "taille": 5,
-        "disponibles": 5,
-        "confiance": "forte",
+        "id": "portee-2",
+        "taille": 3,
+        "disponibles": 3,
+        "confiance": "probable",
         "indices": [
-          "« AZUR » cité·e dans la description",
-          "cité·e dans la description de « AZUR »",
-          "même âge et même date de mise en ligne",
-          "cité·e dans la description de « ASMAR »",
-          "« ASMAR » cité·e dans la description"
+          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": false
@@ -602,47 +488,6 @@
   "portees": [
     {
       "id": "portee-1",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "ville": "Gennevilliers",
-        "departement": "92",
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "date_naissance": null,
-      "age_mois": 3,
-      "taille": 5,
-      "annonces": 5,
-      "disponibles": 5,
-      "confiance": "forte",
-      "indices": [
-        "« AZUR » cité·e dans la description",
-        "cité·e dans la description de « AZUR »",
-        "même âge et même date de mise en ligne",
-        "cité·e dans la description de « ASMAR »",
-        "« ASMAR » cité·e dans la description"
-      ],
-      "membres": [
-        "laspa:269123",
-        "laspa:269124",
-        "laspa:269130",
-        "laspa:269131",
-        "laspa:269132"
-      ],
-      "noms": [
-        "ASMAR",
-        "AZUR",
-        "CLOU",
-        "MARTEAU",
-        "VIS"
-      ],
-      "sources": [
-        "La SPA"
-      ]
-    },
-    {
-      "id": "portee-2",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -679,6 +524,39 @@
       "sources": [
         "La SPA"
       ]
+    },
+    {
+      "id": "portee-2",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "ville": "Gennevilliers",
+        "departement": "92",
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "date_naissance": null,
+      "age_mois": 3,
+      "taille": 3,
+      "annonces": 3,
+      "disponibles": 3,
+      "confiance": "probable",
+      "indices": [
+        "même âge et même date de mise en ligne"
+      ],
+      "membres": [
+        "laspa:269130",
+        "laspa:269131",
+        "laspa:269132"
+      ],
+      "noms": [
+        "CLOU",
+        "MARTEAU",
+        "VIS"
+      ],
+      "sources": [
+        "La SPA"
+      ]
     }
   ],
   "nouveaux_arrivants": [],
@@ -686,8 +564,8 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 156,
-        "dans_zone": 101,
+        "total_site": 157,
+        "dans_zone": 99,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -705,8 +583,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 6.2,
-    "annonces_zone": 101
+    "duree_s": 10.3,
+    "annonces_zone": 99
   },
   "erreurs": []
 }
