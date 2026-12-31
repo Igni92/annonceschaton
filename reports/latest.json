@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30T13:24:58.818Z",
+  "date": "2026-12-31T13:40:29.926Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -28,7 +28,7 @@
       "uid": "adopter-trouver-mon-animal-olyana",
       "nom": "OLYANA",
       "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/olyana/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269214/olyana-269214-6b23fd12c5b0f.jpg",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/269214/olyana-269214-6b365609c0098.jpg",
       "espece": "chat",
       "race": "Europeen",
       "sexe": "femelle",
@@ -146,8 +146,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -291,8 +291,8 @@
       "fiche_lue": false,
       "portee": {
         "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
+        "taille": 2,
+        "disponibles": 2,
         "confiance": "probable",
         "indices": [
           "même âge et même date de mise en ligne"
@@ -436,53 +436,6 @@
         ]
       },
       "nouveau": false
-    },
-    {
-      "id": "laspa:269130",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269130",
-      "uid": "adopter-trouver-mon-animal-clou",
-      "nom": "CLOU",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/clou/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269130/clou-269130-6b180e14887c0.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "male",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Clou a été abandonné directement au refuge.\nClou est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nClou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 3,
-        "disponibles": 3,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
-        ]
-      },
-      "nouveau": false
     }
   ],
   "portees": [
@@ -537,20 +490,18 @@
       },
       "date_naissance": null,
       "age_mois": 3,
-      "taille": 3,
-      "annonces": 3,
-      "disponibles": 3,
+      "taille": 2,
+      "annonces": 2,
+      "disponibles": 2,
       "confiance": "probable",
       "indices": [
         "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:269130",
         "laspa:269131",
         "laspa:269132"
       ],
       "noms": [
-        "CLOU",
         "MARTEAU",
         "VIS"
       ],
@@ -564,7 +515,7 @@
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 157,
+        "total_site": 154,
         "dans_zone": 99,
         "fiches": 0,
         "fiches_cache": 0,
@@ -583,7 +534,7 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 10.3,
+    "duree_s": 8,
     "annonces_zone": 99
   },
   "erreurs": []

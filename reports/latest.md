@@ -1,6 +1,6 @@
-# Annonces chatons — mercredi 30 décembre 2026
+# Annonces chatons — jeudi 31 décembre 2026
 
-## 🐾 Chatons de moins de 4 mois (10)
+## 🐾 Chatons de moins de 4 mois (9)
 
 ### 👨‍👩‍👧‍👦 Portée de 5 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois
 - **[TAMBOUILLE](https://www.la-spa.fr/adopter/trouver-mon-animal/tambouille-2/)** — 3 mois · ♀ femelle · Europeen
@@ -19,10 +19,7 @@
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 14/12/2026 · La SPA
 
-### 👨‍👩‍👧‍👦 Portée de 3 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois · portée probable
-- **[CLOU](https://www.la-spa.fr/adopter/trouver-mon-animal/clou/)** — 3 mois · ♂ mâle · Europeen
-  📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
-  🗓 mis en ligne le 08/12/2026 · La SPA
+### 👨‍👩‍👧‍👦 Portée de 2 chatons · La SPA - Refuge de Gennevilliers – Grammont · 3 mois · portée probable
 - **[MARTEAU](https://www.la-spa.fr/adopter/trouver-mon-animal/marteau/)** — 3 mois · ♀ femelle · Europeen
   📍 La SPA - Refuge de Gennevilliers – Grammont · 11 km
   🗓 mis en ligne le 08/12/2026 · La SPA
