@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31T13:40:29.926Z",
+  "date": "2027-01-01T14:11:26.579Z",
   "zone": {
     "mode": "rayon",
     "label": "50 km autour de Paris 11e Arrondissement",
@@ -20,6 +20,53 @@
     "inclure_reserves": false
   },
   "chatons": [
+    {
+      "id": "laspa:276363",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "276363",
+      "uid": "adopter-trouver-mon-animal-dingo",
+      "nom": "DINGO",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/dingo/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/276363/dingo-276363-6b366678c487c.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-31",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "slug": "refuge-spa-de-gennevilliers-grammont",
+        "ville": "Gennevilliers",
+        "code_postal": "92230",
+        "departement": "92",
+        "latitude": 48.944761979335,
+        "longitude": 2.3035775797623,
+        "precision": "exacte",
+        "distance_km": 11.010003446778313,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "description": "Dingo profite d'un transfert avec le refuge de Guadeloupe pour venir tenter sa chance en métropole et trouver sa famille pour la vie !\nDingo est un petit chaton plein d'énergie, toujours prêt à jouer et à faire toutes les bêtises possibles ! Il aura besoin d'une famille prête à suivre son rythme de petit aventurier.\nIl est actuellement en traitement contre la teigne et ne pourra donc pas rejoindr…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
     {
       "id": "laspa:269214",
       "source": "laspa",
@@ -60,6 +107,53 @@
       "nouveau": false
     },
     {
+      "id": "laspa:276362",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "276362",
+      "uid": "adopter-trouver-mon-animal-divine",
+      "nom": "DIVINE",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/divine/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/276362/divine-276362-6b366657c48bf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-31",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "slug": "refuge-spa-de-gennevilliers-grammont",
+        "ville": "Gennevilliers",
+        "code_postal": "92230",
+        "departement": "92",
+        "latitude": 48.944761979335,
+        "longitude": 2.3035775797623,
+        "precision": "exacte",
+        "distance_km": 11.010003446778313,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "description": "Divine profite d'un transfert avec le refuge de Guadeloupe pour venir tenter sa chance en métropole.\nDivine est une gentille minette qui recherche des adoptants doux et patients, qui lui laisseront le temps de prendre confiance et d'évoluer à son rythme.\nElle est actuellement en traitement contre la teigne. Celui-ci devra être poursuivi au sein de son futur foyer.\nVenez vite la rencontrer !",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
       "id": "laspa:271157",
       "source": "laspa",
       "source_label": "La SPA",
@@ -96,7 +190,7 @@
       "description": "Tambouille revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nTambouille est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -104,53 +198,6 @@
           "même âge et même date de mise en ligne",
           "cité·e dans la description de « YOYO »",
           "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:269132",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269132",
-      "uid": "adopter-trouver-mon-animal-vis",
-      "nom": "VIS",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/vis/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269132/vis-269132-6b192655bd92c.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Vis a été abandonné directement au refuge.\nVis est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nVis devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": false
@@ -192,7 +239,7 @@
       "description": "Brice a été abandonné directement au refuge.\nBrice est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nBrice devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement co…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -241,7 +288,7 @@
       "description": "Freud revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFreud est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -249,53 +296,6 @@
           "même âge et même date de mise en ligne",
           "cité·e dans la description de « YOYO »",
           "« BRICE » cité·e dans la description"
-        ]
-      },
-      "nouveau": false
-    },
-    {
-      "id": "laspa:269131",
-      "source": "laspa",
-      "source_label": "La SPA",
-      "source_id": "269131",
-      "uid": "adopter-trouver-mon-animal-marteau",
-      "nom": "MARTEAU",
-      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/marteau/",
-      "image": "https://www.la-spa.fr/app/app/uploads/animals/269131/marteau-269131-6b180e3a1cc15.jpg",
-      "espece": "chat",
-      "race": "Europeen",
-      "sexe": "femelle",
-      "age_categorie": "junior",
-      "age_texte": "3 mois",
-      "age_mois": 3,
-      "age_source": "fiche",
-      "age_conflit": null,
-      "date_naissance": null,
-      "date_publication": "2026-12-08",
-      "reserve": false,
-      "sos": false,
-      "fad": false,
-      "lieu": {
-        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
-        "slug": "refuge-spa-de-gennevilliers-grammont",
-        "ville": "Gennevilliers",
-        "code_postal": "92230",
-        "departement": "92",
-        "latitude": 48.944761979335,
-        "longitude": 2.3035775797623,
-        "precision": "exacte",
-        "distance_km": 11.010003446778313,
-        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
-      },
-      "description": "Marteau a été abandonné directement au refuge.\nMarteau est un loulou craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nMarteau devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nLa présence d'un premier chat vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nVenez vite le rencontrer !",
-      "fiche_lue": false,
-      "portee": {
-        "id": "portee-2",
-        "taille": 2,
-        "disponibles": 2,
-        "confiance": "probable",
-        "indices": [
-          "même âge et même date de mise en ligne"
         ]
       },
       "nouveau": false
@@ -337,7 +337,7 @@
       "description": "Fanfan revient de famille relais.\nC'est un chaton très mignon qui recherche des adoptants doux et patients qui lui demanderont le temps d'évoluer à son rythme.\nFanfan est actuellement en traitement contre la teigne.\nLe traitement sera fourni et tout vous sera expliqué au refuge.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite la rencontrer !",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -425,7 +425,7 @@
       "description": "Yoyo a été abandonné directement au refuge.\nYoyo est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour son bon développement.\nYoyo devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nBrice est actuellement en traitement contr…",
       "fiche_lue": false,
       "portee": {
-        "id": "portee-1",
+        "id": "portee-2",
         "taille": 5,
         "disponibles": 5,
         "confiance": "forte",
@@ -440,7 +440,7 @@
   ],
   "portees": [
     {
-      "id": "portee-1",
+      "id": "portee-2",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -479,7 +479,7 @@
       ]
     },
     {
-      "id": "portee-2",
+      "id": "portee-1",
       "source": "laspa",
       "source_label": "La SPA",
       "lieu": {
@@ -489,7 +489,7 @@
         "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
       },
       "date_naissance": null,
-      "age_mois": 3,
+      "age_mois": 2,
       "taille": 2,
       "annonces": 2,
       "disponibles": 2,
@@ -498,25 +498,120 @@
         "même âge et même date de mise en ligne"
       ],
       "membres": [
-        "laspa:269131",
-        "laspa:269132"
+        "laspa:276362",
+        "laspa:276363"
       ],
       "noms": [
-        "MARTEAU",
-        "VIS"
+        "DINGO",
+        "DIVINE"
       ],
       "sources": [
         "La SPA"
       ]
     }
   ],
-  "nouveaux_arrivants": [],
+  "nouveaux_arrivants": [
+    {
+      "id": "laspa:276363",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "276363",
+      "uid": "adopter-trouver-mon-animal-dingo",
+      "nom": "DINGO",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/dingo/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/276363/dingo-276363-6b366678c487c.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "male",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-31",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "slug": "refuge-spa-de-gennevilliers-grammont",
+        "ville": "Gennevilliers",
+        "code_postal": "92230",
+        "departement": "92",
+        "latitude": 48.944761979335,
+        "longitude": 2.3035775797623,
+        "precision": "exacte",
+        "distance_km": 11.010003446778313,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "description": "Dingo profite d'un transfert avec le refuge de Guadeloupe pour venir tenter sa chance en métropole et trouver sa famille pour la vie !\nDingo est un petit chaton plein d'énergie, toujours prêt à jouer et à faire toutes les bêtises possibles ! Il aura besoin d'une famille prête à suivre son rythme de petit aventurier.\nIl est actuellement en traitement contre la teigne et ne pourra donc pas rejoindr…",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    },
+    {
+      "id": "laspa:276362",
+      "source": "laspa",
+      "source_label": "La SPA",
+      "source_id": "276362",
+      "uid": "adopter-trouver-mon-animal-divine",
+      "nom": "DIVINE",
+      "url": "https://www.la-spa.fr/adopter/trouver-mon-animal/divine/",
+      "image": "https://www.la-spa.fr/app/app/uploads/animals/276362/divine-276362-6b366657c48bf.jpg",
+      "espece": "chat",
+      "race": "Europeen",
+      "sexe": "femelle",
+      "age_categorie": "junior",
+      "age_texte": "2 mois",
+      "age_mois": 2,
+      "age_source": "fiche",
+      "age_conflit": null,
+      "date_naissance": null,
+      "date_publication": "2026-12-31",
+      "reserve": false,
+      "sos": false,
+      "fad": false,
+      "lieu": {
+        "nom": "La SPA - Refuge de Gennevilliers – Grammont",
+        "slug": "refuge-spa-de-gennevilliers-grammont",
+        "ville": "Gennevilliers",
+        "code_postal": "92230",
+        "departement": "92",
+        "latitude": 48.944761979335,
+        "longitude": 2.3035775797623,
+        "precision": "exacte",
+        "distance_km": 11.010003446778313,
+        "url": "https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/"
+      },
+      "description": "Divine profite d'un transfert avec le refuge de Guadeloupe pour venir tenter sa chance en métropole.\nDivine est une gentille minette qui recherche des adoptants doux et patients, qui lui laisseront le temps de prendre confiance et d'évoluer à son rythme.\nElle est actuellement en traitement contre la teigne. Celui-ci devra être poursuivi au sein de son futur foyer.\nVenez vite la rencontrer !",
+      "fiche_lue": false,
+      "portee": {
+        "id": "portee-1",
+        "taille": 2,
+        "disponibles": 2,
+        "confiance": "probable",
+        "indices": [
+          "même âge et même date de mise en ligne"
+        ]
+      },
+      "nouveau": true
+    }
+  ],
   "stats": {
     "sources": {
       "laspa": {
         "pages": 1,
-        "total_site": 154,
-        "dans_zone": 99,
+        "total_site": 166,
+        "dans_zone": 111,
         "fiches": 0,
         "fiches_cache": 0,
         "erreurs": 0
@@ -534,8 +629,8 @@
     },
     "requests": 12,
     "retries": 0,
-    "duree_s": 8,
-    "annonces_zone": 99
+    "duree_s": 6.9,
+    "annonces_zone": 111
   },
   "erreurs": []
 }

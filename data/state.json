@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_execution": "2026-12-31T13:40:29.926Z",
+  "derniere_execution": "2027-01-01T14:11:26.579Z",
   "vus": {
     "laspa:219109": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -16,7 +16,7 @@
     },
     "laspa:223043": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LIMBA C"
     },
@@ -34,7 +34,7 @@
     },
     "laspa:221477": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "POIL PILE C"
     },
@@ -70,7 +70,7 @@
     },
     "laspa:202440": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "CANNELLE A17342"
     },
@@ -100,13 +100,13 @@
     },
     "laspa:243575": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MERLIN PAB29994"
     },
     "laspa:238314": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "CARBONADE"
     },
@@ -136,7 +136,7 @@
     },
     "laspa:197486": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DRACO PAB28422"
     },
@@ -145,12 +145,6 @@
       "derniere_vue": "2026-10-24T09:59:16.021Z",
       "source": "laspa",
       "nom": "PASTMAY"
-    },
-    "laspa:213559": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "ABI"
     },
     "laspa:238305": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -166,19 +160,19 @@
     },
     "laspa:223046": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LINDT C"
     },
     "laspa:205936": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MALIF"
     },
     "laspa:244161": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "RUSE"
     },
@@ -290,12 +284,6 @@
       "source": "laspa",
       "nom": "TIO"
     },
-    "laspa:242905": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "BROOISE"
-    },
     "laspa:235656": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-12-04T06:35:13.154Z",
@@ -304,7 +292,7 @@
     },
     "laspa:223032": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "VIDOCQ C"
     },
@@ -356,12 +344,6 @@
       "source": "laspa",
       "nom": "HILDA A17435"
     },
-    "laspa:242248": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "MAGNI"
-    },
     "laspa:195787": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-11-30T17:48:22.642Z",
@@ -406,7 +388,7 @@
     },
     "laspa:197385": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "JAMES PAB28531"
     },
@@ -436,13 +418,13 @@
     },
     "laspa:226526": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BIANCA"
     },
     "laspa:212695": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SNOW PAB28816"
     },
@@ -454,51 +436,27 @@
     },
     "laspa:242902": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "TCHOUPIRATE"
     },
     "laspa:223031": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BASTET C"
     },
-    "laspa:239500": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "ORPHIE CHA"
-    },
-    "laspa:243145": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "AVAST C"
-    },
     "laspa:213411": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DLOWNIE"
-    },
-    "laspa:238291": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "ROYOU"
     },
     "laspa:195003": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-25T10:24:03.905Z",
       "source": "laspa",
       "nom": "PONGO"
-    },
-    "secondechance:1519781": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Chaussette en accuei..."
     },
     "secondechance:1519771": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -590,24 +548,6 @@
       "source": "secondechance",
       "nom": "Batcat en accueil ch..."
     },
-    "secondechance:1516013": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Face"
-    },
-    "secondechance:1516012": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Pile"
-    },
-    "secondechance:1515042": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Jojo"
-    },
     "secondechance:1513653": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -667,18 +607,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Baya"
-    },
-    "secondechance:1508948": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Lux"
-    },
-    "secondechance:1508942": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Nox"
     },
     "secondechance:1508534": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -782,18 +710,6 @@
       "source": "secondechance",
       "nom": "Kelli"
     },
-    "secondechance:1488673": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Sichuan"
-    },
-    "secondechance:1488205": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Pepper"
-    },
     "secondechance:1487891": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -823,12 +739,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Bulle"
-    },
-    "secondechance:1519197": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Kawa"
     },
     "secondechance:1518889": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -1058,12 +968,6 @@
       "source": "secondechance",
       "nom": "Bjorg de roissy"
     },
-    "secondechance:1518975": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Avast c"
-    },
     "secondechance:1518794": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -1250,12 +1154,6 @@
       "source": "secondechance",
       "nom": "Bloom"
     },
-    "secondechance:1514519": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Bowy"
-    },
     "secondechance:1514269": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -1285,12 +1183,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Mousse"
-    },
-    "secondechance:1508187": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Lily"
     },
     "secondechance:1507907": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -1478,12 +1370,6 @@
       "source": "secondechance",
       "nom": "Bebel"
     },
-    "secondechance:1519198": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Brookie"
-    },
     "secondechance:1518713": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -1664,18 +1550,6 @@
       "source": "secondechance",
       "nom": "Bran"
     },
-    "secondechance:1488824": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Tony (réservé)"
-    },
-    "secondechance:1487960": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Xéna ( réservée )"
-    },
     "secondechance:1519384": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -1729,12 +1603,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Venus"
-    },
-    "secondechance:1515436": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Orphie cha"
     },
     "secondechance:1514531": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -2348,12 +2216,6 @@
       "source": "secondechance",
       "nom": "Elfy"
     },
-    "secondechance:1517661": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Bolide"
-    },
     "secondechance:1517660": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -2485,12 +2347,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Babette"
-    },
-    "secondechance:1495590": {
-      "premiere_vue": "2026-09-25T10:50:04.448Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Sarabi"
     },
     "secondechance:1495587": {
       "premiere_vue": "2026-09-25T10:50:04.448Z",
@@ -2926,7 +2782,7 @@
     },
     "laspa:245593": {
       "premiere_vue": "2026-09-28T12:22:37.533Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "HILLEL PAB29171"
     },
@@ -3050,12 +2906,6 @@
       "source": "secondechance",
       "nom": "Rowling"
     },
-    "laspa:246206": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "FANTCHA"
-    },
     "laspa:246217": {
       "premiere_vue": "2026-09-30T11:35:27.960Z",
       "derniere_vue": "2026-11-01T12:20:19.778Z",
@@ -3085,12 +2935,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "laspa",
       "nom": "BAMBOU"
-    },
-    "laspa:246085": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "JOLI"
     },
     "laspa:246216": {
       "premiere_vue": "2026-09-30T11:35:27.960Z",
@@ -3169,30 +3013,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Bambou"
-    },
-    "secondechance:1521177": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Charmant"
-    },
-    "secondechance:1521175": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Craquant"
-    },
-    "secondechance:1521173": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Adorable"
-    },
-    "secondechance:1521170": {
-      "premiere_vue": "2026-09-30T11:35:27.960Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Joli"
     },
     "secondechance:1521033": {
       "premiere_vue": "2026-09-30T11:35:27.960Z",
@@ -3290,23 +3110,11 @@
       "source": "secondechance",
       "nom": "Mochi"
     },
-    "secondechance:1521393": {
-      "premiere_vue": "2026-10-01T12:04:13.600Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Mowgli"
-    },
     "secondechance:1521390": {
       "premiere_vue": "2026-10-01T12:04:13.600Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Nox"
-    },
-    "secondechance:1521389": {
-      "premiere_vue": "2026-10-01T12:04:13.600Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Oslo"
     },
     "secondechance:1521397": {
       "premiere_vue": "2026-10-01T12:04:13.600Z",
@@ -3362,12 +3170,6 @@
       "source": "secondechance",
       "nom": "Ken"
     },
-    "secondechance:1521552": {
-      "premiere_vue": "2026-10-01T12:04:13.600Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Fantcha"
-    },
     "secondechance:1521515": {
       "premiere_vue": "2026-10-01T12:04:13.600Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -3385,12 +3187,6 @@
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Sue"
-    },
-    "secondechance:1521509": {
-      "premiere_vue": "2026-10-01T12:04:13.600Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Pilouline"
     },
     "secondechance:1521502": {
       "premiere_vue": "2026-10-01T12:04:13.600Z",
@@ -3536,29 +3332,11 @@
       "source": "secondechance",
       "nom": "Abasi et nedjem"
     },
-    "laspa:247729": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "QWARTZ ROSE"
-    },
     "laspa:247730": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-17T09:53:48.823Z",
       "source": "laspa",
       "nom": "SIENNA"
-    },
-    "laspa:247718": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "BRUME"
-    },
-    "laspa:247749": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "TUTUH"
     },
     "laspa:247720": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
@@ -3566,35 +3344,11 @@
       "source": "laspa",
       "nom": "SONGE"
     },
-    "laspa:247737": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "LUCCA"
-    },
-    "laspa:247721": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "FRY"
-    },
-    "laspa:247740": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "AREZZO"
-    },
     "laspa:247726": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-11T11:49:07.579Z",
       "source": "laspa",
       "nom": "YURI"
-    },
-    "laspa:247748": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "RUBY"
     },
     "laspa:247717": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
@@ -3604,27 +3358,15 @@
     },
     "laspa:247170": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GIVRALI PAB30032"
-    },
-    "laspa:247747": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "JIAOZI"
     },
     "laspa:247719": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "laspa",
       "nom": "ECLIPSE"
-    },
-    "laspa:247745": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "laspa",
-      "nom": "HAKAO"
     },
     "secondechance:1522596": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
@@ -3644,18 +3386,6 @@
       "source": "secondechance",
       "nom": "Vomo en accueil chez..."
     },
-    "secondechance:1522593": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Beqa en accueil chez..."
-    },
-    "secondechance:1522454": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Hamich cab6275"
-    },
     "secondechance:1522441": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
@@ -3674,65 +3404,17 @@
       "source": "secondechance",
       "nom": "Elya cab6357"
     },
-    "secondechance:1522309": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Croquette cab6362"
-    },
     "secondechance:1522302": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Popcorn cab6363"
     },
-    "secondechance:1522294": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Indie cab6360"
-    },
-    "secondechance:1522292": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Kya cab6361"
-    },
-    "secondechance:1522290": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Auguste cab6364"
-    },
-    "secondechance:1522282": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Cachemire cab6366"
-    },
-    "secondechance:1522284": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Billy cab6369"
-    },
     "secondechance:1522147": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Mana en accueil chez..."
-    },
-    "secondechance:1522146": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Waya en accueil chez..."
-    },
-    "secondechance:1522145": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Monu en accueil chez..."
     },
     "secondechance:1522143": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
@@ -3776,35 +3458,11 @@
       "source": "secondechance",
       "nom": "Belle"
     },
-    "secondechance:1522301": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Pipette hab17697"
-    },
     "secondechance:1522299": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
       "derniere_vue": "2026-10-04T11:31:21.801Z",
       "source": "secondechance",
       "nom": "Nimra hab17696"
-    },
-    "secondechance:1522300": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Gollum hab17698"
-    },
-    "secondechance:1522298": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Zephir hab17715"
-    },
-    "secondechance:1522297": {
-      "premiere_vue": "2026-10-03T10:49:13.243Z",
-      "derniere_vue": "2026-10-03T10:49:13.243Z",
-      "source": "secondechance",
-      "nom": "Jade hab17717"
     },
     "secondechance:1522168": {
       "premiere_vue": "2026-10-03T10:49:13.243Z",
@@ -4228,7 +3886,7 @@
     },
     "laspa:250753": {
       "premiere_vue": "2026-10-13T13:11:17.796Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "CELINA PAB30015"
     },
@@ -4522,7 +4180,7 @@
     },
     "laspa:253141": {
       "premiere_vue": "2026-10-21T10:50:29.490Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DAM"
     },
@@ -4912,7 +4570,7 @@
     },
     "laspa:255749": {
       "premiere_vue": "2026-10-28T11:50:38.604Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "TACOS C"
     },
@@ -4930,7 +4588,7 @@
     },
     "laspa:255747": {
       "premiere_vue": "2026-10-28T11:50:38.604Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "NIKITA C"
     },
@@ -4960,7 +4618,7 @@
     },
     "laspa:256250": {
       "premiere_vue": "2026-10-29T11:58:10.387Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "YLONA C"
     },
@@ -5542,7 +5200,7 @@
     },
     "laspa:262124": {
       "premiere_vue": "2026-11-17T15:11:04.168Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FLIPPER"
     },
@@ -5566,7 +5224,7 @@
     },
     "laspa:262609": {
       "premiere_vue": "2026-11-18T14:48:39.291Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FINN C"
     },
@@ -5590,7 +5248,7 @@
     },
     "laspa:262757": {
       "premiere_vue": "2026-11-19T14:55:13.267Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LUCKY"
     },
@@ -5932,7 +5590,7 @@
     },
     "laspa:265272": {
       "premiere_vue": "2026-11-26T16:01:30.927Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LUTIN HAB17732"
     },
@@ -5980,7 +5638,7 @@
     },
     "laspa:265446": {
       "premiere_vue": "2026-11-27T15:50:32.583Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GIA CHA"
     },
@@ -6064,7 +5722,7 @@
     },
     "laspa:266243": {
       "premiere_vue": "2026-11-29T14:46:05.851Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "YSIS C19251"
     },
@@ -6244,7 +5902,7 @@
     },
     "laspa:268852": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GUPPY"
     },
@@ -6274,25 +5932,25 @@
     },
     "laspa:268857": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BARYUM"
     },
     "laspa:268858": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "RHODIUM"
     },
     "laspa:268848": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "JEDD"
     },
     "laspa:268876": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MEOW"
     },
@@ -6304,13 +5962,13 @@
     },
     "laspa:268862": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "CARLYTE"
     },
     "laspa:268861": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "UNUN"
     },
@@ -6322,19 +5980,19 @@
     },
     "laspa:268859": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ERBIUM"
     },
     "laspa:268849": {
       "premiere_vue": "2026-12-07T17:53:58.925Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "THISBE"
     },
     "laspa:269208": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "Trotinet"
     },
@@ -6352,7 +6010,7 @@
     },
     "laspa:269132": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "VIS"
     },
@@ -6376,13 +6034,13 @@
     },
     "laspa:269176": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "NORY"
     },
     "laspa:269131": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MARTEAU"
     },
@@ -6394,13 +6052,13 @@
     },
     "laspa:269065": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "PAB30278 PASTIS"
     },
     "laspa:269214": {
       "premiere_vue": "2026-12-08T17:27:25.062Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "OLYANA"
     },
@@ -6478,7 +6136,7 @@
     },
     "laspa:269445": {
       "premiere_vue": "2026-12-09T19:41:52.561Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GRIBOUILLE A17745"
     },
@@ -6550,7 +6208,7 @@
     },
     "laspa:269742": {
       "premiere_vue": "2026-12-10T21:38:04.908Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ALTHEA C"
     },
@@ -6568,7 +6226,7 @@
     },
     "laspa:270189": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GRENADE A17750"
     },
@@ -6580,13 +6238,13 @@
     },
     "laspa:269159": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "HADES"
     },
     "laspa:270240": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FIFILLE CHA"
     },
@@ -6610,13 +6268,13 @@
     },
     "laspa:269164": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MIGUEL"
     },
     "laspa:270157": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KAKI A17758"
     },
@@ -6634,7 +6292,7 @@
     },
     "laspa:269158": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ROCKO"
     },
@@ -6646,7 +6304,7 @@
     },
     "laspa:269167": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BIGGIE"
     },
@@ -6658,7 +6316,7 @@
     },
     "laspa:270168": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MIRABELLE A17754"
     },
@@ -6682,7 +6340,7 @@
     },
     "laspa:270158": {
       "premiere_vue": "2026-12-11T22:40:07.550Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SUREAU A17752"
     },
@@ -6700,7 +6358,7 @@
     },
     "laspa:270323": {
       "premiere_vue": "2026-12-13T20:37:24.159Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BERLIOZ CHA"
     },
@@ -6712,7 +6370,7 @@
     },
     "laspa:271172": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SAMY"
     },
@@ -6724,7 +6382,7 @@
     },
     "laspa:271157": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "TAMBOUILLE"
     },
@@ -6736,7 +6394,7 @@
     },
     "laspa:271081": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ROOKY C"
     },
@@ -6748,7 +6406,7 @@
     },
     "laspa:271178": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BRICE"
     },
@@ -6760,7 +6418,7 @@
     },
     "laspa:271162": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FREUD"
     },
@@ -6772,7 +6430,7 @@
     },
     "laspa:271160": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FANFAN"
     },
@@ -6784,13 +6442,13 @@
     },
     "laspa:271174": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DAPHNE"
     },
     "laspa:271179": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "YOYO"
     },
@@ -6814,13 +6472,13 @@
     },
     "laspa:271173": {
       "premiere_vue": "2026-12-14T23:55:09.364Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FRED"
     },
     "laspa:271419": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SPARTACUS C"
     },
@@ -6832,7 +6490,7 @@
     },
     "laspa:271410": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "NINA C"
     },
@@ -6868,7 +6526,7 @@
     },
     "laspa:271406": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SANJA C"
     },
@@ -6880,7 +6538,7 @@
     },
     "laspa:271365": {
       "premiere_vue": "2026-12-16T01:44:35.146Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DAISY"
     },
@@ -6940,7 +6598,7 @@
     },
     "laspa:271742": {
       "premiere_vue": "2026-12-16T16:29:11.774Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KALOU PAB30268"
     },
@@ -6970,7 +6628,7 @@
     },
     "laspa:272127": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BILOXI C"
     },
@@ -6982,19 +6640,19 @@
     },
     "laspa:272121": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BOSTON C"
     },
     "laspa:272133": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "RUFUS C"
     },
     "laspa:272118": {
       "premiere_vue": "2026-12-18T11:46:18.085Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KANYE C"
     },
@@ -7006,7 +6664,7 @@
     },
     "laspa:272440": {
       "premiere_vue": "2026-12-19T11:14:10.018Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "AMARYLLIS PAB30000"
     },
@@ -7060,7 +6718,7 @@
     },
     "laspa:272814": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LINETTE A17739"
     },
@@ -7078,7 +6736,7 @@
     },
     "laspa:272813": {
       "premiere_vue": "2026-12-20T11:23:29.713Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MIKE A17741"
     },
@@ -7108,25 +6766,25 @@
     },
     "laspa:273393": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "GRIBOUILLE PAB30300"
     },
     "laspa:273389": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "FANTOME PAB30209"
     },
     "laspa:273391": {
       "premiere_vue": "2026-12-22T13:12:23.968Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KUNA PAB30276"
     },
     "laspa:273727": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SANGOHAN"
     },
@@ -7138,43 +6796,43 @@
     },
     "laspa:238288": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "LILOU"
     },
     "laspa:273736": {
       "premiere_vue": "2026-12-23T12:53:03.872Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ASTA"
     },
     "laspa:273961": {
       "premiere_vue": "2026-12-24T12:57:27.110Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "POLO"
     },
     "laspa:275068": {
       "premiere_vue": "2026-12-28T15:07:41.699Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "IZZIE A17766 (réservée)"
     },
     "laspa:275067": {
       "premiere_vue": "2026-12-28T15:07:41.699Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "APRIL A17771"
     },
     "laspa:275324": {
       "premiere_vue": "2026-12-28T15:07:41.699Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ATTICUS A17767 (réservé)"
     },
     "laspa:275069": {
       "premiere_vue": "2026-12-28T15:07:41.699Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ALEX A17765 (réservé)"
     },
@@ -7186,69 +6844,141 @@
     },
     "laspa:276343": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "PLUME"
     },
     "laspa:276339": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MENELAS"
     },
     "laspa:276338": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "MOCHI"
     },
     "laspa:276331": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KOLIS"
     },
     "laspa:276272": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "ARISTOTE C"
     },
     "laspa:276336": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BALTO"
     },
     "laspa:276264": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "HARRY C"
     },
     "laspa:276265": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "DIZZY C"
     },
     "laspa:276344": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "BIMBETTE"
     },
     "laspa:276268": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "SUNRA C"
     },
     "laspa:276337": {
       "premiere_vue": "2026-12-31T13:40:29.926Z",
-      "derniere_vue": "2026-12-31T13:40:29.926Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
       "source": "laspa",
       "nom": "KUBIWA"
+    },
+    "laspa:276352": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "KACHOU"
+    },
+    "laspa:276350": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "MILO"
+    },
+    "laspa:276357": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "EMY"
+    },
+    "laspa:276361": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "ORÉE"
+    },
+    "laspa:276360": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "NAMI"
+    },
+    "laspa:276363": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "DINGO"
+    },
+    "laspa:276574": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "MAOMAO PAB30280"
+    },
+    "laspa:276351": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "VERA"
+    },
+    "laspa:276358": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "FLORA"
+    },
+    "laspa:276362": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "DIVINE"
+    },
+    "laspa:276364": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "ARISTIDE"
+    },
+    "laspa:276359": {
+      "premiere_vue": "2027-01-01T14:11:26.579Z",
+      "derniere_vue": "2027-01-01T14:11:26.579Z",
+      "source": "laspa",
+      "nom": "Minou"
     }
   },
   "fiches": {
@@ -7361,19 +7091,6 @@
       "description": "Wafer a été abandonnée directement au refuge.\nWafer est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat vacciné, stérilisé et identifié sera obligatoire pour son développement.\nElle devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nWafer est actuellement en traitement contre…",
       "description_complete": "Wafer a été abandonnée directement au refuge.\nWafer est un chaton craintif qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat vacciné, stérilisé et identifié sera obligatoire pour son développement.\nElle devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nWafer est actuellement en traitement contre la teigne. Tout vous sera expliqué au refuge.\nVenez vite la rencontrer !",
       "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "laspa:213559": {
-      "date_naissance": "2026-02-05",
-      "description": "Abi nous arrive de Mayotte. Elle vient tenter sa chance en métropole pour trouver sa famille pour la vie.\nAbi est une gentille minette qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nAbi est en sos car elle a une gingivite. Frais et soins à prévoir.\nVenez vite la rencontrer !",
-      "description_complete": "Abi nous arrive de Mayotte. Elle vient tenter sa chance en métropole pour trouver sa famille pour la vie.\nAbi est une gentille minette qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nAbi est en sos car elle a une gingivite. Frais et soins à prévoir.\nVenez vite la rencontrer !",
-      "sexe": "male",
       "race": "Europeen",
       "lieu": {
         "latitude": 48.944706567958,
@@ -7525,19 +7242,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "laspa:242248": {
-      "date_naissance": "2026-03-01",
-      "description": "Magni est un chaton trouvé sur la voie publique avec le fémur cassé en juin 2026. Nous ne savons donc rien de son début de vie. Il est désormais prêt pour sa nouvelle vie dans une famille aimante et surtout très investie et connaissant bien les félins. Adoptants potentiels, ranger vos objets les plus précieux ou fragiles ! Il lui faudra également un premier chat sympa au domicile car il n’a pas e…",
-      "description_complete": "Magni est un chaton trouvé sur la voie publique avec le fémur cassé en juin 2026. Nous ne savons donc rien de son début de vie. Il est désormais prêt pour sa nouvelle vie dans une famille aimante et surtout très investie et connaissant bien les félins. Adoptants potentiels, ranger vos objets les plus précieux ou fragiles ! Il lui faudra également un premier chat sympa au domicile car il n’a pas encore tous les codes félins. Il peut en effet grignoter voire mordre (sans agressivité) et sauter sur tout ce qui bouge et se rebeller en cas de contact non souhaité. Il peut aussi être câlin à ses heures (mais rapidement). A cet effet, nous ne recommandons pas la présence de jeunes enfants au foyer. En famille relais, il s’est avéré être très en demande d’interactions avec les autres chats de la famille, de façon continue et très vive … ce qui peut agacer parfois les félins qui veulent un peu de tranquillité et qui le lui font comprendre très vivement eux aussi.",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "laspa:238316": {
       "date_naissance": "2026-05-19",
       "description": "Birgitt revient de famille relais.\nBirgitt est un chat timide qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme.\nLa présence d'un premier chat vacciné, identifié et vacciné est obligatoire pour son bien-être.\nIl devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nVenez vite le rencontrer !",
@@ -7600,52 +7304,6 @@
         "latitude": 48.944706567958,
         "longitude": 2.3035848619018,
         "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "laspa:239500": {
-      "date_naissance": "2026-06-25",
-      "description": "Orphie nous arrive de fourrière animale nous ne connaissons ni son passé ni ses anciennes habitudes. Orphie est une chatonne très craintive qui ne se laisse pas du tout toucher, elle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme. Elle pourra vivre en appartement ou en maison",
-      "description_complete": "Orphie nous arrive de fourrière animale nous ne connaissons ni son passé ni ses anciennes habitudes. Orphie est une chatonne très craintive qui ne se laisse pas du tout toucher, elle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme. Elle pourra vivre en appartement ou en maison",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.533724,
-        "longitude": 2.209265,
-        "adresse": "RN20 direction Torfou - Sortie Torfou - CD 99 - maison au bord de la, 91730 Chamarande"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "laspa:243145": {
-      "date_naissance": "2026-05-20",
-      "description": "Avast est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton dynamique, quoi qu'encore timide de la main de l'homme. Avast pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les autres ani…",
-      "description_complete": "Avast est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé.\nC'est un chaton dynamique, quoi qu'encore timide de la main de l'homme. Avast pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact de grands enfants calmes et respectueux de l'animal.\nNous ne connaissons pas son entente avec les autres animaux.",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.520575,
-        "longitude": 2.718874,
-        "adresse": "Rue des Prés Neufs, 77000 Vaux-Le-Pénil"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1519781": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Noir et blanc",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour sa stérilisation obligatoire à 6 mois maxi. Merci. Identifié. Chaussette est un adorable chaton, une boite à ronrons sur pattes. Ok chats, chiens non testés. Retour à la recherche",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra svp, présenter une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour sa stérilisation obligatoire à 6 mois maxi. Merci. Identifié. Chaussette est un adorable chaton, une boite à ronrons sur pattes. Ok chats, chiens non testés. Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
@@ -7925,66 +7583,6 @@
         "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
         "code_postal": "60140",
         "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1516013": {
-      "date_naissance": null,
-      "date_maj": "2026-09-13",
-      "age_texte": "2 mois",
-      "race": "CHAT DOMESTIQUE",
-      "sexe": "male",
-      "couleur": "Noir et blanc",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France 😻À L’adoption : Pile & Face Deux petits cœurs à la recherche de leur famille ❤️ Pile et Face sont frère et sœur et sont arrivés récemment à l’association, en provenance de Canny-sur-Thérain, une commune où nous avons déjà pris en charge de nombreux loulous. Ils viennent tout juste d’être séparés de leur maman, une chatte sauvage qui a été stérilisée et qui sera relâ…",
-      "description_complete": "Adoptable dans toute la France 😻À L’adoption : Pile & Face Deux petits cœurs à la recherche de leur famille ❤️ Pile et Face sont frère et sœur et sont arrivés récemment à l’association, en provenance de Canny-sur-Thérain, une commune où nous avons déjà pris en charge de nombreux loulous. Ils viennent tout juste d’être séparés de leur maman, une chatte sauvage qui a été stérilisée et qui sera relâchée sur son site de vie. Eux, en revanche, ont encore toutes les cartes en main pour devenir de merveilleux chats de famille 🥰 Depuis plusieurs jours/semaines, ils découvrent doucement l’humain. 🪙 Face, le petit mâle noir et blanc, est déjà bien à l’aise : il ronronne et se montre très avenant. 🪙 Pile, sa jolie sœur tricolore, est encore un peu plus réservée. Il lui faudra quelques étapes supplémentaires pour accorder pleinement sa confiance, mais à seulement 2 mois, avec un peu de patience et de sociabilisation, elle deviendra elle aussi une super petite minette, bien dans ses pattes ❤️ Ils sont ok chats et ont déjà croisé des chiens. Ils sont: 🎂Nés le 10 juillet 2026 ▶️ Identifiés ▶️primo-vaccinés ▶️déparasités ▶️En possession de leur ertificat de bonne santé 🌍Actuellement en famille d’accueil près de Grandvillers (60) Ils sont encore tout jeunes et c’est maintenant que tout se joue pour leur apprendre que l’humain peut être synonyme de douceur, de sécurité et d’amour. ❤️ Leur sociabilisation va évoluer au fur et a mesure des jours ☺️ Vous souhaitez offrir une famille à Pile et/ou Face ? Merci de lire attentivement notre protocole d'adoption (dont certificat d'engagement) puis contactez nous par message Les adoptions doubles sont prioritaires https://www.facebook.com/share/p/14kvqjhRwQR/",
-      "association": {
-        "nom": "Association Alpha ma",
-        "url": "https://www.secondechance.org/refuge/oise/association-alpha-ma-3552",
-        "code_postal": "60360",
-        "ville": "Crèvecoeur le grand",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1516012": {
-      "date_naissance": null,
-      "date_maj": "2026-09-20",
-      "age_texte": "2 mois",
-      "race": "CHAT DOMESTIQUE",
-      "sexe": "femelle",
-      "couleur": "Ecaille de tortue",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France 😻À L’adoption : Pile Pile et son frère, Face (adopté), sont arrivés récemment à l’association, en provenance de Canny-sur-Thérain, une commune où nous avons déjà pris en charge de nombreux loulous. Ils viennent tout juste d’être séparés de leur maman, une chatte sauvage qui a été stérilisée et qui sera relâchée sur son site de vie. Eux, en revanche, ont encore toute…",
-      "description_complete": "Adoptable dans toute la France 😻À L’adoption : Pile Pile et son frère, Face (adopté), sont arrivés récemment à l’association, en provenance de Canny-sur-Thérain, une commune où nous avons déjà pris en charge de nombreux loulous. Ils viennent tout juste d’être séparés de leur maman, une chatte sauvage qui a été stérilisée et qui sera relâchée sur son site de vie. Eux, en revanche, ont encore toutes les cartes en main pour devenir de merveilleux chats de famille 🥰 Depuis plusieurs jours/semaines, ils découvrent doucement l’humain. 🪙 Pile, la jolie tricolore, est encore un peu réservée. Il lui faudra quelques étapes supplémentaires pour accorder pleinement sa confiance, mais à seulement 2 mois, avec un peu de patience et de sociabilisation qu'elle effectue avec l'aide de son cousin Jojo (à l'adoption), elle deviendra elle aussi une super petite minette, bien dans ses pattes ❤️ Elle est ok chats et ont déjà croisé des chiens. Elle est: 🎂Née le 10 juillet 2026 ▶️ Identifiée ▶️primo-vaccinée ▶️déparasitée ▶️En possession de son certificat de bonne santé 🌍Actuellement en famille d’accueil près de Grandvillers (60) Sa sociabilisation va évoluer au fur et a mesure des jours ☺️ Vous souhaitez offrir une famille à Pile ? Merci de lire attentivement notre protocole d'adoption (dont certificat d'engagement) puis contactez nous par message Les adoptions doubles sont prioritaires https://www.facebook.com/share/p/14kvqjhRwQR/",
-      "association": {
-        "nom": "Association Alpha ma",
-        "url": "https://www.secondechance.org/refuge/oise/association-alpha-ma-3552",
-        "code_postal": "60360",
-        "ville": "Crèvecoeur le grand",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1515042": {
-      "date_naissance": null,
-      "date_maj": "2026-09-20",
-      "age_texte": "4 mois",
-      "race": "CHAT DOMESTIQUE",
-      "sexe": "male",
-      "couleur": "Tigré gris",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France Dans la team Horton, seul Jojo n’a pas été adopté. 🥹❤️ Du coup, il a le droit à sa petite publication individuelle ! 🥰 Nous en ferons une pour les autres par la suite si jamais les dossiers en cours n’aboutissent pas. Mais parlons de notre petit chouchou d’amour… 🐱💕 Jojo est un petit chaton sociable, OK chien, OK chat et OK enfant. Bref, un petit cœur sur pattes ! ❤…",
-      "description_complete": "Adoptable dans toute la France Dans la team Horton, seul Jojo n’a pas été adopté. 🥹❤️ Du coup, il a le droit à sa petite publication individuelle ! 🥰 Nous en ferons une pour les autres par la suite si jamais les dossiers en cours n’aboutissent pas. Mais parlons de notre petit chouchou d’amour… 🐱💕 Jojo est un petit chaton sociable, OK chien, OK chat et OK enfant. Bref, un petit cœur sur pattes ! ❤️ Et Jojo, c’est aussi monsieur ronron à distance. 😂 Même pas besoin de le toucher : vous lui parlez, vous le regardez, vous le montrez du doigt… et hop, ça ronronne ! 🥹 C’est un petit chaton intrépide, qui adore jouer, les câlins et partir à l’aventure. Un petit bonhomme facile à vivre, plein de joie de vivre et d’énergie, qui saura rapidement trouver sa place dans un foyer. il a aussi un caractère affirmé il saura très bien vous faire comprendre ce qu'il veut 🤭. Jojo attend simplement sa famille à lui, celle qui craquera pour son petit caractère plein de vie et son moteur à ronrons. 🥰🐾 Jojo est: 🎂né le 05 Mai 2026 ▶️identifié ▶️vacciné ▶️déparasité ▶️en possession de son certificat de bonne santé 🌍 En famille d'accueil proche Crèvecœur-le-grand Vous êtes intéressé(e) par Jojo ? Merci de lire attentivement notre protocole d'adoption (dont certificat d'engagement) puis contactez nous par message https://www.facebook.com/share/p/14kvqjhRwQR/",
-      "association": {
-        "nom": "Association Alpha ma",
-        "url": "https://www.secondechance.org/refuge/oise/association-alpha-ma-3552",
-        "code_postal": "60360",
-        "ville": "Crèvecoeur le grand",
         "departement": "60"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
@@ -8366,26 +7964,6 @@
         "code_postal": "27220",
         "ville": "Champigny la Futelaye",
         "departement": "27"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1519197": {
-      "date_naissance": null,
-      "date_maj": "2026-09-24",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Tigré roux",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France Agé de 2,5 mois Kawa , est un adorable chaton tigré roux en double adoption avec sa soeur Kawa, jolie écaille de tortue. Ils ont été élevé par leur maman. Un peu timides au premier abord, ils ont besoin d’un petit temps d’adaptation pour prendre leurs marques. Mais une fois en confiance, ils dévoilent toute leur personnalité… et surtout, leur incroyable amour pour l…",
-      "description_complete": "Adoptable dans toute la France Agé de 2,5 mois Kawa , est un adorable chaton tigré roux en double adoption avec sa soeur Kawa, jolie écaille de tortue. Ils ont été élevé par leur maman. Un peu timides au premier abord, ils ont besoin d’un petit temps d’adaptation pour prendre leurs marques. Mais une fois en confiance, ils dévoilent toute leur personnalité… et surtout, leur incroyable amour pour les câlins ! De véritables machines à ronrons : ils sont hyper câlins et adorent les moments de tendresse.Très faciles à manipuler, ils se laissent volontiers faire pour de gros câlins et des séances de papouilles. Inséparables dans l’âme : impossible de câliner l’un sans que l’autre vienne réclamer sa dose d’amour ! Ils sont rarement loin l’un de l’autre. De petits pots de colle qui aiment rester dans les mêmes pièces que leurs humains. Ils apprécient votre présence et aiment partager votre quotidien. Ce sont aussi de super partenaires de jeux : courses-poursuites à travers les pièces, jeux endiablés et petites aventures à deux sont au programme ! Ils jouent ensemble, se rassurent mutuellement et partagent déjà une très belle relation. Les adopter ensemble, c’est leur permettre de continuer à grandir côte à côte, avec leur complice préféré à leurs côtés. Nous leur cherchons une famille douce, patiente et aimante, prête à leur laisser le temps de s’épanouir à leur rythme et à leur offrir une belle vie remplie de jeux, de câlins et de ronrons. Brookie et Kawa sont visibles à Paris 17ème sous l’association Adopte Un Matou. Ils sont : Identifiés (puce électronique), primo-vaccinés (typhus/coryza) et vermifugés (vers/puces). Avec carnet de santé, certificat de bonne santé et certificat d’engagement. Frais d'adoption : 180 € chacun. Stérilisation obligatoire dès leur 6 mois (clause non négociable du contrat d’adoption). Placement suivi. Pour aller les voir, avoir plus d’infos aller sur le site www.adopteunmatou.com. Les extérieurs (fenêtres, balcons…) de leur futur foyer doivent impérativement être sécurisés : empêchant un chaton/chat de s’échapper ou chuter (nous éliminons toutes les demandes ne répondant pas à cette condition). ATTENTION : seules les demandes effectuées via le formulaire seront prises en compte. Nous ne répondons pas aux appels ni aux mails. Sans contact sous 10 jours de la part de l’association veuillez considérer que votre demande n’a pas été retenue (souvent parce qu’une autre personne a posté avant vous ou que vos accès à l’extérieur ne sont pas sécurisés pour les chats).",
-      "association": {
-        "nom": "Adopte un Matou",
-        "url": "https://www.secondechance.org/refuge/yvelines/adopte-un-matou-2541",
-        "code_postal": "78780",
-        "ville": "Maurecourt",
-        "departement": "78"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
@@ -9049,26 +8627,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1518975": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Avast est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé. C'est un chaton dynamique, quoi qu'encore timide de la main de l'homme. Avast pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact de grands enfants calmes et respectueux de l'animal. Nous ne connaissons pas son entente avec les autres ani…",
-      "description_complete": "Avast est arrivée chez nous par le biais de la fourrière, nous ne connaissons donc pas son passé. C'est un chaton dynamique, quoi qu'encore timide de la main de l'homme. Avast pourra vivre en maison ou en appartement, avec ou sans accès à l'extérieur. Elle pourra également vivre au contact de grands enfants calmes et respectueux de l'animal. Nous ne connaissons pas son entente avec les autres animaux. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA de Vaux le Pénil",
-        "url": "https://www.secondechance.org/refuge/seine-et-marne/refuge-spa-de-vaux-le-penil-45",
-        "code_postal": "77000",
-        "ville": "Vaux le Penil",
-        "departement": "77"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1518794": {
       "date_naissance": null,
       "date_maj": "2026-09-22",
@@ -9669,26 +9227,6 @@
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
-    "secondechance:1508187": {
-      "date_naissance": null,
-      "date_maj": "2026-08-27",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tigré",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France",
-      "description_complete": "Adoptable dans toute la France",
-      "association": {
-        "nom": "Kitty Squad",
-        "url": "https://www.secondechance.org/refuge/seine-et-marne/kitty-squad-3803",
-        "code_postal": "77400",
-        "ville": "Saint-Thibault-des-Vignes",
-        "departement": "77"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
     "secondechance:1507907": {
       "date_naissance": null,
       "date_maj": "2026-08-19",
@@ -10165,26 +9703,6 @@
         "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-orgeval-48",
         "code_postal": "78630",
         "ville": "Orgeval",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1519198": {
-      "date_naissance": null,
-      "date_maj": "2026-09-24",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Ecaille de tortue",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France Brookie et Kawa un duo plein de vie, de douceur et de complicité &Acirc;gés de 2 mois et demi, Brookie est à l'adoption avec son frère Kawa (tigé roux). Ces deux adorables chatons, frère et sœur, ont grandi auprès de leur maman. Aujourd’hui, ils sont prêts à trouver un foyer aimant qui leur ouvrira les portes de sa maison et de son cœur, à condition de rester ensemb…",
-      "description_complete": "Adoptable dans toute la France Brookie et Kawa un duo plein de vie, de douceur et de complicité &Acirc;gés de 2 mois et demi, Brookie est à l'adoption avec son frère Kawa (tigé roux). Ces deux adorables chatons, frère et sœur, ont grandi auprès de leur maman. Aujourd’hui, ils sont prêts à trouver un foyer aimant qui leur ouvrira les portes de sa maison et de son cœur, à condition de rester ensemble. Brookie, jolie petite écaille de tortue, et Kawa sont deux petits êtres pleins de tendresse et de curiosité. Un peu timides au premier abord, ils ont besoin d’un petit temps d’adaptation pour prendre leurs marques. Mais une fois en confiance, ils dévoilent toute leur personnalité… et surtout, leur incroyable amour pour les câlins ! De véritables machines à ronrons : ils sont hyper câlins et adorent les moments de tendresse.Très faciles à manipuler, ils se laissent volontiers faire pour de gros câlins et des séances de papouilles. Inséparables dans l’âme : impossible de câliner l’un sans que l’autre vienne réclamer sa dose d’amour ! Ils sont rarement loin l’un de l’autre. De petits pots de colle qui aiment rester dans les mêmes pièces que leurs humains. Ils apprécient votre présence et aiment partager votre quotidien. Ce sont aussi de super partenaires de jeux : courses-poursuites à travers les pièces, jeux endiablés et petites aventures à deux sont au programme ! Ils jouent ensemble, se rassurent mutuellement et partagent déjà une très belle relation. Les adopter ensemble, c’est leur permettre de continuer à grandir côte à côte, avec leur complice préféré à leurs côtés. Nous leur cherchons une famille douce, patiente et aimante, prête à leur laisser le temps de s’épanouir à leur rythme et à leur offrir une belle vie remplie de jeux, de câlins et de ronrons. Brookie et Kawa sont visibles à Paris 17ème sous l’association Adopte Un Matou. Ils sont : Identifiés (puce électronique), primo-vaccinés (typhus/coryza) et vermifugés (vers/puces). Avec carnet de santé, certificat de bonne santé et certificat d’engagement. Frais d'adoption : 180 € chacun. Stérilisation obligatoire dès leur 6 mois (clause non négociable du contrat d’adoption). Placement suivi. Pour aller les voir, avoir plus d’infos aller sur le site www.adopteunmatou.com. Les extérieurs (fenêtres, balcons…) de leur futur foyer doivent impérativement être sécurisés : empêchant un chaton/chat de s’échapper ou chuter (nous éliminons toutes les demandes ne répondant pas à cette condition). ATTENTION : seules les demandes effectuées via le formulaire seront prises en compte. Nous ne répondons pas aux appels ni aux mails. Sans contact sous 10 jours de la part de l’association veuillez considérer que votre demande n’a pas été retenue (souvent parce qu’une autre personne a posté avant vous ou que vos accès à l’extérieur ne sont pas sécurisés pour les chats).",
-      "association": {
-        "nom": "Adopte un Matou",
-        "url": "https://www.secondechance.org/refuge/yvelines/adopte-un-matou-2541",
-        "code_postal": "78780",
-        "ville": "Maurecourt",
         "departement": "78"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
@@ -10805,26 +10323,6 @@
         "url": "https://www.secondechance.org/refuge/essonne/les-fee-lins-de-bretigny-3424",
         "code_postal": "91220",
         "ville": "Bretigny sur orge",
-        "departement": "91"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1515436": {
-      "date_naissance": null,
-      "date_maj": "2026-09-25",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Orphie nous arrive de fourrière animale nous ne connaissons ni son passé ni ses anciennes habitudes. Orphie est une chatonne très craintive qui ne se laisse pas du tout toucher, elle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme. Elle pourra vivre en appartement ou en maison Retour à la recherche",
-      "description_complete": "Orphie nous arrive de fourrière animale nous ne connaissons ni son passé ni ses anciennes habitudes. Orphie est une chatonne très craintive qui ne se laisse pas du tout toucher, elle aura besoin d'un foyer calme qui lui laissera le temps d'évoluer à son rythme. Elle pourra vivre en appartement ou en maison Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE CHAMARANDE",
-        "url": "https://www.secondechance.org/refuge/essonne/refuge-de-chamarande-890",
-        "code_postal": "91730",
-        "ville": "CHAMARANDE",
         "departement": "91"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
@@ -12126,26 +11624,6 @@
         "code_postal": "27220",
         "ville": "Champigny la Futelaye",
         "departement": "27"
-      },
-      "mise_en_cache": "2026-09-25T10:50:04.448Z"
-    },
-    "secondechance:1517661": {
-      "date_naissance": null,
-      "date_maj": "2026-09-18",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "",
-      "pelage": "Ras",
-      "taille": "Petit",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "ACCA",
-        "url": "https://www.secondechance.org/refuge/val-de-marne/acca-3347",
-        "code_postal": "94440",
-        "ville": "Marolles en Brie",
-        "departement": "94"
       },
       "mise_en_cache": "2026-09-25T10:50:04.448Z"
     },
@@ -14009,19 +13487,6 @@
       },
       "mise_en_cache": "2026-09-29T11:48:52.767Z"
     },
-    "laspa:246206": {
-      "date_naissance": "2026-07-01",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nFantcha est actuellement en traitement contre la teigne, le traitement sera fourni et tout vous sera expliqué au refuge.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nFantcha est actuellement en traitement contre la teigne, le traitement sera fourni et tout vous sera expliqué au refuge.\nVenez vite le rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
     "laspa:246215": {
       "date_naissance": "2026-07-15",
       "description": "Frère et soeur arrivés par la fourrière dans un piteux état.\nAu bout d un mois et demi en famille d acceuil, ils sont prêts à partir dans leur famille !!\nMiette est une petite chipie, plus timide qui a encore un peu de mal à être prise dans les bras mais affectueuse et cherche le contact avec les humains.\nLoukoum plus sûr de lui , plus manipulable et aime beaucoup les câlins. Ils sont très joueur…",
@@ -14066,19 +13531,6 @@
       "description": "Bambou revient de famille relais.\nBambou est un chaton timide qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme. Une fois en confiance, Bambou est une chatte espiègle et pleine de vie.\nBambou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nElle est actuellement en traitement contre la teigne. Le traitement sera fourni et tou…",
       "description_complete": "Bambou revient de famille relais.\nBambou est un chaton timide qui recherche des adoptants doux et patients qui lui laisseront le temps d'évoluer à son rythme. Une fois en confiance, Bambou est une chatte espiègle et pleine de vie.\nBambou devra vivre en appartement, sans sortie extérieure et sans jeunes enfants.\nElle est actuellement en traitement contre la teigne. Le traitement sera fourni et tout vous sera expliqué au refuge.\nVenez vite la rencontrer !",
       "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
-    "laspa:246085": {
-      "date_naissance": "2026-06-14",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "sexe": "male",
       "race": "Europeen",
       "lieu": {
         "latitude": 48.944706567958,
@@ -14340,86 +13792,6 @@
       },
       "mise_en_cache": "2026-09-30T11:35:27.960Z"
     },
-    "secondechance:1521175": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Retour à la recherche",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
-    "secondechance:1521177": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Un chèque de caution sera demandé lors de l’adoption. Retour à la recherche",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Un chèque de caution sera demandé lors de l’adoption. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
-    "secondechance:1521173": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Un chèque de caution sera demandé lors de l’adoption. Retour à la recherche",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Un chèque de caution sera demandé lors de l’adoption. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
-    "secondechance:1521170": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Retour à la recherche",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Venez vite le rencontrer ! Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-09-30T11:35:27.960Z"
-    },
     "secondechance:1521033": {
       "date_naissance": null,
       "date_maj": "2026-09-29",
@@ -14611,26 +13983,6 @@
       },
       "mise_en_cache": "2026-10-01T12:04:13.600Z"
     },
-    "secondechance:1521393": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tigré",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France Mowgli une chatonne pleine de vie ! Ne vous fiez pas à son nom Mowgli est une adorable petite femelle au joli pelage tigré, âgée de 2 mois et demi. Élevée auprès de sa maman et de sa fratrie, Mowgli a grandi entourée et en contact avec les autres chats. Elle s’entend très bien avec ses congénères. Mowgli est une chatonne très sociable, curieuse et pleine de vie ! To…",
-      "description_complete": "Adoptable dans toute la France Mowgli une chatonne pleine de vie ! Ne vous fiez pas à son nom Mowgli est une adorable petite femelle au joli pelage tigré, âgée de 2 mois et demi. Élevée auprès de sa maman et de sa fratrie, Mowgli a grandi entourée et en contact avec les autres chats. Elle s’entend très bien avec ses congénères. Mowgli est une chatonne très sociable, curieuse et pleine de vie ! Toujours prête à partir à la découverte de son environnement, elle est espiègle et dynamique. Elle aime explorer, jouer et participer à tout ce qui se passe autour d’elle. Une petite boule d’énergie qui saura apporter beaucoup de vie et de bonne humeur dans son futur foyer. L’association lui recherche des adoptants qui la prendra SOIT AVEC UN DE SES FRÈRES OU SOEUR SOIT DANS UN FOYER AYANT DE PRÉFÉRENCE DÉJÀ UN CHAT. Mowgli est visible à Paris 18ème sous l’association Adopte un Matou. Elle est proposée : identifiée (puce électronique), primo-vaccinée (typhus/coryza) et vermifugée (vers/puces). Stérilisation obligatoire dès ses 6 mois (clause non négociable du contrat). Placement suivi. Frais d’adoption : 180 €. Les extérieurs (fenêtres, balcons…) de son futur foyer doivent impérativement être sécurisés : empêchant un chaton/chat de s’échapper ou chuter (nous éliminons toutes les demandes ne répondant pas à cette condition). Pour aller la voir ou avoir plus d’informations retournez le formulaire disponible sur le site www.adopteunmatou.com. ATTENTION : seules les demandes effectuées via le formulaire seront prises en compte. Nous ne répondons pas aux appels ni aux mails. Sans contact sous 10 jours de la part de l’association veuillez considérer que votre demande n’a pas été retenue (souvent parce qu’une autre personne a posté avant vous ou que vos accès à l’extérieur ne sont pas sécurisés pour les chats).",
-      "association": {
-        "nom": "Adopte un Matou",
-        "url": "https://www.secondechance.org/refuge/yvelines/adopte-un-matou-2541",
-        "code_postal": "78780",
-        "ville": "Maurecourt",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-01T12:04:13.600Z"
-    },
     "secondechance:1521390": {
       "date_naissance": null,
       "date_maj": "2026-09-30",
@@ -14642,26 +13994,6 @@
       "taille": "Moyen",
       "description": "Adoptable dans toute la France Nox un chaton joueur et sociable Nox est un petit chaton noir âgé de 2 mois et demi. Élevé auprès de sa maman et de sa fratrie, il a grandi entouré et en contact avec les autres chats. Il s’entend très bien avec ses congénères. Nox est un chaton très sociable, câlin et curieux. Il aime découvrir son environnement et partir à la découverte de nouvelles choses. Très j…",
       "description_complete": "Adoptable dans toute la France Nox un chaton joueur et sociable Nox est un petit chaton noir âgé de 2 mois et demi. Élevé auprès de sa maman et de sa fratrie, il a grandi entouré et en contact avec les autres chats. Il s’entend très bien avec ses congénères. Nox est un chaton très sociable, câlin et curieux. Il aime découvrir son environnement et partir à la découverte de nouvelles choses. Très joueur, il apprécie particulièrement le contact, aussi bien avec les humains qu’avec les autres chats. Il aime être entouré, partager des moments de complicité et participer à la vie de sa famille. Il recherche une famille aimante et présente, qui saura lui offrir toute l’attention, les jeux et les câlins dont il raffole. L’association lui recherche des adoptants qui le prendra SOIT AVEC UN DE SES FRÈRES OU SOEUR SOIT DANS UN FOYER AYANT DE PRÉFÉRENCE DÉJÀ UN CHAT. Nox est visible avec sa fratrie à Paris 18ème sous l’association Adopte Un Matou. Il est proposé : identifié (puce électronique), primo-vacciné (typhus/coryza) et vermifugé (vers/puces). Stérilisation obligatoire dès ses 6 mois (clause non négociable du contrat). Placement suivi. Frais d’adoption : 180 €. Les extérieurs (fenêtres, balcons…) de son futur foyer doivent impérativement être sécurisés : empêchant un chaton/chat de s’échapper ou chuter (nous éliminons toutes les demandes ne répondant pas à cette condition). Pour aller le voir ou avoir plus d’informations retournez le formulaire disponible sur le site www.adopteunmatou.com. ATTENTION : seules les demandes effectuées via le formulaire seront prises en compte. Nous ne répondons pas aux appels ni aux mails. Sans contact sous 10 jours de la part de l’association veuillez considérer que votre demande n’a pas été retenue (souvent parce qu’une autre personne a posté avant vous ou que vos accès à l’extérieur ne sont pas sécurisés pour les chats).",
-      "association": {
-        "nom": "Adopte un Matou",
-        "url": "https://www.secondechance.org/refuge/yvelines/adopte-un-matou-2541",
-        "code_postal": "78780",
-        "ville": "Maurecourt",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-01T12:04:13.600Z"
-    },
-    "secondechance:1521389": {
-      "date_naissance": null,
-      "date_maj": "2026-09-30",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Gris",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "Adoptable dans toute la France Oslo un amour de chaton gris Oslo est un adorable petit chaton mâle gris âgé de 2 mois et demi. Élevé auprès de sa maman et de sa fratrie, Oslo a grandi dans un environnement rassurant et entouré. Il s’entend très bien avec les autres chats. Oslo est un chaton calme, doux et plutôt réservé lorsqu’il ne connaît pas encore les personnes. Il a besoin d’un peu de temps…",
-      "description_complete": "Adoptable dans toute la France Oslo un amour de chaton gris Oslo est un adorable petit chaton mâle gris âgé de 2 mois et demi. Élevé auprès de sa maman et de sa fratrie, Oslo a grandi dans un environnement rassurant et entouré. Il s’entend très bien avec les autres chats. Oslo est un chaton calme, doux et plutôt réservé lorsqu’il ne connaît pas encore les personnes. Il a besoin d’un peu de temps pour prendre confiance et se sentir à l’aise. C’est aussi un petit solitaire qui joue souvent seul, à son petit rythme. Oslo est visible avec sa fratrie à Paris 18ème sous l’association Adopte Un Matou. L’association lui recherche des adoptants qui le prendra SOIT AVEC UN DE SES FRÈRES OU SOEUR SOIT DANS UN FOYER AYANT DE PRÉFÉRENCE DÉJÀ UN CHAT. Il est proposé : identifié (puce électronique), primo-vacciné (typhus/coryza) et vermifugé (vers/puces). Stérilisation obligatoire dès ses 6 mois (clause non négociable du contrat).Placement suivi. Frais d’adoption : 180 €. Les extérieurs (fenêtres, balcons…) de son futur foyer doivent impérativement être sécurisés : empêchant un chaton/chat de s’échapper ou chuter (nous éliminons toutes les demandes ne répondant pas à cette condition). Pour aller le voir ou avoir plus d’informations retournez le formulaire disponible sur le site www.adopteunmatou.com. ATTENTION : seules les demandes effectuées via le formulaire seront prises en compte. Nous ne répondons pas aux appels ni aux mails. Sans contact sous 10 jours de la part de l’association veuillez considérer que votre demande n’a pas été retenue (souvent parce qu’une autre personne a posté avant vous ou que vos accès à l’extérieur ne sont pas sécurisés pour les chats).",
       "association": {
         "nom": "Adopte un Matou",
         "url": "https://www.secondechance.org/refuge/yvelines/adopte-un-matou-2541",
@@ -14851,26 +14183,6 @@
       },
       "mise_en_cache": "2026-10-01T12:04:13.600Z"
     },
-    "secondechance:1521552": {
-      "date_naissance": null,
-      "date_maj": "2026-10-01",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Noir ",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Fantcha est actuellement en traitement contre la teigne, le traitement sera fourni et tout vous sera expliqué au refuge. Venez vite le rencontrer ! Retour à la recherche",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie. Fantcha est actuellement en traitement contre la teigne, le traitement sera fourni et tout vous sera expliqué au refuge. Venez vite le rencontrer ! Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-10-01T12:04:13.600Z"
-    },
     "secondechance:1521515": {
       "date_naissance": null,
       "date_maj": "2026-10-01",
@@ -14942,26 +14254,6 @@
       "taille": "Indéfinie",
       "description": "Ondine & Clémentine sont arrivées suite à un transfert d'une autre association. Ondine & Clémentine sont deux loulous un peu timide qui recherche des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme. Ils devront vivre en appartement, sans sortie extérieure et sans jeunes enfants. Ils pourront être adoptés ensemble ou séparément mais la présence d'un premier chat, va…",
       "description_complete": "Ondine & Clémentine sont arrivées suite à un transfert d'une autre association. Ondine & Clémentine sont deux loulous un peu timide qui recherche des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme. Ils devront vivre en appartement, sans sortie extérieure et sans jeunes enfants. Ils pourront être adoptés ensemble ou séparément mais la présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour le bon développement de chacun. Venez vite les rencontrer ! Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA Grammont - Gennevilliers",
-        "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
-        "code_postal": "92230",
-        "ville": "Gennevilliers",
-        "departement": "92"
-      },
-      "mise_en_cache": "2026-10-01T12:04:13.600Z"
-    },
-    "secondechance:1521509": {
-      "date_naissance": null,
-      "date_maj": "2026-10-01",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Pilouline & Marlin sont arrivés suite à un transfert d'une autre association. Pilouline & Marlin sont deux loulous un peu timide qui recherche des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme. Ils devront vivre en appartement, sans sortie extérieure et sans jeunes enfants. Ils pourront être adoptés ensemble ou séparément mais la présence d'un premier chat, vacci…",
-      "description_complete": "Pilouline & Marlin sont arrivés suite à un transfert d'une autre association. Pilouline & Marlin sont deux loulous un peu timide qui recherche des adoptants doux et patients qui leur laisseront le temps d'évoluer à leur rythme. Ils devront vivre en appartement, sans sortie extérieure et sans jeunes enfants. Ils pourront être adoptés ensemble ou séparément mais la présence d'un premier chat, vacciné, identifié et stérilisé sera obligatoire pour le bon développement de chacun. Venez vite les rencontrer ! Retour à la recherche",
       "association": {
         "nom": "Refuge SPA Grammont - Gennevilliers",
         "url": "https://www.secondechance.org/refuge/hauts-de-seine/refuge-spa-grammont-gennevilliers-49",
@@ -15424,102 +14716,11 @@
       },
       "mise_en_cache": "2026-10-02T11:35:30.975Z"
     },
-    "laspa:247729": {
-      "date_naissance": "2026-06-15",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247718": {
-      "date_naissance": "2026-07-12",
-      "description": "Brume et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nBrume et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat…",
-      "description_complete": "Brume et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nBrume et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat vacciné, identifié et stérilisé sera indispensable pour leur bon développement.\nElles devront vivre en appartement, sans accès à l’extérieur et sans jeunes enfants.\nVenez vite les rencontrer !",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247749": {
-      "date_naissance": "2026-06-15",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
     "laspa:247720": {
       "date_naissance": "2026-07-12",
       "description": "Songe et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nSonge et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat…",
       "description_complete": "Songe et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nSonge et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat vacciné, identifié et stérilisé sera indispensable pour leur bon développement.\nElles devront vivre en appartement, sans accès à l’extérieur et sans jeunes enfants.\nVenez vite les rencontrer !",
       "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247737": {
-      "date_naissance": "2026-07-03",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247721": {
-      "date_naissance": "2026-05-01",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247740": {
-      "date_naissance": "2026-07-03",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247748": {
-      "date_naissance": "2026-06-15",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite le rencontrer !",
-      "sexe": "male",
       "race": "Europeen",
       "lieu": {
         "latitude": 48.944706567958,
@@ -15541,37 +14742,11 @@
       },
       "mise_en_cache": "2026-10-03T10:49:13.243Z"
     },
-    "laspa:247747": {
-      "date_naissance": "2026-07-07",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "sexe": "male",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
     "laspa:247719": {
       "date_naissance": "2026-07-12",
       "description": "Brume et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nBrume et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat…",
       "description_complete": "Brume et ses sœurs sont nées directement au refuge.\nElles ont été élevées par une maman très craintive et protectrice. Malgré une manipulation dès leur plus jeune âge, elles restent encore réservées et peuvent se montrer méfiantes face à l’humain.\nBrume et ses sœurs recherchent des adoptants doux et patients, qui sauront leur laisser le temps d’évoluer à leur rythme.\nLa présence d’un premier chat vacciné, identifié et stérilisé sera indispensable pour leur bon développement.\nElles devront vivre en appartement, sans accès à l’extérieur et sans jeunes enfants.\nVenez vite les rencontrer !",
       "sexe": "femelle",
-      "race": "Europeen",
-      "lieu": {
-        "latitude": 48.944706567958,
-        "longitude": 2.3035848619018,
-        "adresse": "121 Av. Marcel Paul 117 119, 92230 Gennevilliers"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "laspa:247745": {
-      "date_naissance": "2026-07-07",
-      "description": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "description_complete": "Adopter un chaton est un engagement sur de nombreuses années. Cela demande du temps, de la patience, de l’attention et un budget pour assurer sa santé et son bien-être tout au long de sa vie.\nVenez vite la rencontrer !",
-      "sexe": "male",
       "race": "Europeen",
       "lieu": {
         "latitude": 48.944706567958,
@@ -15640,46 +14815,6 @@
       },
       "mise_en_cache": "2026-10-03T10:49:13.243Z"
     },
-    "secondechance:1522593": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tigré",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Beqa est une petite aventurière, très dynamique, elle aime les caresses et les câlins entre-deux séances de jeux. O…",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Beqa est une petite aventurière, très dynamique, elle aime les caresses et les câlins entre-deux séances de jeux. Ok chats. Week-end adoptions chatons, chats et chiens chez Jardiland 4 route de Neuilly sous Clermont 60290 Rantigny les samedi et dimanche 3 et 4 octobre aux horaires d'ouverture. BEQA SERA PRESENTE SAMEDI A PARTIR DE 14 HEURES ET DIMANCHE Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522454": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
     "secondechance:1522437": {
       "date_naissance": null,
       "date_maj": "2026-10-03",
@@ -15707,26 +14842,6 @@
       "race": "EUROPÉEN",
       "sexe": "femelle",
       "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522309": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tricolore",
       "pelage": "Poils indéfinis",
       "taille": "Indéfinie",
       "description": "Retour à la recherche",
@@ -15780,106 +14895,6 @@
       },
       "mise_en_cache": "2026-10-03T10:49:13.243Z"
     },
-    "secondechance:1522294": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522292": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522290": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "5 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522282": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "3 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522284": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "4 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Retour à la recherche",
-      "description_complete": "Retour à la recherche",
-      "association": {
-        "nom": "REFUGE DE COMPIEGNE",
-        "url": "https://www.secondechance.org/refuge/oise/refuge-de-compiegne-31",
-        "code_postal": "60200",
-        "ville": "Compiègne",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
     "secondechance:1522147": {
       "date_naissance": null,
       "date_maj": "2026-10-02",
@@ -15891,46 +14906,6 @@
       "taille": "Moyen",
       "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Mana est une chatonne avec une petite pointe de caractère qui ronronne sous les caresses mais qui retourne très vit…",
       "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Mana est une chatonne avec une petite pointe de caractère qui ronronne sous les caresses mais qui retourne très vite à son activité préférée, le jeu, tous les jeux l'intéresse. Ok chats. Week-end adoptions chatons, chats et chiens chez Jardiland 4 route de Neuilly sous Clermont 60290 Rantigny les samedi et dimanche 3 et 4 octobre aux horaires d'ouverture. MANA SERA PRESENTE SAMEDI A PARTIR DE 14 HEURES ET DIMANCHE. Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522146": {
-      "date_naissance": null,
-      "date_maj": "2026-10-02",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Tricolore",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Waya est une petite coquine, toujours prête pour le jeu, une petite pointe de caractère mais très câline. Ok chats.…",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifiée. Waya est une petite coquine, toujours prête pour le jeu, une petite pointe de caractère mais très câline. Ok chats. Week-end adoptions chatons, chats et chiens chez Jardiland 4 route de Neuilly sous Clermont 60290 Rantigny les samedi et dimanche 3 et 4 octobre aux horaires d'ouverture. WAYA SERA PRESENTE SAMEDI A PARTIR DE 14 HEURES ET DIMANCHE. Retour à la recherche",
-      "association": {
-        "nom": "Animaux sans toit",
-        "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
-        "code_postal": "60140",
-        "ville": "Mogneville",
-        "departement": "60"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522145": {
-      "date_naissance": null,
-      "date_maj": "2026-10-02",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Roux",
-      "pelage": "Courts",
-      "taille": "Moyen",
-      "description": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifié. Monu est un chaton très sociable et câlin. Il ronronne tout le temps, il est aussi très joueur et gourmand. Ok chats…",
-      "description_complete": "ADOPTABLE UNIQUEMENT DANS L'OISE, LIMITROPHE 95 ET LIMITROPHE 77 Pour son adoption, il vous faudra présenter svp, une pièce d'identité et un justificatif de domicile. Un chèque de caution vous sera également demandé pour la stérilisation obligatoire à 6 mois maxi. Merci. Identifié. Monu est un chaton très sociable et câlin. Il ronronne tout le temps, il est aussi très joueur et gourmand. Ok chats. Week-end adoptions chatons, chats et chiens chez Jardiland 4 route de Neuilly sous Clermont 60290 Rantigny les samedi et dimanche 3 et 4 octobre aux horaires d'ouverture. MONU SERA PRESENT SAMEDI A PARTIR DE 14 HEURES ET DIMANCHE. Retour à la recherche",
       "association": {
         "nom": "Animaux sans toit",
         "url": "https://www.secondechance.org/refuge/oise/animaux-sans-toit-2343",
@@ -16080,26 +15055,6 @@
       },
       "mise_en_cache": "2026-10-03T10:49:13.243Z"
     },
-    "secondechance:1522301": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Pipette est arrivée au refuge suite à un abandon. Câline, joueuse et proche de l'humain. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pou…",
-      "description_complete": "Pipette est arrivée au refuge suite à un abandon. Câline, joueuse et proche de l'humain. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une famille prête à s’investir auprès d’un petit chat qui commence tout juste à découvrir le monde. N’hésitez pas à nous contacter par mail ou par téléphone pour plus d’informations. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA d'Hermeray",
-        "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-hermeray-46",
-        "code_postal": "78125",
-        "ville": "Hermeray",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
     "secondechance:1522299": {
       "date_naissance": null,
       "date_maj": "2026-10-03",
@@ -16111,66 +15066,6 @@
       "taille": "Indéfinie",
       "description": "Nimra est arrivée au refuge suite à un abandon. Adorable, très joueuse et caline. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une f…",
       "description_complete": "Nimra est arrivée au refuge suite à un abandon. Adorable, très joueuse et caline. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une famille prête à s’investir auprès d’un petit chat qui commence tout juste à découvrir le monde. N’hésitez pas à nous contacter par mail ou par téléphone pour plus d’informations. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA d'Hermeray",
-        "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-hermeray-46",
-        "code_postal": "78125",
-        "ville": "Hermeray",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522300": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Gris",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Gollum est arrivée au refuge suite à un abandon. Très câline, joueuse et adore jouer avec les pieds. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle…",
-      "description_complete": "Gollum est arrivée au refuge suite à un abandon. Très câline, joueuse et adore jouer avec les pieds. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une famille prête à s’investir auprès d’un petit chat qui commence tout juste à découvrir le monde. N’hésitez pas à nous contacter par mail ou par téléphone pour plus d’informations. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA d'Hermeray",
-        "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-hermeray-46",
-        "code_postal": "78125",
-        "ville": "Hermeray",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522298": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "male",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Zéphir est arrivé au refuge suite à un abandon. Très joueur, câlin et proche de l'humain. Ce jeune chaton découvre encore tout ce qui compose la vie auprès des humains. Il ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une…",
-      "description_complete": "Zéphir est arrivé au refuge suite à un abandon. Très joueur, câlin et proche de l'humain. Ce jeune chaton découvre encore tout ce qui compose la vie auprès des humains. Il ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une famille prête à s’investir auprès d’un petit chat qui commence tout juste à découvrir le monde. N’hésitez pas à nous contacter par mail ou par téléphone pour plus d’informations. Retour à la recherche",
-      "association": {
-        "nom": "Refuge SPA d'Hermeray",
-        "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-hermeray-46",
-        "code_postal": "78125",
-        "ville": "Hermeray",
-        "departement": "78"
-      },
-      "mise_en_cache": "2026-10-03T10:49:13.243Z"
-    },
-    "secondechance:1522297": {
-      "date_naissance": null,
-      "date_maj": "2026-10-03",
-      "age_texte": "2 mois",
-      "race": "EUROPÉEN",
-      "sexe": "femelle",
-      "couleur": "Couleur indéfinie",
-      "pelage": "Poils indéfinis",
-      "taille": "Indéfinie",
-      "description": "Jade est arrivée au refuge suite à un abandon. Très câline, joueuse et adore grimper sur le dos. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aven…",
-      "description_complete": "Jade est arrivée au refuge suite à un abandon. Très câline, joueuse et adore grimper sur le dos. Cette jeune chatonne découvre encore tout ce qui compose la vie auprès des humains. Elle ne connaît pas encore le monde extérieur et a tout à apprendre : la propreté, la gestion des absences, la découverte de son environnement et la socialisation. Une adoption à réfléchir mûrement, mais une belle aventure pour une famille prête à s’investir auprès d’un petit chat qui commence tout juste à découvrir le monde. N’hésitez pas à nous contacter par mail ou par téléphone pour plus d’informations. Retour à la recherche",
       "association": {
         "nom": "Refuge SPA d'Hermeray",
         "url": "https://www.secondechance.org/refuge/yvelines/refuge-spa-d-hermeray-46",
